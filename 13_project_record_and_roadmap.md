@@ -1,8 +1,8 @@
 # Pump Guardian | Project record and implementation roadmap
 
-**30 December 2026 · Simulation only · Next task: Step 3, tool compatibility**
+**31 December 2026 · Simulation only · Next task: Step 3, tool compatibility**
 
-The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main test is whether a voltage-aware controller can reduce false trips while detecting at least 95% of simulated dry runs. That is a research target. No controller has been tested yet.
+The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main question is now: **which electrical signal best detects a dry run when supply voltage is unstable: fixed current, voltage-adjusted current or active power?** The target is fewer false trips while detecting at least 95% of simulated dry runs. The [scope](07_simulation_only_scope.md) records why the question changed. Only fixed limits in steady running have been tested, not a controller over time.
 
 ## 1. Where the project stands
 
@@ -13,8 +13,9 @@ The project asks whether a small agricultural pump can be protected using its el
 | Step 1 and Step 2 | Reference selected and initial data audited | [Equipment decision](10_reference_pump_and_data.md), [pump curves](research/level5/pedrollo_curve.csv), [coverage matrix](research/level5/coverage.csv) |
 | Step 2B | Motor and startup data acquired | [Evidence review](11_step_2b_evidence.md), [43 starts](research/level5/step2b/startups.csv), [24 cycle files](research/level5/step2b/cycles.csv) |
 | Step 2C | Targeted search, extraction and electrical analysis completed | [Investigation](12_step_2c_results.md), [10 operating conditions](research/level5/step2c/motor4_summary.csv), [74 trace columns](research/level5/step2c/motor4_trace_rms.csv) |
+| Steady-state small test | Completed, exploratory | [Script](sim/small_test.py), [results](results/small_test.csv), [plot](results/small_test.png). Active power did best, then voltage-adjusted current, then fixed current. Assumed motor values. |
 | Target-specific experimental validation | Open | Zero independent matched Pedrollo sessions. No sealed external evaluation set. |
-| Tool compatibility and simulator | Pending | No project FMU, simulator package, locked environment or runtime benchmark. |
+| Tool compatibility and time-based simulator | Pending | No project FMU, dynamic simulator, locked environment or runtime benchmark. |
 | AI, protection, messaging and visualization | Pending | No trained classifier, relay simulation, gateway or viewer. |
 | Final results and release | Pending | No pump protection accuracy, safety certification, hardware timing or field performance claims. |
 
@@ -123,7 +124,7 @@ For settled nonzero signals, divide mean absolute error by mean absolute measure
 
 | Comparison | What must stay comparable |
 |---|---|
-| B0 fixed current, B1 voltage-scaled, B2 load reference and voting | Same observation budgets and scenario families. Record calibration time and label B2 as a proxy. |
+| B0 fixed current, B1 voltage-scaled, B2 load reference and voting | Same observation budgets and scenario families. Include the plain power limit BP. Record calibration time and label B2 as a proxy. |
 | B3 compensated rules, B4 supervised classifier plus compensation | Same hard rules and sensor inputs. Isolate the contribution from classifier advice. |
 | B5 ablations | Remove compensation, context, spectral features or abstention one at a time. Test confirmation length and model size. |
 
@@ -132,12 +133,13 @@ Freeze the protocol before opening the test set. Compare diagnoses on identical 
 | Hypothesis | Decision to record |
 |---|---|
 | H1 • Fewer false trips | At dry-run recall ≥0.95, support requires a ≥50% reduction in false trips per healthy pump-hour versus B0 with a paired 95% interval excluding zero. Withdraw the claim below 25% or if the interval includes zero. Report 25–50% as a partial effect that does not meet the support criterion. Report unreachable recall or an undefined relative change when baseline trips are zero. |
+| H6 • Best signal | Primary for the revised question. Active power versus voltage-adjusted current at dry-run recall ≥0.95, with the same ≥50% support and <25% withdrawal rule as H1. Confirm on new time-based runs. |
 | H2 • Added context | Check a two-percentage-point gain and consistency across voltage and load splits. Predeclare the primary endpoint. |
 | H3 • Compact classifier | Compare macro-F1, parameter count, stored size and PC latency. A loss over five percentage points misses the proposed criterion. |
 | H4 • Fault naming | If partial-blockage naming F1 is below 0.60 or confounder confusion exceeds 30%, downgrade the claim to anomaly detection. |
 | H5 • Protection behaviour | Report every invariant violation. Separate onset, confirmation, command and opening timestamps. The original target is p95 ≤1.5 s including the 1 s confirmation, with rejection over 2 s. Keep the stricter R3 timing check separate. |
 
-Use at least five seeds, targeting ten. Pair controllers by scenario and seed. Bootstrap independent run groups and apply the original multiple-comparison correction to H1, H2 and H4. Report macro-F1, per-class precision and recall, AUPRC, unknown rate, coverage versus error, Brier score, confusion matrix, p50 and p95 latency, false trips per healthy hour and counts of numerical failures. Include negative findings.
+Use at least five seeds, targeting ten. Pair controllers by scenario and seed. Bootstrap independent run groups and apply the original multiple-comparison correction to H1, H2, H4 and H6. Report macro-F1, per-class precision and recall, AUPRC, unknown rate, coverage versus error, Brier score, confusion matrix, p50 and p95 latency, false trips per healthy hour and counts of numerical failures. Include negative findings.
 
 **Demonstration** — First show a healthy dip and recovery inside the permitted envelope. Repeat with lost prime and show the request, contact opening, coast-down and alert. Repeat the second case with communications disabled. The trip sequence must stay the same. Finally replay severe inlet restriction and wet outlet shutoff so the audience can see why the fault name may be uncertain.
 

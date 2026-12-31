@@ -1,8 +1,8 @@
 # Pump Guardian
 
-**Can a farm pump distinguish a voltage fluctuation from a loss of water using electrical signals alone?** This project will compare fixed current limits with a voltage-aware protection controller and a small classifier that can report uncertainty.
+**Which electrical signal best detects a dry run when supply voltage is unstable: fixed current, voltage-adjusted current or active power?** This simulation study compares the three on the same virtual pump.
 
-**Current status · 30 December 2026** — The literature review, pump selection and measurement audits through Step 2C are complete. The next task is Step 3, testing OpenModelica and Python compatibility. The simulator, AI, protection logic and viewer have not been built. No Level 4 or Level 5 result is claimed.
+**Current status · 31 December 2026** — A steady-state [small test](sim/small_test.py) is complete: active power separated dry from healthy pumps best, then voltage-adjusted current, then fixed current ([results](results/small_test.csv)). This is exploratory and depends on assumed motor values. The literature review, pump selection and measurement audits through Step 2C are complete. The next task is Step 3, testing OpenModelica and Python compatibility. The time-based simulator, AI, protection logic and viewer have not been built. No Level 4 or Level 5 result is claimed.
 
 ## Start here
 

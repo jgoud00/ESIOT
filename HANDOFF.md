@@ -1,6 +1,8 @@
 # Pump Guardian | Development handoff
 
-**30 December 2026 · Research and data audit complete through Step 2C. Step 3 has not started.**
+**31 December 2026 · Research and data audit complete through Step 2C. Exploratory steady-state small test complete (`python sim/small_test.py`). Step 3 has not started.**
+
+The research question changed after that test. See section 2.0 of the [scope](07_simulation_only_scope.md).
 
 Open the [project record](13_project_record_and_roadmap.md) for the complete technical history, evidence, future work and acceptance tests. Use [09](09_level_5_plan.md) to track engineering tasks. The [scope](07_simulation_only_scope.md) and [benchmark](06_simulation_plan.md) preserve the hypotheses and test definitions. The four-week Python-only proposal has been superseded for implementation.
 

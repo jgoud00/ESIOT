@@ -1,6 +1,6 @@
 # Solution Proposal: Voltage-Compensated Edge-AI Fault Diagnosis and Protection for Small Farm Pumps — A Simulation Study
 
-> Historical design proposal. The active scope is simulation only. Report 09 defines the open-source toolchain and report 13 records the implementation sequence.
+> Historical design proposal. The active scope is simulation only. Report 09 defines the open-source toolchain and report 13 records the implementation sequence. The research question was revised on 31 December 2026: see section 2.0 of `07_simulation_only_scope.md`.
 
 **Revised project title:** *Voltage-Compensated Edge-AI Fault Diagnosis and Protection for Small Farm Pumps: A Simulation Study*  
 **Short name:** Pump Guardian (simulation-first)  

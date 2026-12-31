@@ -1,6 +1,6 @@
 # Simulation and Evaluation Plan: Pump Guardian
 
-> Retain the scenario design, baseline comparisons, safety properties and metrics below. Reports 09 and 13 replace the earlier schedule, Python plant and generated fault signatures with a coupled OpenModelica plant and Python coordinator.
+> Retain the scenario design, baseline comparisons, safety properties and metrics below. Reports 09 and 13 replace the earlier schedule, Python plant and generated fault signatures with a coupled OpenModelica plant and Python coordinator. The research question was revised on 31 December 2026: see section 2.0 of `07_simulation_only_scope.md`. H6 and the power-limit arm (BP) were added with it.
 
 **Project:** Edge-AI Pump Guardian — voltage-compensated fault diagnosis and protection for small farm pumps  
 **Phase:** Simulation-only (no real pump, water, mains hardware, or field data in this phase)  
@@ -186,6 +186,7 @@ All features are causal within the window; no future information leaks into a de
 | **B0 Fixed limit** | Calibrate nominal healthy steady current from healthy training runs at nominal voltage | Lower/upper limits chosen on validation only | Mirrors fixed-threshold controllers [P092] |
 | **B1 Voltage-scaled limit** | Fit simple linear scaling of healthy current with voltage | Limit = scaled nominal + validation margin | Fair simple alternative to physics baseline |
 | **B2 Load-reference + voting proxy** | Active-power-style reference after a shortened simulated reference period (30 s vs 30–60 min in [P012]); tolerance bands "less/normal/more"; 2-of-3 voting | Trip when two of three votes exceed tolerance | Tsvetkov-inspired proxy; abstract-level only, not exact reproduction |
+| **BP Power limit** (added 31 December 2026) | Healthy active power at nominal voltage and normal load | Trip when power stays below a fixed share of that value | Same voltage and current sensors as B4; tests H6 |
 | **B3 Rule-only supervisor** | `I_ref(V)` polynomial from healthy calibration; no classifier | Fixed-priority rules + one-second confirmation + state machine | Tests whether AI adds value |
 | **B4 Proposed** | `I_ref(V)` (plus `u` if unbalance available); tiny classifier on features with abstention | Supervisor rules + classifier advisory; one-second confirmation | Primary arm |
 | **B5 Ablations** | B4 minus voltage compensation; B4 minus spectral/load features; B4 without abstention; larger MLP/1D-CNN | Same supervisor | Isolate contributions |
@@ -269,7 +270,9 @@ Thresholds are design targets for the simulation; if missed, the claim is revise
 | **H4** | Blockage-vs-normal anomaly detection vs blockage-vs-confounder naming | Report both; if blockage naming F1 <0.60 or confounder confusion >30%, downgrade label to "blockage/load anomaly — inspect" | If naming F1 is high (>0.80) with low confusions, the stronger claim is supported; if unstable across splits, downgrade |
 | **H5** | Safety property tests | All P1–P6 properties pass on all runs; trip latency p95 target ≤1.5 s from confirmed hydraulic fault (including 1 s confirmation) | Any invariant violation or p95 >2 s → fix and rerun; unresolved → report as limitation and do not claim supervisor readiness |
 
-For H1/H4, the test set is evaluated once after freeze; exploratory post-hoc analyses are labelled exploratory.
+H6 (BP versus voltage-adjusted current) is defined in `07_simulation_only_scope.md` §5 and joins the Holm–Bonferroni family. It was added after an exploratory test and must be confirmed on new runs.
+
+For H1/H4/H6, the test set is evaluated once after freeze; exploratory post-hoc analyses are labelled exploratory.
 
 ---
 

@@ -15,11 +15,11 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 @media print{main{display:block;padding:0}nav{position:static;max-height:none}article{break-before:page;padding:0;border:none}body{font-size:10pt;background:white}td,th{font-size:9pt;color:#132e3a;padding:5px}a{color:inherit}}
 </style></head>
 <body><main><nav><small>PUMP GUARDIAN</small><h2>Project handbook</h2>
-<a href="#part1">01 &nbsp; Project record and roadmap</a><a href="#part2">02 &nbsp; Development handoff</a><a href="#part3">03 &nbsp; Engineering checklist</a><a href="#part4">04 &nbsp; Reference pump</a><a href="#part5">05 &nbsp; Motor measurements</a><a href="#part6">06 &nbsp; Voltage and restriction tests</a><a href="#part7">07 &nbsp; External data guide</a><p>30 December 2026<br>Simulation research</p>
+<a href="#part1">01 &nbsp; Project record and roadmap</a><a href="#part2">02 &nbsp; Development handoff</a><a href="#part3">03 &nbsp; Engineering checklist</a><a href="#part4">04 &nbsp; Reference pump</a><a href="#part5">05 &nbsp; Motor measurements</a><a href="#part6">06 &nbsp; Voltage and restriction tests</a><a href="#part7">07 &nbsp; External data guide</a><p>31 December 2026<br>Simulation research</p>
 <p>Keep this file in deliverables to open local data and reports. External publications require internet access.</p></nav>
 <div><article id="part1"><small>CHAPTER 01 / 07</small><h1>Pump Guardian | Project record and implementation roadmap</h1>
-<p><strong>30 December 2026 · Simulation only · Next task: Step 3, tool compatibility</strong></p>
-<p>The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main test is whether a voltage-aware controller can reduce false trips while detecting at least 95% of simulated dry runs. That is a research target. No controller has been tested yet.</p>
+<p><strong>31 December 2026 · Simulation only · Next task: Step 3, tool compatibility</strong></p>
+<p>The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main question is now: <strong>which electrical signal best detects a dry run when supply voltage is unstable: fixed current, voltage-adjusted current or active power?</strong> The target is fewer false trips while detecting at least 95% of simulated dry runs. The <a href="../07_simulation_only_scope.md">scope</a> records why the question changed. Only fixed limits in steady running have been tested, not a controller over time.</p>
 <h2>1. Where the project stands</h2>
 <table>
 <thead>
@@ -56,14 +56,19 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 <td><a href="#part6">Investigation</a>, <a href="../research/level5/step2c/motor4_summary.csv">10 operating conditions</a>, <a href="../research/level5/step2c/motor4_trace_rms.csv">74 trace columns</a></td>
 </tr>
 <tr>
+<td>Steady-state small test</td>
+<td>Completed, exploratory</td>
+<td><a href="../sim/small_test.py">Script</a>, <a href="../results/small_test.csv">results</a>, <a href="../results/small_test.png">plot</a>. Active power did best, then voltage-adjusted current, then fixed current. Assumed motor values.</td>
+</tr>
+<tr>
 <td>Target-specific experimental validation</td>
 <td>Open</td>
 <td>Zero independent matched Pedrollo sessions. No sealed external evaluation set.</td>
 </tr>
 <tr>
-<td>Tool compatibility and simulator</td>
+<td>Tool compatibility and time-based simulator</td>
 <td>Pending</td>
-<td>No project FMU, simulator package, locked environment or runtime benchmark.</td>
+<td>No project FMU, dynamic simulator, locked environment or runtime benchmark.</td>
 </tr>
 <tr>
 <td>AI, protection, messaging and visualization</td>
@@ -233,7 +238,7 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 <tbody>
 <tr>
 <td>B0 fixed current, B1 voltage-scaled, B2 load reference and voting</td>
-<td>Same observation budgets and scenario families. Record calibration time and label B2 as a proxy.</td>
+<td>Same observation budgets and scenario families. Include the plain power limit BP. Record calibration time and label B2 as a proxy.</td>
 </tr>
 <tr>
 <td>B3 compensated rules, B4 supervised classifier plus compensation</td>
@@ -259,6 +264,10 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 <td>At dry-run recall ≥0.95, support requires a ≥50% reduction in false trips per healthy pump-hour versus B0 with a paired 95% interval excluding zero. Withdraw the claim below 25% or if the interval includes zero. Report 25–50% as a partial effect that does not meet the support criterion. Report unreachable recall or an undefined relative change when baseline trips are zero.</td>
 </tr>
 <tr>
+<td>H6 • Best signal</td>
+<td>Primary for the revised question. Active power versus voltage-adjusted current at dry-run recall ≥0.95, with the same ≥50% support and &lt;25% withdrawal rule as H1. Confirm on new time-based runs.</td>
+</tr>
+<tr>
 <td>H2 • Added context</td>
 <td>Check a two-percentage-point gain and consistency across voltage and load splits. Predeclare the primary endpoint.</td>
 </tr>
@@ -276,7 +285,7 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 </tr>
 </tbody>
 </table>
-<p>Use at least five seeds, targeting ten. Pair controllers by scenario and seed. Bootstrap independent run groups and apply the original multiple-comparison correction to H1, H2 and H4. Report macro-F1, per-class precision and recall, AUPRC, unknown rate, coverage versus error, Brier score, confusion matrix, p50 and p95 latency, false trips per healthy hour and counts of numerical failures. Include negative findings.</p>
+<p>Use at least five seeds, targeting ten. Pair controllers by scenario and seed. Bootstrap independent run groups and apply the original multiple-comparison correction to H1, H2, H4 and H6. Report macro-F1, per-class precision and recall, AUPRC, unknown rate, coverage versus error, Brier score, confusion matrix, p50 and p95 latency, false trips per healthy hour and counts of numerical failures. Include negative findings.</p>
 <p><strong>Demonstration</strong> — First show a healthy dip and recovery inside the permitted envelope. Repeat with lost prime and show the request, contact opening, coast-down and alert. Repeat the second case with communications disabled. The trip sequence must stay the same. Finally replay severe inlet restriction and wet outlet shutoff so the audience can see why the fault name may be uncertain.</p>
 <p><strong>Viewer</strong> — Build offline GLB assets in Blender. Drive the Three.js shaft from recorded angle, water motion from signed flow and indicators from logged events. Display synchronized waveforms, uncertainty and active protection rule. Allow pause, seek, slower playback and paired comparisons. Keep live scenario edits outside the locked benchmark. A dropped display frame must never change the simulation.</p>
 <p><strong>Release evidence</strong> — Include a clean rebuild log, dependencies and solver versions, model files, scenario manifests, data dictionary, tests, failure log, comparison tables with confidence intervals, source permissions, report and offline demo. Publish only files with appropriate redistribution rights. Label synthetic and external measurements separately in every figure. If time runs short, defer presentation polish and optional fault types first.</p>
@@ -326,7 +335,8 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 <p>Possible later work includes hardware-in-the-loop comparison, embedded timing and memory measurements, physical CAN testing, real sensing and supervised field evaluation. These require a new scope and suitable facilities. No current artifact qualifies the design for operating equipment. A separate CFD investigation would only be useful if it supplies parameters that can be independently checked.</p>
 <h2>6. Maintenance</h2>
 <p>Update this record and <a href="#part2">the handoff</a> when a milestone has test evidence. Keep the <a href="#part3">active engineering checklist</a> aligned. For extensions to Step 2C add a new versioned evidence folder, preserve raw material and update hashes. A change to a source dataset must not silently rewrite a claimed result. All paths in section 4 are proposed until the corresponding files exist.</p></article><article id="part2"><small>CHAPTER 02 / 07</small><h1>Pump Guardian | Development handoff</h1>
-<p><strong>30 December 2026 · Research and data audit complete through Step 2C. Step 3 has not started.</strong></p>
+<p><strong>31 December 2026 · Research and data audit complete through Step 2C. Exploratory steady-state small test complete (<code>python sim/small_test.py</code>). Step 3 has not started.</strong></p>
+<p>The research question changed after that test. See section 2.0 of the <a href="../07_simulation_only_scope.md">scope</a>.</p>
 <p>Open the <a href="#part1">project record</a> for the complete technical history, evidence, future work and acceptance tests. Use <a href="#part3">09</a> to track engineering tasks. The <a href="../07_simulation_only_scope.md">scope</a> and <a href="../06_simulation_plan.md">benchmark</a> preserve the hypotheses and test definitions. The four-week Python-only proposal has been superseded for implementation.</p>
 <h2>Resume here</h2>
 <p><strong>First deliverable</strong> — a reproducible compatibility report demonstrating that Python can advance a Windows x64 OpenModelica FMU and that the same inputs produce comparable native and imported behaviour. Do this before investing in a dashboard, datasets of simulated runs or model training.</p>
@@ -450,10 +460,10 @@ python -X utf8 scripts/build_handbook.py
 </code></pre>
 <h3>Record the next result</h3>
 <p>Append the milestone and date, what was actually run, machine and dataset IDs, commands, dependency versions, expected and observed values, passed and failed assertions, artifact paths, limitations and the next unresolved decision. If there are no measured results, keep the milestone pending. Do not replace raw records or the underlying research snapshots with generated data.</p></article><article id="part3"><small>CHAPTER 03 / 07</small><h1>Pump Guardian | Level 5 simulation plan</h1>
-<p><strong>Goal</strong> — Determine whether voltage compensation reduces false trips without missing dry runs on a small agricultural pump. Build a coupled physical model, calibrate it with measured data and test it against independent recordings. A convincing animation or a high synthetic classification score cannot establish physical accuracy.</p>
+<p><strong>Goal</strong> — Determine which electrical signal (fixed current, voltage-adjusted current or active power) gives the fewest false trips without missing dry runs on a small agricultural pump. Build a coupled physical model, calibrate it with measured data and test it against independent recordings. A convincing animation or a high synthetic classification score cannot establish physical accuracy.</p>
 <ul>
 <li><strong>Status</strong> — Proposed engineering plan. No implementation, dependency lock, validation result or physical deployment is implied.</li>
-<li><strong>Scope</strong> — Keep <a href="../07_simulation_only_scope.md">the simulation-only boundary and H1–H5</a> and <a href="../06_simulation_plan.md">the benchmark methods</a>. Use existing public measurements offline. No new field trials, live machinery, physical CAN or safety certification. Document the use of external records separately from the synthetic benchmark.</li>
+<li><strong>Scope</strong> — Keep <a href="../07_simulation_only_scope.md">the simulation-only boundary and H1–H6</a> and <a href="../06_simulation_plan.md">the benchmark methods</a>. Use existing public measurements offline. No new field trials, live machinery, physical CAN or safety certification. Document the use of external records separately from the synthetic benchmark.</li>
 <li><strong>Planning assumption</strong> — Start with one direct-on-line, three-phase, 50 Hz squirrel-cage motor driving a centrifugal pump. Use the Pedrollo F 32/160B, 2.2 kW, 400 V star. A 415 V run is a voltage variation. The starting arrangement and internal machine parameters remain assumptions. Give any single-phase or inverter-driven system a separate model and validation report.</li>
 <li><strong>Definition</strong> — Level 5 is a project milestone, not an industry certification. Award it only for measured channels, conditions and machines that pass the independent tests below. Report unsupported cases as exploratory.</li>
 </ul>
@@ -605,8 +615,8 @@ python -X utf8 scripts/build_handbook.py
 <li>☐ Implement R0–R5 and P1–P6 from the original protocol. Test simultaneous faults, post-sag grace, intermittent evidence, retry limits, manual reset, stale signals, sensor failure, classifier failure and UNKNOWN. The classifier may advise R4. It cannot override hard trips. A communication outage cannot prevent local protection.</li>
 <li>☐ Keep CAN status 0x100, event 0x101, heartbeat 0x102 and command 0x200. Define payload length, byte order, scaling, sequence, checksum and timeout before coding. Inject deterministic delay, loss, corruption, duplicates and stale commands using simulation ticks. Reject unsafe commands. Run the gateway and supervisor endpoints in one process with separate bus instances. Verify unchanged local trip timing with the gateway disconnected.</li>
 <li>☐ Train logistic regression first, then compare SVM or a small MLP. Use the original 60/20/20 grouped synthetic split with held-out operating profiles. Group related seed variants and overlapping windows together. Keep the external physical evaluation separate. Select thresholds and UNKNOWN behaviour on validation only.</li>
-<li>☐ Compare B0–B5 on identical pre-trip traces for diagnostic metrics. For closed-loop outcomes, rerun each arm from matching initial conditions with identical external disturbances and seeds. After a trip the trajectories can diverge. Never reuse another controller's post-trip waveform as a live response.</li>
-<li>☐ Freeze H1–H5, thresholds, seeds and exclusions before the final test. Use at least five seeds, target ten. Report false trips per healthy pump-hour at dry-run recall ≥0.95, onset-to-trip and confirmation-to-trip latency, macro-F1, AUPRC, confusion including UNKNOWN, coverage, calibration, paired run-level confidence intervals and the planned multiple-test correction. Report missed trips separately. If the recall target is unreachable, say so. Label all controller scores <strong>simulation-only</strong>.</li>
+<li>☐ Compare B0–B5 and BP on identical pre-trip traces for diagnostic metrics. For closed-loop outcomes, rerun each arm from matching initial conditions with identical external disturbances and seeds. After a trip the trajectories can diverge. Never reuse another controller's post-trip waveform as a live response.</li>
+<li>☐ Freeze H1–H6, thresholds, seeds and exclusions before the final test. Use at least five seeds, target ten. Report false trips per healthy pump-hour at dry-run recall ≥0.95, onset-to-trip and confirmation-to-trip latency, macro-F1, AUPRC, confusion including UNKNOWN, coverage, calibration, paired run-level confidence intervals and the planned multiple-test correction. Report missed trips separately. If the recall target is unreachable, say so. Label all controller scores <strong>simulation-only</strong>.</li>
 </ul>
 <h2>8. Demonstrate and release | Weeks 9–10</h2>
 <ul>

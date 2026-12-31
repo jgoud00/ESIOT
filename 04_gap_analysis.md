@@ -1,6 +1,6 @@
 # Gap Analysis: Voltage-Compensated Edge-AI Fault Diagnosis and Protection for Small Farm Pumps
 
-> The latest evidence assessment is in report 13. The hypotheses below remain untested.
+> The latest evidence assessment is in report 13. H1–H5 below are the original hypotheses. H1 has only an exploratory steady-state result; the others are untested. The research question was revised on 31 December 2026: see section 2.0 of `07_simulation_only_scope.md`.
 
 **Project:** Edge-AI Pump Guardian — simulation-first research track  
 **Inputs:** 366-paper corpus (`research/corpus/`), literature review (`03_literature_review.md`), and verification notes (`08_citation_verification_notes.md`)  

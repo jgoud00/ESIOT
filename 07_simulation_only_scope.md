@@ -1,6 +1,6 @@
 # Simulation-Only Scope: Pump Guardian
 
-> Use this document for the simulation boundary and H1–H5. The [engineering plan](09_level_5_plan.md) governs software choices, modelling and schedule. [Report 13](13_project_record_and_roadmap.md) records the current status.
+> Use this document for the simulation boundary, research question and H1–H6. The [engineering plan](09_level_5_plan.md) governs software choices, modelling and schedule. [Report 13](13_project_record_and_roadmap.md) records the current status.
 
 **Project:** Voltage-Compensated Edge-AI Fault Diagnosis and Protection for Small Farm Pumps — simulation track  
 **Trigger:** Faculty directive that simulation is the first priority.  
@@ -29,9 +29,17 @@
 
 ## 2. Revised Problem Statement
 
+### 2.0 Research question (revised 31 December 2026)
+
+> **Which electrical signal best detects a dry run when supply voltage is unstable: fixed current, voltage-adjusted current or active power?**
+
+**Why it changed.** The original question asked whether voltage-compensated current beats a fixed current limit. A steady-state [small test](sim/small_test.py) ([results](results/small_test.csv)) supported that, but a plain active-power limit using the same voltage and current sensors did better than both. Voltage-adjusted current is now one of three signals compared, not the assumed winner.
+
+**How to report it.** This revision was made after seeing the small test, so that test is exploratory and cannot confirm the new question. Confirm it with new time-based runs, using limits frozen beforehand. Power-based pump monitoring already exists [P012]. The contribution is the controlled comparison across voltage and water load, not power monitoring itself.
+
 ### 2.1 One-line PS
 
-*Small farm pump controllers use fixed current limits or extra flow/level sensors, but under unstable rural voltage a fixed limit cannot separate a voltage-driven current change from a pump fault, and sensor-based designs add plumbing cost. No reproducible, voltage-swept simulation benchmark exists that compares fixed-limit protection with voltage-compensated, load-aware fault diagnosis and names plausible faults with calibrated abstention on a constrained supervisor.*
+*Small farm pump controllers often use fixed current limits or extra flow/level sensors. Under unstable rural voltage a fixed current limit can confuse a healthy pump with a dry one, and extra sensors add plumbing cost. In the reviewed corpus, no reproducible voltage-swept simulation was found that compares fixed current, voltage-adjusted current and active power for dry-run detection on the same pump.*
 
 ### 2.2 Detailed PS
 
@@ -39,9 +47,9 @@ Small agricultural pumping systems are typically three-phase or single-phase ind
 
 1. **Voltage magnitude and unbalance move the pump operating point** and motor current, degrading efficiency and altering fault signatures [P219, P239, P226].
 2. **Voltage sags cause transient overcurrents and re-acceleration peaks** that can exceed direct-start magnitudes and mimic jam/blockage faults [P270, P227].
-3. **Fixed current limits calibrated at nominal voltage false-alarm on over-voltage and miss dry-run during under-voltage** because the voltage effect on current is conflated with the fault effect.
+3. **A fixed current limit struggles to separate a dry pump from a healthy one across voltage and water load.** In the small test (simulation only, assumed motor values), the overlap was greatest at **high** voltage, where magnetising current raises the dry-run current towards the healthy value. False trips came from healthy pumps at low flow. This corrects an earlier uncited statement that dry runs are missed at low voltage.
 4. **Sensor-based dry-run protection is fast and reliable** (1–2 s with flow sensor [P048], 5 s with retry/lockout [P017]) but adds plumbing, cost, and fouling points.
-5. **Load-referenced active-power monitoring with majority voting** achieved 96.4% correct identification on a drip-irrigation station but requires 30–60 min reference formation, reports 14 s dry-run / 85 s cavitation detection, and does not compensate for voltage [P012].
+5. **Load-referenced active-power monitoring with majority voting** achieved 96.4% correct identification on a drip-irrigation station but requires 30–60 min reference formation, reports 14 s dry-run / 85 s cavitation detection, and does not report voltage compensation [P012]. In the small test, active power varied little with voltage, so this may matter less than it does for current.
 6. **Current-only ML diagnosis achieves high lab accuracy** on vibration/pressure rigs but rarely addresses voltage variation, load confounders, or MCU-class constraints [P140, P104, P060].
 7. **No open simulation benchmark** provides controlled voltage sweeps, labelled dry-run/blockage/cavitation/supply-fault/confounder scenarios, run-wise splits, and fair baseline comparison for small farm pumps.
 
@@ -138,7 +146,7 @@ ESP32 Alert Gateway (Python) → Farmer text: "No water — check suction" /
 
 ---
 
-## 5. Falsifiable hypotheses (from `04_gap_analysis.md`)
+## 5. Falsifiable hypotheses (H1–H5 from `04_gap_analysis.md`)
 
 | ID | Hypothesis | Test | Falsified if |
 |---|---|---|---|
@@ -147,6 +155,7 @@ ESP32 Alert Gateway (Python) → Farmer text: "No water — check suction" /
 | **H3** | Voltage-compensated features enable a tiny MCU-sized classifier to match or beat a larger classifier on dry-run/supply classes | Compare logistic/MLP/1D-CNN parameter counts and PC-emulated latency | Small model loses >5 points macro-F1 on held-out runs |
 | **H4** | Partial blockage separable as anomaly but not reliably nameable as blockage from current+voltage alone | Blockage-vs-normal anomaly vs blockage-vs-confounder naming | If naming F1 <0.60 or confounder confusion >30%, downgrade label |
 | **H5** | Deterministic supervisor maintains safety invariants and bounded trip latency under sensor/comm faults and model abstention | Fault-injection property tests on state machine | Any invariant violation or p95 trip latency >2 s from confirmed fault |
+| **H6** (added 31 December 2026, primary for the revised question) | An active-power limit gives fewer false trips than voltage-adjusted current at equal dry-run recall | New time-based voltage and load sweep with frozen limits; compare false alarms/pump-hour at recall ≥0.95 | <25% reduction or bootstrap 95% CI includes 0 (support requires ≥50%, as for H1) |
 
 ---
 

@@ -55,7 +55,7 @@ def build():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pump Guardian | Project handbook</title><style>{STYLE}</style></head>
 <body><main><nav><small>PUMP GUARDIAN</small><h2>Project handbook</h2>
-{''.join(nav)}<p>30 December 2026<br>Simulation research</p>
+{''.join(nav)}<p>31 December 2026<br>Simulation research</p>
 <p>Keep this file in deliverables to open local data and reports. External publications require internet access.</p></nav>
 <div>{''.join(body)}</div></main></body></html>"""
     OUTPUT.parent.mkdir(exist_ok=True)
