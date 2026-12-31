@@ -14,6 +14,7 @@ The project asks whether a small agricultural pump can be protected using its el
 | Step 2B | Motor and startup data acquired | [Evidence review](11_step_2b_evidence.md), [43 starts](research/level5/step2b/startups.csv), [24 cycle files](research/level5/step2b/cycles.csv) |
 | Step 2C | Targeted search, extraction and electrical analysis completed | [Investigation](12_step_2c_results.md), [10 operating conditions](research/level5/step2c/motor4_summary.csv), [74 trace columns](research/level5/step2c/motor4_trace_rms.csv) |
 | Steady-state small test | Completed, exploratory | [Script](sim/small_test.py), [results](results/small_test.csv), [plot](results/small_test.png). Active power did best, then voltage-adjusted current, then fixed current. Assumed motor values. |
+| Novelty check | Completed, rapid search | [Findings](14_novelty_check.md). Comparison still usable with a narrow claim. One thesis must be read by hand; IEEE Xplore and Scopus not searched. |
 | Target-specific experimental validation | Open | Zero independent matched Pedrollo sessions. No sealed external evaluation set. |
 | Tool compatibility and time-based simulator | Pending | No project FMU, dynamic simulator, locked environment or runtime benchmark. |
 | AI, protection, messaging and visualization | Pending | No trained classifier, relay simulation, gateway or viewer. |

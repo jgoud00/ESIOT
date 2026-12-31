@@ -35,11 +35,11 @@
 
 **Why it changed.** The original question asked whether voltage-compensated current beats a fixed current limit. A steady-state [small test](sim/small_test.py) ([results](results/small_test.csv)) supported that, but a plain active-power limit using the same voltage and current sensors did better than both. Voltage-adjusted current is now one of three signals compared, not the assumed winner.
 
-**How to report it.** This revision was made after seeing the small test, so that test is exploratory and cannot confirm the new question. Confirm it with new time-based runs, using limits frozen beforehand. Power-based pump monitoring already exists [P012]. The contribution is the controlled comparison across voltage and water load, not power monitoring itself.
+**How to report it.** This revision was made after seeing the small test, so that test is exploratory and cannot confirm the new question. Confirm it with new time-based runs, using limits frozen beforehand. Power-based pump monitoring already exists [P012], and power-based dry-run trips are already sold and patented ([novelty check](14_novelty_check.md)). The contribution is the controlled comparison across voltage and water load, not power monitoring itself.
 
 ### 2.1 One-line PS
 
-*Small farm pump controllers often use fixed current limits or extra flow/level sensors. Under unstable rural voltage a fixed current limit can confuse a healthy pump with a dry one, and extra sensors add plumbing cost. In the reviewed corpus, no reproducible voltage-swept simulation was found that compares fixed current, voltage-adjusted current and active power for dry-run detection on the same pump.*
+*Small farm pump controllers often use fixed current limits or extra flow/level sensors. Under unstable rural voltage a fixed current limit can confuse a healthy pump with a dry one, and extra sensors add plumbing cost. Active-power and power-factor protection already exist, but the sources reviewed do not measure how fixed current, voltage-adjusted current and active power trade false trips against missed dry runs on the same pump as voltage and water load change.*
 
 ### 2.2 Detailed PS
 

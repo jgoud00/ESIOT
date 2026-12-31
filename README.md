@@ -33,6 +33,7 @@ On a separate Dutch bench, the healthy reference measured 21.39 A. Severe inlet 
 | [11 Step 2B](11_step_2b_evidence.md) | Additional motor parameters and startup records |
 | [12 Step 2C](12_step_2c_results.md) | Voltage tests, restriction measurements and remaining gaps |
 | [13 Project record](13_project_record_and_roadmap.md) | Integrated status and future execution plan |
+| [14 Novelty check](14_novelty_check.md) | What already exists and what the paper can claim |
 
 ## Folder guide
 
