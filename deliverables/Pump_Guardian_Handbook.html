@@ -1,0 +1,963 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pump Guardian | Project handbook</title><style>
+*{box-sizing:border-box} html{scroll-padding-top:24px} body{margin:0;background:#f4f6f6;color:#162e3a;font:16px/1.62 'Segoe UI',sans-serif}
+main{margin:auto;max-width:1280px;display:grid;grid-template-columns:245px minmax(0,1fr);gap:38px;padding:34px}
+nav{position:sticky;top:30px;align-self:start;max-height:92vh;overflow:auto}nav a{display:block;color:#163447;text-decoration:none;font-weight:600;font-size:14px;padding:10px 0;border-bottom:1px solid #c6d4d6}
+nav a:hover,a:hover{color:#9e4a13}a{color:#006863;text-underline-offset:3px}small{font-weight:700;letter-spacing:.12em;color:#006863}
+article{padding:4% 5%;background:white;border-top:5px solid #09786d;margin-bottom:30px;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.22;break-after:avoid}h1{font-size:clamp(26px,3vw,38px);letter-spacing:-.035em;margin-top:12px}
+h2{margin:2em 0 .6em;border-top:1px solid #c6d4d6;padding-top:1em;font-size:24px}h3{margin-top:1.8em;font-size:19px}
+table{border-collapse:collapse;font-size:14px;width:100%;line-height:1.48}td,th{padding:10px;text-align:left;vertical-align:top;border:1px solid #ccdcdc}
+th{background:#153747;color:white}tr:nth-child(even){background:#f0f6f5}tr{break-inside:avoid}li{margin:6px 0}ul,ol{padding-left:24px}
+pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px solid #08766b}pre{white-space:pre-wrap}code{font-size:.9em}
+@media(max-width:850px){main{display:block;padding:12px}nav{position:static;max-height:none;margin-bottom:20px}td,th{padding:5px;font-size:12px}}
+@media print{main{display:block;padding:0}nav{position:static;max-height:none}article{break-before:page;padding:0;border:none}body{font-size:10pt;background:white}td,th{font-size:9pt;color:#132e3a;padding:5px}a{color:inherit}}
+</style></head>
+<body><main><nav><small>PUMP GUARDIAN</small><h2>Project handbook</h2>
+<a href="#part1">01 &nbsp; Project record and roadmap</a><a href="#part2">02 &nbsp; Development handoff</a><a href="#part3">03 &nbsp; Engineering checklist</a><a href="#part4">04 &nbsp; Reference pump</a><a href="#part5">05 &nbsp; Motor measurements</a><a href="#part6">06 &nbsp; Voltage and restriction tests</a><a href="#part7">07 &nbsp; External data guide</a><p>30 December 2026<br>Simulation research</p>
+<p>Keep this file in deliverables to open local data and reports. External publications require internet access.</p></nav>
+<div><article id="part1"><small>CHAPTER 01 / 07</small><h1>Pump Guardian | Project record and implementation roadmap</h1>
+<p><strong>30 December 2026 · Simulation only · Next task: Step 3, tool compatibility</strong></p>
+<p>The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main test is whether a voltage-aware controller can reduce false trips while detecting at least 95% of simulated dry runs. That is a research target. No controller has been tested yet.</p>
+<h2>1. Where the project stands</h2>
+<table>
+<thead>
+<tr>
+<th>Work</th>
+<th>Status</th>
+<th>What exists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Research protocol, screening, literature review and gaps</td>
+<td>Completed at metadata and abstract level</td>
+<td><a href="../01_research_protocol.md">Protocol</a>, <a href="../03_literature_review.md">review</a>, <a href="../04_gap_analysis.md">gap analysis</a>, <a href="../08_citation_verification_notes.md">citation audit</a></td>
+</tr>
+<tr>
+<td>Simulation scope and design</td>
+<td>Written</td>
+<td><a href="../05_solution_proposal.md">Original proposal</a>, <a href="../06_simulation_plan.md">benchmark</a>, <a href="../07_simulation_only_scope.md">scope</a>, <a href="#part3">active engineering plan</a></td>
+</tr>
+<tr>
+<td>Step 1 and Step 2</td>
+<td>Reference selected and initial data audited</td>
+<td><a href="#part4">Equipment decision</a>, <a href="../research/level5/pedrollo_curve.csv">pump curves</a>, <a href="../research/level5/coverage.csv">coverage matrix</a></td>
+</tr>
+<tr>
+<td>Step 2B</td>
+<td>Motor and startup data acquired</td>
+<td><a href="#part5">Evidence review</a>, <a href="../research/level5/step2b/startups.csv">43 starts</a>, <a href="../research/level5/step2b/cycles.csv">24 cycle files</a></td>
+</tr>
+<tr>
+<td>Step 2C</td>
+<td>Targeted search, extraction and electrical analysis completed</td>
+<td><a href="#part6">Investigation</a>, <a href="../research/level5/step2c/motor4_summary.csv">10 operating conditions</a>, <a href="../research/level5/step2c/motor4_trace_rms.csv">74 trace columns</a></td>
+</tr>
+<tr>
+<td>Target-specific experimental validation</td>
+<td>Open</td>
+<td>Zero independent matched Pedrollo sessions. No sealed external evaluation set.</td>
+</tr>
+<tr>
+<td>Tool compatibility and simulator</td>
+<td>Pending</td>
+<td>No project FMU, simulator package, locked environment or runtime benchmark.</td>
+</tr>
+<tr>
+<td>AI, protection, messaging and visualization</td>
+<td>Pending</td>
+<td>No trained classifier, relay simulation, gateway or viewer.</td>
+</tr>
+<tr>
+<td>Final results and release</td>
+<td>Pending</td>
+<td>No pump protection accuracy, safety certification, hardware timing or field performance claims.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Level 4</strong> is the intended coupled physical simulation. It needs a working plant with verified electrical, shaft, water and thermal interactions. <strong>Level 5</strong> also requires calibration and independent measured tests on the machine and operating conditions being claimed. Both are project milestones. Neither is complete. A motor-only success must be reported under the motor's own identity.</p>
+<h3>Research accounting</h3>
+<p>The <a href="../research/corpus/screening_log.csv">screening log</a> contains 4,495 OpenAlex candidates from 60 successful searches plus 25 supplemental rows. The 4,520 decisions comprise 366 inclusions, 4,153 exclusions and one merged duplicate (M023). The corpus contains 366 distinct DOIs, 348 nonempty abstracts, 132 open-access flags and 29 manual-citation flags. P001 has a 2027 issue year and is a documented exception. The <a href="../research/corpus/doi_verification_summary.json">stored DOI audit</a> reports 366 resolutions at the time of checking. Resolution establishes link availability at that time. The review cites 99 records and the five rendered reports cite 100 distinct records altogether. <a href="../research/corpus/citation_usage.json">Usage details</a>.</p>
+<p>The literature search was selective. Counts from Step 2B and Step 2C are separate dataset search results and may overlap. Never add those counts to the paper corpus. Before submitting a publication, verify the underlying papers for quoted performance figures, record exact pages and conditions and keep the unresolved Nguyen citation out of any claim.</p>
+<h2>2. Reference pump and evidence boundaries</h2>
+<p>The target is a <strong>Pedrollo F 32/160B</strong>, three-phase, 50 Hz, 400 V line-to-line in star. The <a href="../research/level5/pedrollo_F_EN_50Hz.pdf">manufacturer publication</a> gives 2.2 kW output, 4.9 A listed current and a 2,900 rpm curve reference. The 230 V delta rating belongs to an alternate connection. At 415 V the chosen base gives 1.0375 per unit. Keep the 2021 selector revision separate.</p>
+<ul>
+<li>Begin with clean water and a wet pump. At 300 L/min, target 25 m total head, approximately 2.00 kW shaft input and 2.21 m chart NPSH. Water power is about 1.22 kW. At zero delivery the catalogue gives 31 m shutoff head. Shaft loss there is unknown.</li>
+<li>The head table supplies eight values. Seven shaft-power and suction values were digitized from curves. Derived efficiency is a consistency check. Never train on the curve and then count its fit as an independent experiment.</li>
+<li>Direct-on-line starting, two poles and a squirrel-cage motor are initial assumptions. Derive speed from torque and inertia. Do not force rated speed, fixed current or a predetermined fault response.</li>
+<li>The nominal pump does not yet have identified winding parameters, saturation, inertia, transient current, thermal constants, seal drag, loss-of-prime dynamics or a measured farm installation. Give each uncertain parameter a source, unit, admissible range, sensitivity test and owner before fitting. If no defensible range exists, flag the affected result.</li>
+</ul>
+<h3>What each dataset can answer</h3>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Verified material</th>
+<th>Intended use and constraint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../research/level5/step2b/creator.json">TU Graz CREATOR</a></td>
+<td>3.7 kW test motor, measured circuit parameters, no-load and locked-rotor files, six drive cycles</td>
+<td>Check the implementation of the motor equations. Different machine, vehicle-derived cycles and noncommercial terms.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/step2b/agh.json">AGH</a></td>
+<td>43 startup current traces including ten healthy starts, roughly 1,151 samples/s</td>
+<td>Check onset detection across voltage labels. Paired shafts add inertia. Do not infer running-pump voltage response.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/step2c/kirloskar_voltage.csv">Kirloskar study</a></td>
+<td>350 V delta, 3 HP, adjustable supply. Reported 8 A at 190 V.</td>
+<td>Compare qualitative voltage trends. No independent phase traces or confirmed constant-frequency record. No threshold transfer.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/nln_waveforms.csv">NLN Motor 2</a></td>
+<td>46 six-channel columns, including healthy and bearing conditions at 75% speed</td>
+<td>Check electrical acquisition. Speed-matched cases have different hydraulic loads. Equipment matching is inferred.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/step2c/motor4_summary.csv">NLN Motor 4</a></td>
+<td>29 healthy columns and 45 across nine restrictions at 70% speed</td>
+<td>Challenge fault naming. Hydraulic summaries are condition-level. No time-aligned suction pressure or confirmed cavitation onset.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/qb80_groups.csv">Delton QB-80</a></td>
+<td>180 recordings represented by 52,777 windows over nine dates, four local raw workbooks</td>
+<td>Compare patterns under restrictions and air entrainment. Current is held RMS. Pressure conversion is unreliable. Pump identity and date can reveal labels.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/cira_audit.csv">CIRA</a></td>
+<td>Eight unit-day files, 144,930 rows, 58,255 missing cells and gaps up to 172 s</td>
+<td>Investigate missing telemetry. Three 110 kW machines cannot provide a farm motor temperature target.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/18500146/ReadMe_RawData_HysteresisBasedStudyCavitationPump.txt">Oviedo</a></td>
+<td>19-sheet acoustic workbook</td>
+<td>Hold outside fitting and redistribution. The latest record and author README still disagree on the licence.</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="../research/level5/coverage.csv">original coverage matrix</a> is the initial survey. Use Step 2B and 2C as dated additions. Their data do not increase the number of independent target runs.</p>
+<h3>Why the control logic needs an uncertainty response</h3>
+<p>Motor 4 showed 21.39 A in the healthy reference, 14.36 A with strong inlet restriction and 14.60 A with a closed outlet. Those last two values differ by about 0.24 A. The measured outlet pressures were 0 and 1.7 bar respectively. The corresponding flows were 25 and 0 m³/h. The source labels cannot prove loss of prime. Each reported current is the median across trace columns of the mean of three channel RMS values. These figures come from the external rig.</p>
+<p>Use both cases to check whether an electrical-only classifier becomes overconfident. Keep true head and flow hidden from the classifier. An anomaly may justify a protective response even when the cause stays UNKNOWN. An alert should communicate what was observed and how certain the diagnosis is.</p>
+<h2>3. Implementation sequence</h2>
+<p>The week numbers are planning estimates from the <a href="#part3">active plan</a>. Start at Step 3. Record the build, inputs, command, exit status, test results and failures in the handoff after each milestone. The proposed paths below describe future work.</p>
+<h3>Step 3 • Compatibility and reproducibility • Week 1</h3>
+<ol>
+<li>Inventory Windows architecture, free disk, installed Python interpreters, compiler and OpenModelica paths. Save the list before changing anything. Python 3.12 already ran the research audits. Recheck the actual interpreter used for the simulator.</li>
+<li>Use one OpenModelica compiler and one pinned Modelica Standard Library. Export a switched load as a Windows x64 FMI 2.0 Co-Simulation FMU. Record solver and tolerances. Inspect the XML, platform binary, units, causality and input types.</li>
+<li>Create a separate Python environment for FMPy, numeric packages, scikit-learn, python-can and tests. Keep research dependencies and Blender's interpreter independent. Test loading, initialization, known input changes, step status, teardown and repeat execution from a fresh process.</li>
+<li>Compare the same supply step and switch opening in native OpenModelica and in Python. Repeat with a motor, shaft and wet pump. Test the actual project path with spaces. Inject malformed inputs and verify a failed solve is logged and excluded.</li>
+<li>Test two virtual CAN endpoints in one process. Load a local GLB in an offline Three.js viewer. Freeze versions and hashes only after tests pass. Rebuild in a clean environment and measure time and disk per simulated minute.</li>
+</ol>
+<p><strong>Exit evidence</strong> — Compatibility matrix, reproducible environment lock, FMU export recipe, native-versus-FMU overlay, repeatability log and resource estimate. If export fails, isolate the smallest failing model. File replay can support analysis but cannot demonstrate relay feedback.</p>
+<h3>Step 4 • Electrical plant and shaft • Week 2</h3>
+<ul>
+<li>Build one dynamic induction motor with a shared shaft, inertial load and friction. Use the CREATOR case first. Verify referred quantities, winding temperature, leakage and magnetizing curves, no-load losses and the sign convention for speed and torque.</li>
+<li>Use static tests and the two Artemis variants for setup, BCDC for development and both WLTP variants as proposed reserved checks. Group related derivatives and check input versus output clocks. Quantify speed, torque and power mismatch separately.</li>
+<li>Add a three-phase source, feeder impedance, switching delay and contactor state. Test start, rated load, coast-down, transient sag, recovery and phase loss. Verify that electrical demand can influence terminal voltage. A hardcoded inrush waveform cannot establish transient realism.</li>
+<li>Introduce a separate Pedrollo parameter file with all estimated values labelled. Verify per-unit scaling, phase order, direct-start assumptions and rated-slip plausibility.</li>
+</ul>
+<p><strong>Exit evidence</strong> — Parameter register, motor-only reference tests and energy balance, validation overlays, logged uncertainty and failing cases. Do not transfer CREATOR resistances or Grundfos inertia.</p>
+<h3>Step 5 • Hydraulic circuit, heat and acquisition • Weeks 3–4</h3>
+<ul>
+<li>Couple the pump to the rotating shaft. Combine pump head and shaft power with reservoir elevation, suction and delivery friction, fittings, pipe inertia, check valve and outlet valve. Verify the operating-point intersection for low, nominal and high static head. Derive reaction torque from the physical load, with a separate treatment of near-zero speed.</li>
+<li>Introduce loss of prime through the suction boundary and a documented wet-to-dry transition with residual drag. Treat partial priming, cavitation and thermal damage as uncertain wherever measurements are missing. Test wet shutoff and empty suction separately.</li>
+<li>Model copper, mechanical and casing losses with thermal storage and cooling. Account for loss terms once. Check coast-down against stored energy. Verify mass continuity and target integrated powered energy residual below 1% on reference runs.</li>
+<li>Simulate acquisition once. Test finite bandwidth, aliasing, drift, gain, clipping, quantization, jitter, dropout, channel swap and stuck values. Preserve plant truth, ideal electrical signals and sensor outputs as distinct channels.</li>
+<li>Compare communication steps of 200, 100 and 50 µs with identical sampling and commands. Target under 1% change in settled RMS current, speed, head and flow, under 2% in startup peak and under one decision interval in trip timing between the finest runs. Set absolute tolerances near zero.</li>
+</ul>
+<p><strong>Exit evidence</strong> — Coupled model, operating-point plots, dry-versus-wet state traces, conservation and convergence tests, sensor quality report. Verify physical behaviour before generating a large dataset.</p>
+<h3>Step 6 • Scenario generation and independent validation • Weeks 5–6</h3>
+<ol>
+<li>Define each run with a stable ID, model version, parameter hashes, seed, initial state, supply profile, load, disturbances, fault onset, severity and expected observation interval. The original plan proposes 120-second runs, at least five seeds per cell and about 300 core and 600 total runs. Confirm the final count from the actual matrix and time budget first.</li>
+<li>Test steady voltage, steps, ramps, oscillation, sag, recovery, imbalance and phase loss. Cross healthy operation, dry run, restriction, jam, wear and changing head with the electrical conditions. Hold out entire voltage profiles, severities, loads and parameter families. Treat combinations of faults separately.</li>
+<li>Group complete related runs before a proposed 60/20/20 train, development and test split. Store the split manifest and a separate external-recording register. Restrict calibration, scaling and feature selection to training or designated calibration data. Exclude ambiguous transition windows from training and report them separately in evaluation.</li>
+<li>Fit uncertain parameters only on matched calibration records. Align on an observed event with one predeclared rule. Freeze the model and preprocessing before independent testing. Specify measurement uncertainty, valid operating ranges and the number of independent sessions. Never optimize a time shift on a reserved trace.</li>
+<li>Continue simulation if the required target data remain unavailable. Record each missing channel as unverified. A <a href="../research/level5/step2c/data_request.md">request draft</a> is ready for possible future outreach. No outreach has occurred.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Proposed acceptance test on matched measurements</th>
+<th>Initial target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Per-phase current, active power, head and flow</td>
+<td>≤5% normalized mean absolute error each</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>≤2% normalized mean absolute error</td>
+</tr>
+<tr>
+<td>Startup current peak and time to 95% settled speed</td>
+<td>≤10% per event</td>
+</tr>
+<tr>
+<td>Temperature at the same physical sensor location</td>
+<td>≤5 °C mean absolute error</td>
+</tr>
+<tr>
+<td>Selected measurable harmonics above noise floor</td>
+<td>≤15% amplitude error per harmonic</td>
+</tr>
+</tbody>
+</table>
+<p>For settled nonzero signals, divide mean absolute error by mean absolute measured magnitude. Predeclare absolute limits for near-zero values. Publish bias, worst run and uncertainty alongside averages. A failure after unsealing requires a new independent dataset for any refit. A missing signal cannot receive a pass.</p>
+<p><strong>Exit evidence</strong> — Signed-off scenario matrix, immutable split IDs, data card, measured-versus-simulated plots where justified, failure register and condition-specific validation verdict. Keep model validation and classifier evaluation separate.</p>
+<h3>Step 7 • Rules, machine learning and communications • Weeks 7–8</h3>
+<ul>
+<li>Fit the healthy reference I_ref(V) at a documented load and define r = I_meas / I_ref(V). Check the ±5% nominal-load residual goal on independent healthy simulation runs. Reject tiny denominators and extrapolation. Test high and low head before interpreting an abnormal residual.</li>
+<li>Start with logistic regression, then test an SVM or small MLP. Compare voltage-only compensation with causal load proxies from electrical data. Tune confidence calibration and abstention on development runs. Include an explicit UNKNOWN outcome and a missing-model test. Never feed the label, simulator state, RPM, pressure, run ID or future samples into the electrical-only model.</li>
+<li>Implement STARTING, RUNNING, CONFIRMING, TRIP, RETRY, LOCKOUT and SENSOR_FAULT. R0 handles invalid sensing. R1 handles supply faults. R2 handles stall or overcurrent. R3 handles sustained underload. R4 combines corroborated hydraulic evidence and classifier advice, and needs rule evidence to trip. R5 logs advisory events. Set thresholds from declared evidence and document all timer resets.</li>
+<li>Check P1–P6 from the benchmark. Invalid required sensing during operation must request opening by the next supervisor tick. Explicit reset is required after lockout or sensor fault. The classifier alone cannot trip or veto hard rules. A persistent qualifying R3 condition must trip within 1 s plus one supervisor tick after the defined debounce. Verify link independence and frame/state consistency. Distinguish relay command time from contact motion.</li>
+<li>Encode status 0x100, event 0x101, heartbeat 0x102 and command 0x200. Freeze units, scaling, signedness, byte order, CRC-8 settings, counters, overflow behaviour and timeout handling in one interface specification. Test duplicates, reordering, stale commands, corruption, outages, reconnection and full queues. The simulated ESP32 gateway translates alerts and cannot directly operate the relay.</li>
+</ul>
+<p><strong>Exit evidence</strong> — Rule/state table, reproducible model bundle, calibration plots, six property checks, frame test vectors and closed-loop traces. Preserve failure cases and report PC timing as PC timing.</p>
+<h3>Step 8 • Benchmark, visualization and release • Weeks 9–10</h3>
+<table>
+<thead>
+<tr>
+<th>Comparison</th>
+<th>What must stay comparable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B0 fixed current, B1 voltage-scaled, B2 load reference and voting</td>
+<td>Same observation budgets and scenario families. Record calibration time and label B2 as a proxy.</td>
+</tr>
+<tr>
+<td>B3 compensated rules, B4 supervised classifier plus compensation</td>
+<td>Same hard rules and sensor inputs. Isolate the contribution from classifier advice.</td>
+</tr>
+<tr>
+<td>B5 ablations</td>
+<td>Remove compensation, context, spectral features or abstention one at a time. Test confirmation length and model size.</td>
+</tr>
+</tbody>
+</table>
+<p>Freeze the protocol before opening the test set. Compare diagnoses on identical pre-trip traces. For protection outcomes, give each controller its own closed-loop run with matched initial conditions and external events. A trip changes later plant behaviour. Report misses as misses and include real denominators for hours, events, seeds and runs.</p>
+<table>
+<thead>
+<tr>
+<th>Hypothesis</th>
+<th>Decision to record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1 • Fewer false trips</td>
+<td>At dry-run recall ≥0.95, support requires a ≥50% reduction in false trips per healthy pump-hour versus B0 with a paired 95% interval excluding zero. Withdraw the claim below 25% or if the interval includes zero. Report 25–50% as a partial effect that does not meet the support criterion. Report unreachable recall or an undefined relative change when baseline trips are zero.</td>
+</tr>
+<tr>
+<td>H2 • Added context</td>
+<td>Check a two-percentage-point gain and consistency across voltage and load splits. Predeclare the primary endpoint.</td>
+</tr>
+<tr>
+<td>H3 • Compact classifier</td>
+<td>Compare macro-F1, parameter count, stored size and PC latency. A loss over five percentage points misses the proposed criterion.</td>
+</tr>
+<tr>
+<td>H4 • Fault naming</td>
+<td>If partial-blockage naming F1 is below 0.60 or confounder confusion exceeds 30%, downgrade the claim to anomaly detection.</td>
+</tr>
+<tr>
+<td>H5 • Protection behaviour</td>
+<td>Report every invariant violation. Separate onset, confirmation, command and opening timestamps. The original target is p95 ≤1.5 s including the 1 s confirmation, with rejection over 2 s. Keep the stricter R3 timing check separate.</td>
+</tr>
+</tbody>
+</table>
+<p>Use at least five seeds, targeting ten. Pair controllers by scenario and seed. Bootstrap independent run groups and apply the original multiple-comparison correction to H1, H2 and H4. Report macro-F1, per-class precision and recall, AUPRC, unknown rate, coverage versus error, Brier score, confusion matrix, p50 and p95 latency, false trips per healthy hour and counts of numerical failures. Include negative findings.</p>
+<p><strong>Demonstration</strong> — First show a healthy dip and recovery inside the permitted envelope. Repeat with lost prime and show the request, contact opening, coast-down and alert. Repeat the second case with communications disabled. The trip sequence must stay the same. Finally replay severe inlet restriction and wet outlet shutoff so the audience can see why the fault name may be uncertain.</p>
+<p><strong>Viewer</strong> — Build offline GLB assets in Blender. Drive the Three.js shaft from recorded angle, water motion from signed flow and indicators from logged events. Display synchronized waveforms, uncertainty and active protection rule. Allow pause, seek, slower playback and paired comparisons. Keep live scenario edits outside the locked benchmark. A dropped display frame must never change the simulation.</p>
+<p><strong>Release evidence</strong> — Include a clean rebuild log, dependencies and solver versions, model files, scenario manifests, data dictionary, tests, failure log, comparison tables with confidence intervals, source permissions, report and offline demo. Publish only files with appropriate redistribution rights. Label synthetic and external measurements separately in every figure. If time runs short, defer presentation polish and optional fault types first.</p>
+<h2>4. Integration rules and files to create</h2>
+<table>
+<thead>
+<tr>
+<th>Proposed location</th>
+<th>Contents and authority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>plant/</code></td>
+<td>OpenModelica sources and export recipe. One coupled FMU owns all physical state.</td>
+</tr>
+<tr>
+<td><code>configs/</code></td>
+<td>Separate machine files, initial conditions, sensor definitions and protocol versions. Each field records SI unit, origin and uncertainty.</td>
+</tr>
+<tr>
+<td><code>sim/</code></td>
+<td>Python/FMPy coordinator, acquisition, features, rules, classifier adapter, CAN and gateway. The supervisor is the only writer of the contactor request.</td>
+</tr>
+<tr>
+<td><code>tests/</code></td>
+<td>Unit, numerical, interface, state-machine, safety and replay tests. Keep a small deterministic fixture for each.</td>
+</tr>
+<tr>
+<td><code>runs/&lt;run_id&gt;/</code></td>
+<td>Manifest, measured channels, separate truth, event log, warnings and replay data. Avoid overwriting completed runs.</td>
+</tr>
+<tr>
+<td><code>results/</code></td>
+<td>Tables, uncertainty, validation decisions, model cards and report figures. Record generating inputs and code revision.</td>
+</tr>
+<tr>
+<td><code>viewer/</code></td>
+<td>Local HTML and Three.js assets plus GLB and downsampled reads. No dependency on animation timing for numerical steps.</td>
+</tr>
+</tbody>
+</table>
+<p>Use an integer clock. At each boundary apply scheduled inputs and the previously issued command, advance the FMU once, then acquire the resulting sample. The initial 200 µs interval gives 5 kHz. Use the last 1,000 samples for each 200 ms feature window. Evaluate hard protection on a separate causal fast path. A one-second persistence test must use simulated elapsed time. Define the fast supervisor period and physical opening delay explicitly before testing.</p>
+<p>The electrical interface uses instantaneous line-to-line volts and line amps with documented phase sequence and tap position. Reconcile external phase references before calculating power. Internally use rad, rad/s, N·m, m³/s, Pa absolute and K. Convert to display quantities only at the boundary. A quality mask must distinguish injected sensor loss from an invalid numerical solution. Abort and log a failed numerical run.</p>
+<h2>5. After the simulation project</h2>
+<p>If matched recordings become available, reopen the evidence audit before changing the target machine. Require repeat runs, machine ID, supply configuration, synchronized voltage and current, RPM, inlet and outlet pressure, flow, uncertainty and a verified loss-of-prime event. Record the licence and ensure calibration and independent evaluation remain disjoint. Report any validation only within the demonstrated range.</p>
+<p>Possible later work includes hardware-in-the-loop comparison, embedded timing and memory measurements, physical CAN testing, real sensing and supervised field evaluation. These require a new scope and suitable facilities. No current artifact qualifies the design for operating equipment. A separate CFD investigation would only be useful if it supplies parameters that can be independently checked.</p>
+<h2>6. Maintenance</h2>
+<p>Update this record and <a href="#part2">the handoff</a> when a milestone has test evidence. Keep the <a href="#part3">active engineering checklist</a> aligned. For extensions to Step 2C add a new versioned evidence folder, preserve raw material and update hashes. A change to a source dataset must not silently rewrite a claimed result. All paths in section 4 are proposed until the corresponding files exist.</p></article><article id="part2"><small>CHAPTER 02 / 07</small><h1>Pump Guardian | Development handoff</h1>
+<p><strong>30 December 2026 · Research and data audit complete through Step 2C. Step 3 has not started.</strong></p>
+<p>Open the <a href="#part1">project record</a> for the complete technical history, evidence, future work and acceptance tests. Use <a href="#part3">09</a> to track engineering tasks. The <a href="../07_simulation_only_scope.md">scope</a> and <a href="../06_simulation_plan.md">benchmark</a> preserve the hypotheses and test definitions. The four-week Python-only proposal has been superseded for implementation.</p>
+<h2>Resume here</h2>
+<p><strong>First deliverable</strong> — a reproducible compatibility report demonstrating that Python can advance a Windows x64 OpenModelica FMU and that the same inputs produce comparable native and imported behaviour. Do this before investing in a dashboard, datasets of simulated runs or model training.</p>
+<ol>
+<li>Record the current working directory, interpreter and OS architecture, available disk, compiler location, OpenModelica version and installed Modelica library. Unknown items remain unverified. Existing Python 3.12 research scripts ran successfully. This does not establish an FMU runtime.</li>
+<li>Establish an isolated simulator environment. Record the exact interpreter, resolved versions, dependencies and hashes. Leave research scripts and Blender's Python independent. Package versions are intentionally undecided until the smoke tests pass.</li>
+<li>Build a simple switched load first. Export FMI 2.0 Co-Simulation with an explicit solver. Inspect modelDescription.xml and the Windows binary. Verify units, variable direction, numeric types and initial states. A Model Exchange-only file cannot use the proposed stepping loop.</li>
+<li>Run identical input schedules in native OpenModelica and FMPy. Include start, a recoverable dip, restoration and switch opening. Log step status, input tick, current, power and contact state. Compare timestamps and waveform differences. Verify event order, current decay and resource cleanup on exit.</li>
+<li>Repeat from a new process in this folder with spaces. Confirm that a missing variable, invalid unit and failed solver step are rejected visibly. If the loader fails, record missing DLLs and bitness before changing software. If traces diverge, check phase definitions, initialization, held input timing and solver tolerances before changing the plant.</li>
+<li>Repeat with a representative motor coupled to a wet pump. A load-only result is a partial pass. For solver problems reduce the model to the smallest failing connection and record the failure. Do not clip simulated slip or overwrite current to force agreement.</li>
+<li>Check a virtual CAN send, receive, loss and timeout with both endpoints in the same process. Separately test one local uncompressed GLB with matching Three.js core and addons. No physical bus or microcontroller timing can be inferred.</li>
+<li>Recreate the tested environment and reproduce one run. Measure disk per simulated minute, wall time per simulated minute and peak memory before committing to the full matrix.</li>
+</ol>
+<h3>Compatibility worksheet</h3>
+<p>Every row starts pending. Replace a status only with a dated command, input hash, observed result and log location. A blocked viewer need not stop electrical modelling.</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Evidence needed for a pass</th>
+<th>State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Environment</td>
+<td>Exact toolchain, interpreter, architecture, dependencies and clean rebuild</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>FMI export</td>
+<td>FMU, metadata check, solver and native source hash</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Switched load</td>
+<td>Native and FMU overlays with explicit tolerances</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Coupled plant</td>
+<td>Stable wet operation, supply dip and causal contactor response</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Repeatability</td>
+<td>Second process, actual project path and same schedule</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Failure handling</td>
+<td>Rejected malformed inputs and retained invalid-run logs</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Messaging</td>
+<td>Local event round trip and timeout independent of the plant clock</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Offline view</td>
+<td>Local geometry and trace displayed without network requests</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Compute budget</td>
+<td>Runtime, RAM, storage and revised feasible run count</td>
+<td>Pending</td>
+</tr>
+</tbody>
+</table>
+<h2>Preserve these decisions</h2>
+<ul>
+<li><strong>Machine identity</strong> — Pedrollo F 32/160B, 400 V star, 50 Hz. Do not silently revert to the earlier 415 V example or the 2021 selector values. Keep other machines' constants in their own files.</li>
+<li><strong>Control authority</strong> — One physical plant, one Python simulation clock, one deterministic supervisor issuing contactor requests. The classifier may abstain and cannot independently issue or veto a trip. The alert gateway and viewer have no direct actuator path.</li>
+<li><strong>Evidence</strong> — Treat high head, a closed discharge valve, restricted suction, air ingestion and loss of prime as distinct scenarios. Preserve unknown labels. Never report synthetic dry-run recall as measured performance.</li>
+<li><strong>Isolation</strong> — Calibration, development and final evaluation groups must be separate before fitting. Never pool thousands of correlated windows as independent experiments. Keep failed runs and unsuccessful tests in the results.</li>
+<li><strong>Boundaries</strong> — Simulation only. No operational control of equipment, physical testing or external outreach is part of the current work. The <a href="../research/level5/step2c/data_request.md">draft</a> is unsent.</li>
+</ul>
+<h2>Reproduce the existing research checks</h2>
+<p>Run from the project root in PowerShell with Python 3.12 and the existing audit packages (NumPy, pandas, PyMuPDF and openpyxl). These are real data-audit commands. They regenerate derived CSVs, so use a working copy if you need to preserve local edits to those tables.</p>
+<pre><code class="language-powershell">python -X utf8 scripts/audit_level5_sources.py
+python -X utf8 scripts/audit_step2b.py
+python -X utf8 scripts/audit_step2c.py
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Latest local verification</th>
+<th>Outputs and limitations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial audit</td>
+<td>Passed, 44 checksum entries match</td>
+<td>Curve, QB-80 groups and timing, Motor 2 RMS, CIRA summary. The original coverage table is a separate evidence assessment.</td>
+</tr>
+<tr>
+<td>Step 2B</td>
+<td>Passed, published MD5 values and ZIP integrity checked</td>
+<td>43 starts, 24 drive-cycle CSVs and 24 distinct DOI strings. No executable code from downloaded packages was run.</td>
+</tr>
+<tr>
+<td>Step 2C</td>
+<td>Passed, 41 checksum entries match</td>
+<td>10 Motor 4 conditions, 74 trace columns, 27 distinct DOI strings. Reads the extracted arrays without the full upstream archive.</td>
+</tr>
+</tbody>
+</table>
+<p>All three audits ran in an isolated working copy. The regenerated CSVs matched the project files byte for byte. The checksum lists cover their named files. Step 2B uses the downloaded metadata and ZIP checks. The historical DOI audit was read from disk. No live DOI resolution was repeated in this documentation pass.</p>
+<h3>Maintenance rules</h3>
+<ul>
+<li>Start with <a href="../README.md">README</a>. When a stage changes, update this handoff, the status table in <a href="#part1">13</a> and the relevant boxes in <a href="#part3">09</a>.</li>
+<li>For reports 03–06 and 08, edit the originals in <code>report_src/</code> and regenerate the root copies. The renderer rewrites those five reports and the citation-usage file. Do not renumber citations manually.</li>
+<li>Refresh the offline handbook after changing the project record, evidence notes, plan or handoff. The handbook builder uses the Python Markdown package.</li>
+</ul>
+<pre><code class="language-powershell">python -X utf8 scripts/render_report.py
+python -X utf8 scripts/build_handbook.py
+</code></pre>
+<h3>Record the next result</h3>
+<p>Append the milestone and date, what was actually run, machine and dataset IDs, commands, dependency versions, expected and observed values, passed and failed assertions, artifact paths, limitations and the next unresolved decision. If there are no measured results, keep the milestone pending. Do not replace raw records or the underlying research snapshots with generated data.</p></article><article id="part3"><small>CHAPTER 03 / 07</small><h1>Pump Guardian | Level 5 simulation plan</h1>
+<p><strong>Goal</strong> — Determine whether voltage compensation reduces false trips without missing dry runs on a small agricultural pump. Build a coupled physical model, calibrate it with measured data and test it against independent recordings. A convincing animation or a high synthetic classification score cannot establish physical accuracy.</p>
+<ul>
+<li><strong>Status</strong> — Proposed engineering plan. No implementation, dependency lock, validation result or physical deployment is implied.</li>
+<li><strong>Scope</strong> — Keep <a href="../07_simulation_only_scope.md">the simulation-only boundary and H1–H5</a> and <a href="../06_simulation_plan.md">the benchmark methods</a>. Use existing public measurements offline. No new field trials, live machinery, physical CAN or safety certification. Document the use of external records separately from the synthetic benchmark.</li>
+<li><strong>Planning assumption</strong> — Start with one direct-on-line, three-phase, 50 Hz squirrel-cage motor driving a centrifugal pump. Use the Pedrollo F 32/160B, 2.2 kW, 400 V star. A 415 V run is a voltage variation. The starting arrangement and internal machine parameters remain assumptions. Give any single-phase or inverter-driven system a separate model and validation report.</li>
+<li><strong>Definition</strong> — Level 5 is a project milestone, not an industry certification. Award it only for measured channels, conditions and machines that pass the independent tests below. Report unsupported cases as exploratory.</li>
+</ul>
+<h2>1. Establish what can be validated | Week 1</h2>
+<p><strong>Steps 1–2C</strong> — <a href="#part5">Motor references</a>, <a href="#part6">restriction data</a> and <a href="#part1">consolidated status</a>. Step 3 is next.</p>
+<p><strong>Initial results</strong> — <a href="#part4">Equipment selection and measurement audit</a>. A pump and secondary datasets have been selected. Keep the matching-machine and independent evaluation requirements open.</p>
+<ul>
+<li>☐ Find one matching pump and motor with published ratings, pump head versus flow, shaft power or efficiency versus flow, rated speed, suction requirements and recorded operating data. Prefer records with simultaneous three-phase voltage and current, speed, flow, suction and discharge pressure, timestamps and fault annotations. Include source impedance and pipe geometry where available.</li>
+<li>☑ Complete the initial source inventory, recorded checksums and three local audit scripts. Keep missing values and licensing conflicts visible.</li>
+<li>☐ Audit each source for licence, revision, machine ID, drive type, supply, sampling rate, instrument uncertainty, units, operating points, repeat runs and usable fault labels. Record every parameter as measured, manufacturer-specified, fitted or assumed. Give estimates plausible bounds.</li>
+<li>☑ Inspect <a href="https://research.utwente.nl/en/datasets/motor-current-and-vibration-monitoring-dataset-for-various-faults/">University of Twente pump recordings</a> for electrical comparisons. Channel checks are complete. The drive topology remains unverified and there is no controlled voltage sweep. The <a href="https://zenodo.org/records/18479728">CIRA dataset</a> describes 110 kW motors and eight files across units A–C. Reserve it for industrial context. Do not transfer its absolute targets to a small farm pump.</li>
+<li>☐ Before fitting, split complete recording sessions into calibration, development and sealed evaluation groups. Keep derivatives of one recording together. Store file checksums, split IDs and allowed uses. Prefer independent repeat sessions at nominal voltage, changed voltage and changed hydraulic load. Require matched fault recordings for any fault-specific physical claim.</li>
+<li>☑ Produce a <a href="../research/level5/coverage.csv">coverage table</a> with one row per machine, regime and signal. Record the source, independent run count, uncertainty, acceptance limit and verdict. A pump curve used for fitting cannot also serve as independent validation.</li>
+<li><strong>Decision</strong> — If matched recordings are missing, continue the coupled Level 4 simulation. Report any independently supported subsystems separately. If recorded voltage never varies, the voltage robustness claim remains simulation-only. Never combine unrelated machines into one measured reference.</li>
+</ul>
+<h2>2. Assign one owner to each task</h2>
+<table>
+<thead>
+<tr>
+<th>Owner</th>
+<th>Sole responsibility</th>
+<th>Boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenModelica + Modelica Standard Library</td>
+<td>Solve grid, motor, shaft, pump, water circuit, heat and physical contactor dynamics together</td>
+<td>Export one Windows x64 FMI 2.0 Co-Simulation unit (FMU) with its own solver. Keep the native model as a numerical reference.</td>
+</tr>
+<tr>
+<td>Python 3.12 x64 + FMPy</td>
+<td>Schedule experiments, advance the FMU, apply input events and record outputs</td>
+<td>One coordinator owns simulation time. No second integration of plant states in Python.</td>
+</tr>
+<tr>
+<td>NumPy, SciPy and pandas</td>
+<td>Simulate acquisition, fit parameters offline, extract features and analyse results</td>
+<td>Exchange numeric arrays and versioned files. Never replace plant outputs with fault-specific current templates.</td>
+</tr>
+<tr>
+<td>scikit-learn</td>
+<td>Train, calibrate and evaluate small classifiers</td>
+<td>Return probabilities and an advisory label or UNKNOWN. No relay access.</td>
+</tr>
+<tr>
+<td>Python supervisor</td>
+<td>Enforce R0–R5, trip, retry and lockout</td>
+<td>Sole writer of the contactor request. The FMU determines physical contact state.</td>
+</tr>
+<tr>
+<td>python-can VirtualBus + Python gateway</td>
+<td>Exercise frame encoding, loss, heartbeat and farmer alerts</td>
+<td>Both endpoints run on one channel in the same Python process per run. No physical bus timing claims.</td>
+</tr>
+<tr>
+<td>Blender → GLB → Three.js</td>
+<td>Author the pump geometry offline and display recorded results</td>
+<td>Blender is a build tool. The viewer reads time-stamped data and never runs physics or controls the relay.</td>
+</tr>
+<tr>
+<td>pytest</td>
+<td>Run contract, numerical, safety and reproducibility tests</td>
+<td>Run headless without a browser, broker or GPU.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Keep out of the core build</strong> — MATLAB, Simulink, Wokwi, a second Modelica runtime, OpenFOAM, Streamlit, a database and a cloud service. A future CFD study may supply reviewed offline parameters. It must not become a second live hydraulic solver.</li>
+<li><strong>Evidence for the interfaces</strong> — <a href="https://openmodelica.org/doc/OpenModelicaUsersGuide/latest/fmitlm.html">OpenModelica FMI export</a>, <a href="https://github.com/CATIA-Systems/FMPy/blob/main/src/fmpy/examples/custom_input.py">FMPy manual stepping example</a>, <a href="https://doc.modelica.org/Modelica%204.0.0/Resources/helpDymola/Modelica_Fluid_Machines.html">Modelica shaft-driven pump</a>, <a href="https://python-can.readthedocs.io/en/stable/interfaces/virtual.html">virtual CAN limitations</a> and <a href="https://threejs.org/docs/pages/GLTFLoader.html">Three.js GLTFLoader</a>. These describe interfaces. The tests below establish whether the selected builds work together.</li>
+</ul>
+<h2>3. Prove compatibility before modelling the full pump | Week 1</h2>
+<ul>
+<li>☐ Use one stable Windows x64 OpenModelica installation with its matching compiler. Pin one compatible Standard Library version. Build in a short local path and test from the actual project path with spaces. Avoid global compiler and DLL search-path changes.</li>
+<li>☐ Isolate the simulator in its own Python 3.12 x64 environment. Leave the existing research scripts and Blender's bundled Python independent. Resolve the core dependencies together, run dependency checks and lock exact versions and hashes after passing tests. Record OS, compiler, library, solver, FMU build flags and package versions.</li>
+<li>☐ Export a minimal switched electrical load, then a representative motor with shaft and wet pump. Inspect the FMU metadata for FMI 2.0 Co-Simulation, win64 binary, input/output names, types, causality and units. Reject a Model Exchange-only export. Select and verify the internal solver explicitly, starting with CVODE where supported.</li>
+<li>☐ From FMPy, initialize, start, apply a sag, restore supply, open the contactor, check current decay, terminate and repeat in a fresh process. Compare with native OpenModelica using exactly the same prescribed event times. Check missing DLLs, solver failures and repeatability. Test a malformed input and a failed step. Mark failed runs invalid and retain logs.</li>
+<li>☐ Exercise one virtual CAN event and timeout in the same process. Load one local GLB and trace in an offline browser using a local static server. Pin Three.js core and addons to the same release. Use uncompressed GLB initially to avoid decoder dependencies.</li>
+<li>☐ Rebuild in a clean environment from the lock and repeat. Log pass/fail per component in a compatibility matrix. Measure wall time and disk use per simulated minute before scheduling large sweeps.</li>
+<li><strong>Stop condition</strong> — If the coupled FMU fails, isolate the failing component in a minimal model, check initialization and solver settings, then retest. Native Modelica export to a trace file can support offline analysis while blocked. Label this as replay only. It cannot prove that a trip changes the running plant.</li>
+</ul>
+<h2>4. Freeze the signal and timing contract</h2>
+<ul>
+<li><strong>Inputs</strong> — A versioned scenario file specifies motor and pump IDs, seed, event ticks, supply magnitude in per unit of rated line-to-line RMS, frequency in Hz, phase disturbances, valve fraction in [0,1], source level in m and mechanical disturbances in N·m. The supervisor supplies a separate Boolean contactor request. Generate the AC waveform inside the plant.</li>
+<li><strong>Measurement path</strong> — Define voltage tap location and phase sequence. Use instantaneous terminal line-to-line voltages Vab, Vbc, Vca in V and line currents Ia, Ib, Ic in A. Keep RMS and peak fields distinct. For a three-wire system compute total power with a consistent two-wattmeter convention, for example Vab × Ia − Vbc × Ic. Test against a balanced load with known power factor.</li>
+<li><strong>Truth path</strong> — Store shaft angle in rad, speed in rad/s, torque in N·m, flow in m³/s, absolute pressure in Pa, temperature in K, fault onset, severity and actual contact state separately. Convert to RPM, L/min, bar and °C only for display. Test that the classifier cannot see truth, future data, file names or scenario IDs.</li>
+<li><strong>Clock</strong> — Start with a 200 µs communication interval and 5 kHz acquisition. Use integer ticks and derive FMI time from tick × interval. The internal solver may substep. At tick k apply scheduled inputs and the existing relay request, advance once, then sample at k+1. Newly computed requests take effect at the next interval boundary. Never advance the model from wall time, CAN timestamps or animation frames.</li>
+<li><strong>Timing</strong> — Evaluate sensor validity and hard protection on the fast path as samples arrive, with explicitly specified causal filters and delays. Feature windows contain 1,000 past samples (200 ms, ten cycles at 50 Hz). Use a 200 ms classifier stride initially. Count one second of sustained qualifying evidence in simulation time. Reset on recovery or invalid input. Log onset, first evidence, confirmation, command, contact opening and alert separately.</li>
+<li><strong>Files</strong> — Store each run under a unique ID with a versioned JSON manifest, numeric NPZ traces, separate truth data, event log and downsampled JSON replay. Record checksums, seeds, parameter sources, steps, thresholds and code revision or source hash. Reject missing fields, bad units, non-finite plant states and out-of-order timestamps. Mark intentional sensor dropouts explicitly.</li>
+</ul>
+<h2>5. Build and verify the plant | Weeks 2–4</h2>
+<ul>
+<li>☐ <strong>Week 2, electrical and mechanical</strong> — Model three-phase source impedance, cable losses, contactor, dynamic induction machine, inertia, friction and shaft coupling. Include starting current, slip and torque transients. Verify no-load, rated load, acceleration, coast-down, phase sequence, sag and recovery. Avoid unconditional slip clipping or assuming current always changes monotonically with voltage.</li>
+<li>☐ <strong>Week 3, hydraulics</strong> — Connect the motor shaft to the pump so hydraulic torque feeds back into motor speed. Use measured head and power curves, reservoir level, suction and delivery elevation, pipe friction, local losses, fluid inertia, check valve and delivery valve. Verify the pump/system curve intersection at several speeds and valve settings. Test zero speed, startup against static head and zero delivery flow without division by zero. Preserve shutoff losses.</li>
+<li>☐ <strong>Week 4, thermal and sensors</strong> — Couple copper and mechanical losses to a thermal network with ambient cooling and temperature-dependent winding resistance. Avoid counting losses twice. Add sensor bandwidth, gain, offset, saturation, quantization, jitter and noise only once. Check aliasing with oversampled reference traces before accepting spectral features.</li>
+<li>☐ <strong>Fault causes</strong> — Sweep discharge restriction from 10% to 60% with a defined valve characteristic. Separate suction restriction, high static head, shutoff, mechanical jam, wear, electrical imbalance, phase loss and sensor failure. Compare healthy voltage changes with a fault at the same voltage. Include combined faults and recovery.</li>
+<li>☐ <strong>Dry run and cavitation</strong> — A flooded, single-phase liquid pump model alone cannot validate loss of prime. Add a documented transition from wet to partially primed to dry operation with defensible residual drag and thermal losses. Compare available and required suction head for cavitation risk. Treat unknown two-phase behaviour and unmeasured vibration signatures as uncertain. Never inject a class-specific spectral marker directly into measured current.</li>
+<li><strong>Numerical acceptance</strong> — Compare native and exported models under the same prescribed inputs. Repeat at 200, 100 and 50 µs communication steps, retaining identical physical sampling and controller cadence. Tighten internal tolerances separately. Initial targets are under 1% change in settled RMS current, speed, head and flow between the finest two runs, under 2% in startup peak and under one controller decision interval in trip timing with unchanged event order. Use rated-scale absolute tolerances near zero. Investigate missed events even if averages pass.</li>
+<li><strong>Conservation</strong> — Check mass continuity and integrated energy from electrical input through stored energy, hydraulic work and losses. Define the control volume and sign convention first. Target residual below 1% of input energy over powered reference runs. Check zero-input coast-down against initial stored energy. Report residuals and every failed run.</li>
+</ul>
+<h2>6. Calibrate and challenge the model | Weeks 5–6</h2>
+<ul>
+<li>☐ Fit bounded parameters on calibration recordings only. Fit steady pump curves and motor losses first, then transients and thermal constants where recordings permit. Track unidentifiable parameters as ranges. Compare results across plausible parameter sets and the original ±20% sensitivity study where physically valid.</li>
+<li>☐ Match voltage waveforms, load, starting state, temperature, sensor bandwidth and sample rate. Align to an observed event using a rule fixed on development data. Do not shift each test waveform to minimize error.</li>
+<li>☐ Freeze model, processing, tolerance definitions and test IDs before evaluating independent recordings. Record the denominator, instrument uncertainty and operating range for each metric. A missing measurement receives <strong>unverified</strong>.</li>
+<li>☐ Evaluate the proposed limits below per regime. Use the mean absolute error divided by the mean absolute measured magnitude for nonzero steady signals. Use absolute error near zero with a predeclared instrument-based limit. Evaluate peaks and durations per event. Report run counts, worst cases, bias, uncertainty and overlays as well as averages.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Measured quantity</th>
+<th>Proposed initial acceptance limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Settled line RMS current per phase and active power</td>
+<td>≤5% each</td>
+</tr>
+<tr>
+<td>Settled shaft speed</td>
+<td>≤2%</td>
+</tr>
+<tr>
+<td>Settled head and flow</td>
+<td>≤5% each</td>
+</tr>
+<tr>
+<td>Starting current peak and acceleration time to 95% of settled speed</td>
+<td>≤10% each</td>
+</tr>
+<tr>
+<td>Temperature at a matching sensor location</td>
+<td>≤5 °C mean absolute error</td>
+</tr>
+<tr>
+<td>Selected harmonics above the instrument noise floor</td>
+<td>≤15% amplitude error per selected harmonic</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Level 5 decision</strong> — For the coupled pump claim, require independent electrical, speed and hydraulic measurements on the same machine across nominal and changed load and supply, plus transient records for any transient claim. Require measured dry-run onset and current response for a dry-run realism claim. Publish pass, fail or unverified for each condition. A failed test remains in the report. Any refit needs a new untouched evaluation set. These limits are engineering proposals, not measured results.</li>
+</ul>
+<h2>7. Close the protection loop and evaluate AI | Weeks 7–8</h2>
+<ul>
+<li>☐ First run a voltage sag and recovery with healthy water delivery, then repeat with loss of prime at the same voltage. Compare measured current, healthy reference, residual, speed, flow and trip decision on one plot. Demonstrate that a confirmed trip opens the contactor and the shaft coasts down. Check that restoring voltage cannot bypass lockout.</li>
+<li>☐ Fit I_ref(V) on healthy training runs at a defined load. Compute r = I_meas / I_ref(V) using matching RMS definitions. Flag out-of-range voltage, tiny denominators and invalid sensors. Check the original ±5% residual target at nominal load on independent healthy simulation runs. Vary head separately to test ambiguity.</li>
+<li>☐ Implement R0–R5 and P1–P6 from the original protocol. Test simultaneous faults, post-sag grace, intermittent evidence, retry limits, manual reset, stale signals, sensor failure, classifier failure and UNKNOWN. The classifier may advise R4. It cannot override hard trips. A communication outage cannot prevent local protection.</li>
+<li>☐ Keep CAN status 0x100, event 0x101, heartbeat 0x102 and command 0x200. Define payload length, byte order, scaling, sequence, checksum and timeout before coding. Inject deterministic delay, loss, corruption, duplicates and stale commands using simulation ticks. Reject unsafe commands. Run the gateway and supervisor endpoints in one process with separate bus instances. Verify unchanged local trip timing with the gateway disconnected.</li>
+<li>☐ Train logistic regression first, then compare SVM or a small MLP. Use the original 60/20/20 grouped synthetic split with held-out operating profiles. Group related seed variants and overlapping windows together. Keep the external physical evaluation separate. Select thresholds and UNKNOWN behaviour on validation only.</li>
+<li>☐ Compare B0–B5 on identical pre-trip traces for diagnostic metrics. For closed-loop outcomes, rerun each arm from matching initial conditions with identical external disturbances and seeds. After a trip the trajectories can diverge. Never reuse another controller's post-trip waveform as a live response.</li>
+<li>☐ Freeze H1–H5, thresholds, seeds and exclusions before the final test. Use at least five seeds, target ten. Report false trips per healthy pump-hour at dry-run recall ≥0.95, onset-to-trip and confirmation-to-trip latency, macro-F1, AUPRC, confusion including UNKNOWN, coverage, calibration, paired run-level confidence intervals and the planned multiple-test correction. Report missed trips separately. If the recall target is unreachable, say so. Label all controller scores <strong>simulation-only</strong>.</li>
+</ul>
+<h2>8. Demonstrate and release | Weeks 9–10</h2>
+<ul>
+<li>☐ Build an offline Three.js replay of the tank, valve, motor, shaft, pump, pipes and contactor. Drive shaft position from recorded angle, flow cues from signed flow, water level from the reservoir and alarms from event timestamps. Preserve event boundaries and transient peaks when downsampling. Mark slow motion and unvalidated effects visibly.</li>
+<li>☐ Provide pause, scrub, side-by-side baseline comparison and synchronized traces. For interactive experiments, collect scenario edits into a new validated input file, run the same coordinator and load the new result. Keep edited demos outside the locked benchmark. A dropped display frame must never alter physics.</li>
+<li>☐ Package model sources, pinned dependencies, setup and rebuild instructions, test fixtures, data provenance, split manifest, reproducible experiment command, failed-run log, validation matrix, controller report and offline replay. Respect source redistribution licences. Verify one clean rebuild and one complete replay with networking disabled after dependencies are staged.</li>
+<li>☐ Prioritize measured validation, solver checks and protection tests if the schedule slips. Defer graphics and extra fault classes first. The ten-week estimate depends on data access and measured simulation throughput.</li>
+</ul>
+<h2>First demonstration to build</h2>
+<ul>
+<li><strong>Case A</strong> — Start a primed pump and apply a recoverable supply dip inside the allowed protection envelope. Show the voltage, current, residual and recovery.</li>
+<li><strong>Case B</strong> — Repeat the same supply trace and remove suction after recovery. Show hydraulic torque, measured current, confirmation timer, trip request, contact opening, coast-down and alert.</li>
+<li><strong>Case C</strong> — Repeat B with all CAN messages dropped. The local trip sequence must match B. Record the missing remote alert.</li>
+<li><strong>Evidence</strong> — Save synchronized traces, assertions and manifests for all three. Call this an integration demonstration until the corresponding measured-data tests pass.</li>
+</ul></article><article id="part4"><small>CHAPTER 04 / 07</small><h1>Pump Guardian | Reference pump and measured data</h1>
+<blockquote>
+<p>The initial coverage table predates the additional motor and restriction datasets. See the <a href="#part1">combined record and roadmap</a> for current decisions and the next milestone.</p>
+</blockquote>
+<p><strong>Week 1 • Steps 1 and 2 • 30 December 2026</strong></p>
+<p><strong>Use the Pedrollo F 32/160B at 400 V, 50 Hz as the first simulation reference.</strong> The manufacturer lists agriculture and irrigation for this series and provides curves for the exact three-phase variant. The evidence supports starting a coupled model. <strong>There are zero matched independent experimental runs for this pump in the collected files.</strong> The Level 5 validation criterion remains open. No parameter fitting, AI training, simulator installation or equipment testing was performed.</p>
+<h2>1. Equipment selection</h2>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Evidence and decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_EN-datasheet_50Hz.pdf">Pedrollo F 32/160B, F series 50 Hz</a></td>
+<td>Selected. Nominal 3 HP class, three-phase current ratings, head table, shaft power, efficiency contours, suction curve and mechanical dimensions in the same publication.</td>
+</tr>
+<tr>
+<td><a href="https://eshop.kirloskarpumps.com/monobloc-pump-kds-335-3-hp-three-phase-415-volts-size-65-mm-x-50-mm.html">Kirloskar KDS 335++ 65 × 50</a></td>
+<td>Stronger fit for an explicitly Indian 415 V scenario. The listing identifies the 3 HP variant, but the <a href="https://www.kirloskarpumps.com/kirloskar-pumps/wp-content/uploads/2024/12/KDS_GMC-Three-Phase-Monobloc-Pump.pdf">series PDF</a> download returned HTTP 503. Equivalent curve coverage and matched recordings were not established. Keep separate.</td>
+</tr>
+<tr>
+<td>Grundfos NK 80-250/270 with MG160MA</td>
+<td>Strong secondary reference for the Dutch bench. Its 11 kW motor has starting-current, torque and inertia data. Do not scale those constants to the Pedrollo.</td>
+</tr>
+<tr>
+<td>Delton QB-80, 0.5 HP, 220 V</td>
+<td>Closest small-pump fault evidence collected. The rig has three pumps in parallel and lacks recorded three-phase voltage. Use for qualitative hydraulic comparisons.</td>
+</tr>
+</tbody>
+</table>
+<h3>Reference values for model inputs</h3>
+<p>See the <a href="../research/level5/pedrollo_F_EN_50Hz.pdf">archived manufacturer sheet</a>. Page numbers below are PDF pages. Select <strong>F</strong>, not the single-phase Fm, and use <strong>B</strong> throughout.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Value</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Motor rating, frequency, curve speed</td>
+<td>2.2 kW output, 3 HP, 50 Hz, 2,900 rpm</td>
+<td>pp. 2–3. The speed is a curve reference, not a fixed shaft command.</td>
+</tr>
+<tr>
+<td>Nominal electrical case</td>
+<td>400 V line-to-line RMS, star, 4.9 A listed current</td>
+<td>p. 15. The alternative 230 V delta listing is 8.5 A. The catalogue current is not a healthy current at every load.</td>
+</tr>
+<tr>
+<td>Hydraulic range</td>
+<td>100–400 L/min, head 30.5–18 m, shutoff head 31 m</td>
+<td>p. 3, zero suction height. Shutoff is a wet zero-flow point, not loss of prime.</td>
+</tr>
+<tr>
+<td>Suction and operating limits</td>
+<td>Series suction lift up to 7 m, casing pressure limit 10 bar, clean water</td>
+<td>p. 1. Available NPSH depends on pressure, elevation, losses and temperature. Do not set suction lift to 7 m by default.</td>
+</tr>
+<tr>
+<td>Construction</td>
+<td>Close coupled, DN50 inlet, DN32 outlet, dimension f = 436 mm, mass 36 kg</td>
+<td>pp. 1, 17. The full assembly mass cannot determine rotating inertia.</td>
+</tr>
+<tr>
+<td>Motor construction</td>
+<td>IE3, insulation F, IP55</td>
+<td>pp. 1, 3. Inverter compatibility does not identify the starting arrangement of an actual installation.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../research/level5/pedrollo_curve.csv">Machine-readable curve</a> contains eight tabulated head points and seven estimates each for shaft power and NPSH. The audit interpolates the page 3 vector curves against the plot axes, checks plotted head against the printed table within 0.5 m, and leaves uncharted shutoff power and NPSH blank. Reported digits reflect extraction precision. The catalogue cites EN ISO 9906 Grade 3B for performance curves. Instrument uncertainties for an individual machine are unknown.</p>
+<p><strong>First steady operating point</strong> — At 300 L/min (0.005 m³/s), use head 25 m, approximately 2.00 kW shaft input and approximately 2.21 m chart NPSH. At an assumed water density of 998.1 kg/m³ and g = 9.80665 m/s², hydraulic power is about 1.22 kW and inferred pump efficiency about 61%. This is an internal consistency check. Use the curve to set a system resistance giving this operating point, then let the coupled model determine speed and flow.</p>
+<p><strong>Revision control</strong> — The <a href="https://www.strefapartnera.pedrollopolska.pl/file/879/_.pdf">earlier selector sheet</a> (<a href="../research/level5/F32160B_2021.pdf">local copy</a>, 22 December 2021, code 4FN32149B7A) gives 30–17 m over the same range and different motor data. Retain it for comparison only. Do not combine its input power with the newer table to infer power factor.</p>
+<p><strong>Open parameters</strong> — Treat direct-on-line starting and a two-pole squirrel-cage machine as modelling assumptions. The implied reference slip at 2,900 rpm relative to 3,000 rpm is 3.33%. The selected sheet does not establish starting current, locked-rotor torque, stator/rotor circuit parameters, magnetizing inductance, shaft inertia, thermal constants, dry friction or the installation's pipe and source impedance. Keep those fields unknown until sourced or fitted with bounds. A 415 V study on this reference is 1.0375 per unit, not the nominal case.</p>
+<h2>2. Experimental evidence acquired</h2>
+<p><a href="../research/level5/coverage.csv">Coverage table by machine, operating regime and signal</a> • <a href="../research/level5/SHA256SUMS">Local file hashes</a> • <a href="../scripts/audit_level5_sources.py">Audit script</a></p>
+<h3>A. Three-phase recordings from NLN-EMP</h3>
+<ul>
+<li><strong>Source</strong> — Bruinsma, Geertsma, Loendersloot and Tinga, <a href="https://doi.org/10.4121/2b61183e-c14f-4131-829b-cc4822c369d0.v4">4TU.ResearchData v4</a>, CC0 dataset. See the <a href="../research/level5/NLN/README.txt">acquisition notes</a>, <a href="../research/level5/NLN/measurement%20overview.xlsx">condition workbook</a> and <a href="../research/level5/NLN/archive_inventory.csv">inner archive inventory</a>. Treat embedded manufacturer sheets as reference documents.</li>
+<li><strong>Acquisition</strong> — Used byte ranges on the 20,803,099,256-byte 7z file to inspect both archive indexes. The inventory lists 702 electrical and 575 vibration files. Saved the condition workbook, four equipment PDFs, README and selected six-channel groups. Verified selected members against archive CRCs. The complete archive was not downloaded or verified.</li>
+<li><strong>Format</strong> — <a href="../research/level5/NLN">Local waveforms</a> are compressed NumPy arrays with time_s, i1_A through i3_A, v1_V through v3_V. Each column has 300,000 samples at 20 kHz over 15 s. Matching JSON sidecars retain original paths, channel ordering, CSV headers, CRCs and SHA-256 hashes. The six CSV time grids agree within each group. Repeated columns do not establish independent sessions.</li>
+<li><strong>Use</strong> — <a href="../research/level5/nln_waveforms.csv">Measured signal ranges</a> support checking sampling, RMS and frequency extraction. Voltage tap reference needs confirmation before conversion to line-to-line voltage. Motor 2 has 50%, 75% and 100% speed groups. Motor 4 has a 70% group with suction and discharge cavitation labels. The 11 and 22 kW machine association is inferred from the equipment sheets and observed speeds. Drive topology is unverified. Speed variation cannot substitute for a fixed-frequency voltage sweep.</li>
+<li><strong>Matched speed comparison</strong> — The 75% healthy group has 30 columns and the 75% inner-race bearing fault (BPFI 3) has six. Both have a 37.47 Hz dominant FFT bin and 1,110 rpm in the workbook. The two flows are 100 and 105 m³/h, with discharge pressures of 0.8 and 0.7 bar (Motor 2 orders 2 and 29). Ten more columns are BPFI 1 at 100% speed, 50 Hz (order 22). Keep this last group separate. These are 46 six-channel trace columns in three conditions, not 46 independent machine runs.</li>
+<li><strong>Limits</strong> — The spreadsheet gives condition-level speed, flow and discharge pressure. No synchronized suction pressure, shaft torque or dry-run transition was found. Motor 2 order 2 carries a noisy-pressure warning. Motor 4's initial flow readings are flagged, and its final discharge restriction has zero flow. Do not relabel it dry run. Keep these groups together for development only.</li>
+</ul>
+<h3>B. Small-pump restrictions and air entrainment</h3>
+<ul>
+<li><strong>Source</strong> — Saunboon, Inkeaw, Sriboonruang and Saedan, <a href="https://doi.org/10.5281/zenodo.23876928">Zenodo 23876928 v1.0.0</a>, CC BY 4.0. <a href="../research/level5/23876928/README.md">Sensor and label notes</a>.</li>
+<li><strong>Acquired</strong> — Complete session metadata and feature table covering 180 recordings on nine dates, 52,777 windows and six labels. Seven windows carry the source outlier flag. Four extracted Pump 2 workbooks cover normal operation, air entrainment, suction restriction and discharge restriction. Each passed the ZIP member CRC check. <a href="../research/level5/qb80_raw.csv">Raw timing audit</a> found lengths of 114.14–121.31 s with increasing timestamps.</li>
+<li><strong>Limits</strong> — Only vibration is sampled near 5 kHz. Current is a held 100 ms RMS statistic refreshed about every 0.11 s. Flow and pressure update at 20 Hz on separate clocks. The authors identify a wrong scaling factor for P1_Bar. Keep P1_Raw and P2_Raw as counts until calibrated. No voltage waveform, measured torque or continuous speed. Air entrainment is not a confirmed dry run.</li>
+<li><strong>Grouping</strong> — <a href="../research/level5/qb80_groups.csv">Recording assignments</a> keep every file and its windows on the same date together across pumps. Exploration has 60 recordings, development 45, reserve 45. Isolate all 30 imbalance files because they share one date. All seal leaks occur on Pump 1, which has no healthy recordings. Keep the source split intact. These are proposed secondary-study groups. The reserve is not a sealed test for the farm pump.</li>
+</ul>
+<h3>C. Additional records and exclusions</h3>
+<ul>
+<li><strong>CIRA</strong> — Martone and Zazzaro, <a href="https://doi.org/10.5281/zenodo.18479728">Zenodo 18479728</a>, CC BY 4.0. Acquired all eight unit-day CSVs for three 110 kW motor installations and their documentation. <a href="../research/level5/cira_audit.csv">Audit</a> found 144,930 rows, 58,255 missing cells and timestamp gaps up to 172 s. Median spacing is 1 s. One file uses semicolons and decimal commas. Actual pressure and temperature headers end in PV, unlike the README. Use for industrial context only. No current or voltage waveform.</li>
+<li><strong>Oviedo</strong> — Pardo Vigil and colleagues, <a href="https://doi.org/10.5281/zenodo.18500146">Zenodo 18500146</a>. Inspected the <a href="../research/level5/18500146/FFT_Full_Dataset.xlsx">19-sheet acoustic workbook</a> for a 75 kW pump with ascending and descending inlet-pressure series. The <a href="../research/level5/18500146.json">record metadata</a> specifies CC BY 4.0 while the <a href="../research/level5/18500146/ReadMe_RawData_HysteresisBasedStudyCavitationPump.txt">authors' file</a> specifies CC BY-NC-SA. Exclude from model fitting and redistribution until clarified. The accompanying .m source was inspected as text only. MATLAB is not needed.</li>
+<li><strong>Search limits</strong> — Screened manufacturer sites, public repositories, research articles and DataCite records. Local query0–3 JSON files preserve dataset searches for titles containing “centrifugal pump”, “dry running” with pump, “dry run” with pump, and “centrifugal pump” with “motor current”. Returned 89, 0, 0 and 8 metadata records respectively, including versions and derivatives. This is a bounded search. Absence of a match here does not prove no such measurements exist.</li>
+</ul>
+<h2>3. Decision and reproducibility</h2>
+<ul>
+<li><strong>Proceed</strong> to the isolated compatibility checks in <a href="#part3">the Level 5 plan</a>. Use the selected pump for a Level 4 coupled simulation. Use the external rigs as separate experiments and do not pool their absolute current, pressure or fault thresholds.</li>
+<li><strong>Keep Level 5 open</strong> until there are independent sessions on the same pump with voltage and current, shaft speed, hydraulic flow and differential head under nominal, changed-load and changed-voltage conditions. For a dry-run claim also require measured loss-of-prime onset and the electrical response. Reserve a complete session before fitting. No corpus in this folder meets that combined requirement.</li>
+<li><strong>Recheck offline</strong> from the project root with <code>python -X utf8 scripts/audit_level5_sources.py</code> using Python 3.12, PyMuPDF, pandas and NumPy. The script verifies the source snapshots and regenerates curve, group, timing, RMS and CIRA tables. The coverage matrix is a separate evidence assessment. Individual Zenodo downloads were checked against published MD5 values. Extracted archive subsets use member CRCs. Keep these local reference files out of a public release until source-specific redistribution conditions are reviewed.</li>
+</ul></article><article id="part5"><small>CHAPTER 05 / 07</small><h1>Step 2B | Which equipment can we validate?</h1>
+<blockquote>
+<p>Step 2C added a running-voltage study and Motor 4 waveforms after this investigation. See the <a href="#part1">combined record and roadmap</a> for current decisions and the next milestone.</p>
+</blockquote>
+<p><strong>Decision</strong> — Keep the Pedrollo F 32/160B as the 400 V farm-pump reference. Use the separate Grundfos bench as the strongest pump comparison and TU Graz as the best documented induction motor test. No single rig in this search qualifies for a Level 5 farm-pump claim. The next work is the compatibility test in <a href="#part3">section 3</a>, followed by a motor-only check before adding hydraulic load.</p>
+<h2>Evidence by question</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Strongest evidence</th>
+<th>Limit on the inference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Can we reproduce an induction motor with known parameters?</td>
+<td>TU Graz CREATOR design, equivalent circuit, test files, power measurements</td>
+<td>A 3.7 kW research motor. Verify the equations here. Never copy its parameters into the 2.2 kW Pedrollo.</td>
+</tr>
+<tr>
+<td>Can we recognize a motor starting at different supply settings?</td>
+<td>AGH has 43 current traces with voltage labels, including 10 healthy starts</td>
+<td>Extra inertia from a second motor. No hydraulic load, simultaneous measured voltage trace or calibrated farm-pump current limit.</td>
+</tr>
+<tr>
+<td>Which pump has the best electrical and hydraulic evidence?</td>
+<td>NLN-EMP Motor 2, inferred Grundfos NK 80-250/270 and MG160MA from speeds and sheets</td>
+<td>Condition summaries for flow and pressure. The matched-speed healthy and bearing groups are useful comparisons. No confirmed dry-run onset or independent fixed-frequency voltage sweep.</td>
+</tr>
+<tr>
+<td>Can we distinguish inlet and outlet restriction?</td>
+<td>Delton QB-80 records across nine dates</td>
+<td>Sensor scaling and synchronization limitations. Air entrainment cannot label loss of prime.</td>
+</tr>
+<tr>
+<td>What supports the farm application?</td>
+<td>Pedrollo head, shaft power, suction and electrical specifications</td>
+<td>Zero independent matched sessions. Catalogue checks alone do not establish physical accuracy.</td>
+</tr>
+</tbody>
+</table>
+<p>See <a href="#part4">the first audit</a> for the existing machines, <a href="../research/level5/coverage.csv">condition coverage</a> and equipment selection. Keep the five sources in separate experiments.</p>
+<h2>New recordings and motor data</h2>
+<h3>TU Graz CREATOR</h3>
+<p>Heidarikani et al., <a href="https://doi.org/10.3217/kh3v7-dhn98">CREATOR Case, Induction Motor Data</a>, CC BY-NC 4.0. <a href="../research/level5/step2b/Induction_motor.zip">Archive</a> · <a href="../research/level5/step2b/CREATOR_Machine_Data_2024-11-02.pdf">technical documentation</a> · <a href="../research/level5/step2b/cycles.csv">drive-cycle inventory</a>.</p>
+<ul>
+<li>The electrical properties file specifies 400 V line-to-line, star, 50 Hz, 6.9 A and 3.7 kW nominal power.</li>
+<li>Under Measurement_results/Equivalent_circuit_parameters, the reference values are 2.329852 Ω stator and 1.011977 Ω rotor resistance at 20 °C, 11.445 and 10.648 mH leakage inductance respectively and 226 mH reference magnetizing inductance. The archive also gives varying parameters. Check the reference convention, temperature and frequency before use.</li>
+<li>The archive includes no-load and locked-rotor MAT files. Six vehicle-derived duty cycles have 24 CSVs covering torque and speed inputs plus input and output power measurements. All 24 passed finite-value and increasing-time checks. These are not synchronized pump tests.</li>
+<li>Proposed test design before fitting: use published parameters and static tests for setup, both Artemis variants for development, both BCDC variants for checks and both WLTP variants for reserved evaluation. Group related variants. Verify units, time alignment, drive losses and sign conventions first. Report numerical discrepancies by cycle. No model was fitted or validated here.</li>
+</ul>
+<h3>AGH University of Krakow</h3>
+<p>Baranowski, Jarzyna, Rad and Piątek, <a href="https://zenodo.org/records/17048028">startup current data</a>, CC BY 4.0. <a href="../research/level5/step2b/agh.zip">Archive</a> · <a href="../research/level5/step2b/startups.csv">trace inventory</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Machine code</th>
+<th>Condition</th>
+<th style="text-align: right;">Raw files</th>
+<th style="text-align: right;">Voltage labels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p0</td>
+<td>Healthy</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">112–183 V</td>
+</tr>
+<tr>
+<td>p1</td>
+<td>One broken rotor bar</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">110–190 V</td>
+</tr>
+<tr>
+<td>p2</td>
+<td>Two broken rotor bars</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">112–182 V</td>
+</tr>
+<tr>
+<td>pi</td>
+<td>Damaged ring</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">115–196 V</td>
+</tr>
+</tbody>
+</table>
+<p>The archive's opis.txt describes voltage coding. Its sample rate of 1,150.748 Hz agrees with the raw timestamp interval. Files contain time and one signal. Record duration is not acceleration time. Check transducer gain and the voltage reference before interpreting absolute values. Use healthy traces to test start detection at different settings. Keep each raw file together with its filtered and spectral derivatives. Each condition has one physical motor, so a fault comparison is confounded by machine identity.</p>
+<h2>Dry run and supply changes</h2>
+<ul>
+<li><a href="https://www.mdpi.com/2624-7402/8/10/441">Vertical-farm actuator study</a> reports mean pump powers of 78.8 W for normal operation and 47.8 W for a combined dry/low-load condition. The test allows reduced water supply as well as removal. No corresponding onset-resolved dataset was linked in its availability statement. This informs a qualitative trend only. Do not set a trip ratio from these averages.</li>
+<li><a href="https://researcher.manipal.edu/en/publications/performance-analysis-of-centrifugal-pumps-subjected-to-voltage-va/">Kini, Bansal and Aithal</a> report voltage variation and imbalance experiments on a centrifugal pumping system. The institutional record did not supply a matching signal archive. <a href="https://doi.org/10.14457/cu.the.2011.1403">Chulalongkorn thesis metadata</a> describes experimental and simulated motor sag responses. It does not establish a pump-specific voltage sweep.</li>
+<li><a href="https://doi.org/10.17632/x2hrn4vfrt.1">Vertical motor-pump testbed</a> lists synchronized current and RPM but describes bearing oil pressure. This cannot substitute for water-side differential head. No raw files from these leads were counted as acquired.</li>
+</ul>
+<h2>Search and verification</h2>
+<ul>
+<li><a href="../research/level5/step2b/search.csv">Ten DataCite dataset queries</a> returned 24 distinct DOI strings, including versions. Matching model-name queries returned zero records. The search also used manufacturer, university, thesis and paper pages. IEEE DataPort was inaccessible to web search. These results describe coverage of this search only.</li>
+<li>The <a href="../research/level5/step2b">local evidence folder</a> retains dc0–dc9 metadata in query order, repository records and both downloaded packages. Run <strong>python scripts/audit_step2b.py</strong> from the project root to check published MD5 values, ZIP member integrity, raw file time axes and CSV inventories. No downloaded code is executed. Respect the noncommercial restriction on TU Graz data when sharing.</li>
+<li><strong>Level 5 remains open.</strong> Require machine identity, independent repeat sessions at nominal and changed load and voltage, synchronized supply and current, speed, flow, suction and discharge pressure, sensor accuracy and timestamped loss of prime for a dry-run claim. Keep a complete session untouched before model fitting. If no matching public release appears, publish the simulation results and separately scoped motor tests without claiming field validation.</li>
+</ul></article><article id="part6"><small>CHAPTER 06 / 07</small><h1>Step 2C | What the measurements can establish</h1>
+<blockquote>
+<p>The external observations below are separate from the planned simulation experiments. See the <a href="#part1">combined record and roadmap</a> for current decisions and the next milestone.</p>
+</blockquote>
+<p><strong>Decision</strong> — Keep the 400 V Pedrollo F 32/160B for the farm-pump simulation. Keep the 350 V Kirloskar and the NLN-EMP rigs as separate comparison cases. The search found new running-voltage evidence and three-phase fault recordings. It found no independent sessions matching the Pedrollo. The <a href="#part3">Level 5 acceptance criteria</a> remain open. No modelling or training has taken place.</p>
+<h2>Running voltage</h2>
+<p>The <a href="https://krishikosh.egranth.ac.in/server/api/core/bitstreams/8169af06-7143-4200-bd01-91ec9d75e285/content#page=77">Punjab Agricultural University research digest</a> (April 1982, section 4.5, figure 4.6, printed pages 66–67) describes a three-phase 3 HP Kirloskar monoblock driven from an adjustable supply. The listed motor is 350 V delta, 5.5 A and 1,440 rpm. The investigators measured discharge with a V-notch and recorded electrical and speed behaviour as voltage changed.</p>
+<ul>
+<li>The authors report little change in discharge between 400 and 300 V. Below 300 V current increased sharply, reaching 8 A at 190 V. Power factor was 0.70 at 400 V, 0.80 at 350 V and 0.88 at 280 V.</li>
+<li><a href="../research/level5/step2c/kirloskar_voltage.csv">Selected numerical observations</a> distinguish the current rating from actual measurements. The <a href="../research/level5/step2c/irrigation_digest.pdf">local digest</a> is for source inspection. The scanned rated-flow text appears inconsistent with the plotted units, so it is excluded.</li>
+<li>Use the reported trend to challenge a simple linear current-versus-voltage assumption. The study provides no raw phase waveforms, frequency trace, event timestamps, repeat count or instrument uncertainty in this section. Neither the 300 V turning region nor 8 A is a Pedrollo threshold. Do not fit the target's healthy reference from these figures.</li>
+</ul>
+<h2>What the cavitation labels mean</h2>
+<p><a href="https://doi.org/10.4121/2b61183e-c14f-4131-829b-cc4822c369d0.v4">NLN-EMP version 4</a> by Bruinsma, Geertsma, Loendersloot and Tinga is CC0. We used selective archive reads for Motor 4 at 70% speed. The <a href="../research/level5/NLN/measurement%20overview.xlsx">source workbook</a> supplies condition summaries, not hydraulic samples synchronized to the 20 kHz electrical traces. Use its Motor 4 header tolerances of ±5 rpm, ±0.1 bar and ±5 m³/h.</p>
+<ul>
+<li>Keep the original labels for traceability. Use inlet restriction and outlet restriction as the physical scenarios. No suction-pressure waveform, measured NPSH or time of bubble onset is established. The workbook also reports corrupted vibration data for suction condition 2.</li>
+<li>Order 36 has a closed discharge valve, zero flow and 1.7 bar discharge pressure. This is a valuable false-alarm challenge. It cannot supply a dry-run positive example. Order 31 has a zero discharge pressure reading and 25 m³/h of flow. Neither a zero flow reading nor a zero pressure reading proves an empty casing.</li>
+<li>Choose healthy 2 (order 39) as the descriptive reference. The authors flag the initial healthy flow as inconsistent. Keep all trace columns from one condition together. Independent session count is unknown. The other three-phase recordings in Step 2 are from Motor 2 and must remain separate.</li>
+</ul>
+<h3>Measured comparison</h3>
+<p>The <a href="../research/level5/step2c/motor4_summary.csv">summary</a> includes 29 healthy trace columns and five columns per restriction level, 74 total. The 60 source CSVs passed the archive CRC checks. The <a href="../research/level5/step2c/motor4_trace_rms.csv">trace table</a> records the RMS of each complete 15-second channel. We averaged the three current RMS values within each column and took the median across columns per condition. We applied the same calculation to the three voltage taps. Voltage summaries varied by less than 0.13% relative to healthy. This series cannot stand in for a voltage sweep.</p>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th style="text-align: right;">Flow (m³/h)</th>
+<th style="text-align: right;">Discharge (bar)</th>
+<th style="text-align: right;">Current (A)</th>
+<th style="text-align: right;">Change from healthy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Healthy 2</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">1.1</td>
+<td style="text-align: right;">21.39</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Inlet 4</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">14.36</td>
+<td style="text-align: right;">−32.9%</td>
+</tr>
+<tr>
+<td>Outlet 5, closed valve</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.7</td>
+<td style="text-align: right;">14.60</td>
+<td style="text-align: right;">−31.7%</td>
+</tr>
+</tbody>
+</table>
+<p>The two severe cases differ by only 0.24 A despite different hydraulic states. Use both as confounders in future tests. A low-current rule may detect unloading, but these records do not justify calling it dry run or setting a field threshold.</p>
+<p>The <a href="../research/level5/step2c">evidence folder</a> contains arrays named time_s, i1_A through i3_A and v1_V through v3_V, with member names and checksums in adjacent JSON files. Run <strong>python scripts/audit_step2c.py</strong> from the project root to regenerate the summary from the extracted arrays. Local archives are subsets. The entire 20.8 GB source was not downloaded. Only electrical channel time grids were checked. Hydraulic readings remain condition-level. </p>
+<h2>Dry run and matching machines</h2>
+<ul>
+<li>The <a href="https://www.vetpress.ru/jour/article/download/4297/3185#page=1">Tsvetkov pumping study</a> reports two field dry-running episodes. Only indexed text was available here. Direct PDF retrieval failed. The <a href="https://bestijournal.org/index.php/go/article/view/383">household pump study</a> reports a power-based classifier with a small test set. Neither search yielded timestamped electrical records tied to verified loss of prime. See <a href="#part5">Step 2B</a> for the separate low-load power summaries.</li>
+<li><a href="https://doi.org/10.21227/cx2y-2v55">IIIT Hyderabad's 3.7 kW record</a> describes real motor current, vibration and temperature. Its metadata does not establish simultaneous supply voltage and differential head. The <a href="https://doi.org/10.21227/1bzr-hq65">Crompton record</a> describes synthetic data. The <a href="https://doi.org/10.6084/m9.figshare.6378302">Pedrollo HF50B search hit</a> is a gearbox drawing for a different model. None is eligible for target validation.</li>
+<li>The <a href="../research/level5/step2c/search.csv">DataCite log</a> records twelve targeted dataset queries returning 27 distinct DOI strings. The dc0–dc11 snapshots preserve returned metadata in that order. The search also examined institutional material, manufacturer records and journal pages. This is a bounded search across public records.</li>
+</ul>
+<h2>Reuse and next decision</h2>
+<p>The <a href="https://zenodo.org/records/18500146">latest Oviedo record</a> still lists CC BY 4.0 and points to the same README (MD5 4ee09dba21beb4748874d9bcc1d07019) specifying CC BY-NC-SA. The <a href="https://zenodo.org/records/18422778">related manuscript</a> cannot resolve which terms apply to the data. Leave the dataset outside model fitting and public redistribution until the authors clarify. See the <a href="../research/level5/18500146/ReadMe_RawData_HysteresisBasedStudyCavitationPump.txt">local README</a>.</p>
+<p>Proceed with software compatibility testing independently of validation. For a future measured comparison, obtain matching same-machine nominal, changed-load and changed-voltage sessions plus a separately labelled loss-of-prime transition. Reserve at least one independent session before fitting. A <a href="../research/level5/step2c/data_request.md">draft request for existing measurements</a> is available. No messages have been sent.</p></article><article id="part7"><small>CHAPTER 07 / 07</small><h1>External data guide</h1>
+<p>Start with <a href="#part1">the project record</a> and <a href="#part2">the audit instructions</a>. This directory contains public research material and derived tables. No files here are Pump Guardian simulation results.</p>
+<table>
+<thead>
+<tr>
+<th>Folder or file</th>
+<th>What it contains</th>
+<th>Appropriate use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../research/level5/pedrollo_curve.csv">Pedrollo CSV</a> and <a href="../research/level5/pedrollo_F_EN_50Hz.pdf">PDF</a></td>
+<td>Manufacturer data and derived values</td>
+<td>Initial target curve. The zero-flow row has no measured shaft power. Preserve blanks.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/coverage.csv">Coverage</a></td>
+<td>Initial Step 2 survey</td>
+<td>Read with the Step 2B and Step 2C reports for later acquisitions.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/NLN">NLN</a></td>
+<td>Motor 2 arrays, workbook, equipment sheets, inner archive index</td>
+<td>Secondary rig. The archive inventory includes files that were never downloaded.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/23876928">23876928</a></td>
+<td>Delton data and raw subset</td>
+<td>Use <a href="../research/level5/qb80_groups.csv">date groups</a>. Seven flagged feature windows need explicit treatment.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/CIRA">CIRA</a></td>
+<td>Industrial plant files</td>
+<td>Review <a href="../research/level5/cira_audit.csv">gaps</a> and locale-specific parsing first.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/18500146">18500146</a></td>
+<td>Oviedo workbook and documentation</td>
+<td>Licence discrepancy remains open. Do not incorporate into the distributable package.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/step2b">Step 2B</a></td>
+<td>TU Graz and AGH archives, search results, startup and cycle inventories</td>
+<td>Separate motor experiments. TU Graz carries noncommercial terms.</td>
+</tr>
+<tr>
+<td><a href="../research/level5/step2c">Step 2C</a></td>
+<td>Motor 4 arrays, three-phase RMS results, voltage study and search records</td>
+<td>Controlled comparisons within the rig. The <a href="../research/level5/step2c/data_request.md">request draft</a> is unsent.</td>
+</tr>
+</tbody>
+</table>
+<h2>Reading the waveform files</h2>
+<p>Each NPZ pairs with a JSON sidecar. Read it with NumPy and allow_pickle=False. Arrays are arranged as samples by source column, with a common one-dimensional time_s axis. Each column spans 300,000 samples at 20 kHz. The 15-second records can share a session. Keep group IDs with all derivatives.</p>
+<ul>
+<li>i1_A, i2_A and i3_A are measured current channels. v1_V, v2_V and v3_V are voltage tap channels. Confirm electrical reference before calculating line-to-line or phase power.</li>
+<li><a href="../research/level5/nln_waveforms.csv">Motor 2</a> reports per-channel ranges. <a href="../research/level5/step2c/motor4_summary.csv">Motor 4</a> reports the median of three-channel mean RMS values across columns. See the <a href="../research/level5/step2c/motor4_trace_rms.csv">trace table</a> for individual values.</li>
+<li>Join the Motor 4 summary to the workbook using setup plus measurement order. Orders repeat across setups. Pressure is discharge pressure. Do not impute synchronized suction pressure or infer simultaneous flow samples from the summary.</li>
+<li>Keep the original sample rate for source checks. Before comparing with the proposed 5 kHz simulated acquisition, design the anti-alias filter and document group delay, resampling and the retained spectrum. Do not resample held RMS data into an artificial AC waveform.</li>
+</ul>
+<h2>Provenance and release</h2>
+<p>Use the original DOI and creator attribution in <a href="#part4">10</a>, <a href="#part5">11</a> and <a href="#part6">12</a>. Record version, downloaded members, licence terms, transformation and independent session count for each new source. Keep archives immutable. The <a href="../research/level5/SHA256SUMS">initial</a> and <a href="../research/level5/step2c/SHA256SUMS">Motor 4</a> manifests are scoped to the files listed in each. Step 2B uses separate archive checks. A successful checksum validates file integrity only.</p>
+<p>Future matched records should enter a separate versioned directory. Record machine and motor IDs, supply/drive topology, phase order, sensor locations, units, clock synchronization, known errors, load, operating history, event times, severity and allowed use. Deduplicate before fixing splits. Flag missing, unobservable or ambiguous labels. Reserve whole independent runs before fitting. Never turn simulated data into measured truth by renaming a folder.</p></article></div></main></body></html>

@@ -1,0 +1,13 @@
+query,hits,saved
+"""water pump"" AND ""current""",24,24
+"""pump"" AND ""water starvation""",0,0
+"""pumps"" AND ""voltage variation""",0,0
+"""pump"" AND ""dry run""",0,0
+"""pumping"" AND ""undervoltage""",0,0
+"""pump"" AND ""air ingestion""",0,0
+"""pump"" AND ""voltage sag""",0,0
+"""centrifugal pump"" AND ""pressure"" AND ""current""",1,1
+"""Grundfos"" AND ""cavitation""",0,0
+"""Pedrollo"" AND ""pump""",2,2
+"""pump"" AND ""dry-running""",0,0
+"""pump"" AND ""dry operation""",0,0

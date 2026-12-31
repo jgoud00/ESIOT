@@ -1,0 +1,19 @@
+group,channel,samples,columns,min_rms,max_rms,min_peak_Hz,max_peak_Hz
+Electric_Motor-2_100_time-bearing bpfi 1,i1_A,300000,10,20.19144,20.62677,50.00000,50.00000
+Electric_Motor-2_100_time-bearing bpfi 1,i2_A,300000,10,20.33045,20.51631,50.00000,50.00000
+Electric_Motor-2_100_time-bearing bpfi 1,i3_A,300000,10,19.97749,20.32728,50.00000,50.00000
+Electric_Motor-2_100_time-bearing bpfi 1,v1_V,300000,10,228.41801,229.50619,50.00000,50.00000
+Electric_Motor-2_100_time-bearing bpfi 1,v2_V,300000,10,227.86948,229.38019,50.00000,50.00000
+Electric_Motor-2_100_time-bearing bpfi 1,v3_V,300000,10,228.77615,229.93552,50.00000,50.00000
+Electric_Motor-2_75_time-bearing bpfi 3,i1_A,300000,6,13.78109,13.79444,37.46667,37.46667
+Electric_Motor-2_75_time-bearing bpfi 3,i2_A,300000,6,13.80648,13.82171,37.46667,37.46667
+Electric_Motor-2_75_time-bearing bpfi 3,i3_A,300000,6,13.56436,13.59213,37.46667,37.46667
+Electric_Motor-2_75_time-bearing bpfi 3,v1_V,300000,6,152.24700,152.30733,37.46667,37.46667
+Electric_Motor-2_75_time-bearing bpfi 3,v2_V,300000,6,152.13797,152.22333,37.46667,37.46667
+Electric_Motor-2_75_time-bearing bpfi 3,v3_V,300000,6,152.45504,152.51769,37.46667,37.46667
+Electric_Motor-2_75_time-healthy 1,i1_A,300000,30,13.83917,13.95510,37.46667,37.46667
+Electric_Motor-2_75_time-healthy 1,i2_A,300000,30,13.86348,13.94611,37.46667,37.46667
+Electric_Motor-2_75_time-healthy 1,i3_A,300000,30,13.62153,13.73214,37.46667,37.46667
+Electric_Motor-2_75_time-healthy 1,v1_V,300000,30,152.08854,152.32731,37.46667,37.46667
+Electric_Motor-2_75_time-healthy 1,v2_V,300000,30,151.96318,152.23437,37.46667,37.46667
+Electric_Motor-2_75_time-healthy 1,v3_V,300000,30,152.27278,152.53968,37.46667,37.46667

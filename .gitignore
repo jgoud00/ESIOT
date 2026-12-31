@@ -1,0 +1,22 @@
+__pycache__/
+
+# Abstracts and raw API responses: large, and abstracts belong to their publishers
+/research/corpus/papers.*
+/research/corpus/candidates_all.csv
+/research/corpus/raw/*
+!/research/corpus/raw/openalex_harvest_log.json
+
+# Third-party measurements and manuals (1.8 GB, mixed licences): keep only our notes and derived tables
+/research/level5/*
+!/research/level5/README.md
+!/research/level5/SHA256SUMS
+!/research/level5/*.csv
+!/research/level5/step2b/
+/research/level5/step2b/*
+!/research/level5/step2b/README.md
+!/research/level5/step2b/*.csv
+!/research/level5/step2c/
+/research/level5/step2c/*
+!/research/level5/step2c/data_request.md
+!/research/level5/step2c/SHA256SUMS
+!/research/level5/step2c/*.csv

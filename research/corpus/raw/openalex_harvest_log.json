@@ -1,0 +1,488 @@
+[
+  {
+    "slug": "pump_fault_ml",
+    "query": "pump fault detection machine learning",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 229,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_fault_ai",
+    "query": "pump fault diagnosis artificial intelligence",
+    "requested": 200,
+    "returned": 87,
+    "total_available": 87,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_fault_diagnosis",
+    "query": "centrifugal pump fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 417,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_current_signature",
+    "query": "water pump fault diagnosis motor current signature",
+    "requested": 200,
+    "returned": 4,
+    "total_available": 4,
+    "status": "cached"
+  },
+  {
+    "slug": "submersible_pump_fault",
+    "query": "submersible pump fault detection diagnosis",
+    "requested": 200,
+    "returned": 22,
+    "total_available": 22,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_dry_run",
+    "query": "pump dry running detection protection",
+    "requested": 200,
+    "returned": 4,
+    "total_available": 4,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_cavitation",
+    "query": "pump cavitation detection diagnosis",
+    "requested": 200,
+    "returned": 36,
+    "total_available": 36,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_blockage",
+    "query": "pump blockage detection blocked impeller clogging",
+    "requested": 200,
+    "returned": 0,
+    "total_available": 0,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_impeller_fault",
+    "query": "pump impeller fault diagnosis",
+    "requested": 200,
+    "returned": 98,
+    "total_available": 98,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_bearing_fault",
+    "query": "pump bearing fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 327,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_seal_leak",
+    "query": "pump seal leakage fault detection",
+    "requested": 200,
+    "returned": 7,
+    "total_available": 7,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_predictive_maintenance",
+    "query": "pump predictive maintenance condition monitoring",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 324,
+    "status": "cached"
+  },
+  {
+    "slug": "centrifugal_pump_condition",
+    "query": "centrifugal pump condition monitoring vibration current",
+    "requested": 200,
+    "returned": 27,
+    "total_available": 27,
+    "status": "cached"
+  },
+  {
+    "slug": "positive_displacement_pump",
+    "query": "positive displacement pump fault diagnosis",
+    "requested": 200,
+    "returned": 5,
+    "total_available": 5,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_health_monitoring",
+    "query": "pump health monitoring edge artificial intelligence",
+    "requested": 200,
+    "returned": 10,
+    "total_available": 10,
+    "status": "cached"
+  },
+  {
+    "slug": "smart_irrigation_pump",
+    "query": "smart irrigation pump monitoring system",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 776,
+    "status": "cached"
+  },
+  {
+    "slug": "agriculture_pump_monitoring",
+    "query": "agricultural water pump monitoring system",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 1601,
+    "status": "cached"
+  },
+  {
+    "slug": "solar_pump_fault",
+    "query": "solar water pump fault detection diagnosis",
+    "requested": 200,
+    "returned": 4,
+    "total_available": 4,
+    "status": "cached"
+  },
+  {
+    "slug": "solar_pumping_monitoring",
+    "query": "photovoltaic water pumping system monitoring fault",
+    "requested": 200,
+    "returned": 10,
+    "total_available": 10,
+    "status": "cached"
+  },
+  {
+    "slug": "low_cost_pump_protection",
+    "query": "low cost pump protection controller dry run",
+    "requested": 200,
+    "returned": 3,
+    "total_available": 3,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_voltage_protection",
+    "query": "pump protection overvoltage undervoltage dry running",
+    "requested": 200,
+    "returned": 0,
+    "total_available": 0,
+    "status": "cached"
+  },
+  {
+    "slug": "motor_protection_relay",
+    "query": "motor protection relay voltage fluctuation",
+    "requested": 200,
+    "returned": 13,
+    "total_available": 13,
+    "status": "cached"
+  },
+  {
+    "slug": "irrigation_energy_iot",
+    "query": "smart irrigation energy monitoring pump IoT",
+    "requested": 200,
+    "returned": 157,
+    "total_available": 157,
+    "status": "cached"
+  },
+  {
+    "slug": "rural_voltage_quality",
+    "query": "rural agricultural supply voltage quality irrigation pump",
+    "requested": 200,
+    "returned": 1,
+    "total_available": 1,
+    "status": "cached"
+  },
+  {
+    "slug": "mcsa_review",
+    "query": "motor current signature analysis fault diagnosis review",
+    "requested": 200,
+    "returned": 43,
+    "total_available": 43,
+    "status": "cached"
+  },
+  {
+    "slug": "mcsa_induction",
+    "query": "stator current signature analysis induction motor fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 344,
+    "status": "cached"
+  },
+  {
+    "slug": "supply_voltage_motor",
+    "query": "supply voltage variation induction motor current performance",
+    "requested": 200,
+    "returned": 75,
+    "total_available": 75,
+    "status": "cached"
+  },
+  {
+    "slug": "voltage_unbalance_motor",
+    "query": "voltage unbalance induction motor performance fault",
+    "requested": 200,
+    "returned": 100,
+    "total_available": 100,
+    "status": "cached"
+  },
+  {
+    "slug": "voltage_sag_motor",
+    "query": "voltage sag induction motor behavior",
+    "requested": 200,
+    "returned": 52,
+    "total_available": 52,
+    "status": "cached"
+  },
+  {
+    "slug": "voltage_fluctuation_pump",
+    "query": "voltage fluctuation pump performance",
+    "requested": 200,
+    "returned": 193,
+    "total_available": 193,
+    "status": "cached"
+  },
+  {
+    "slug": "electrical_signature_analysis",
+    "query": "electrical signature analysis motor fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 220,
+    "status": "cached"
+  },
+  {
+    "slug": "sensorless_load_monitoring",
+    "query": "sensorless load monitoring induction motor current",
+    "requested": 200,
+    "returned": 20,
+    "total_available": 20,
+    "status": "cached"
+  },
+  {
+    "slug": "nonintrusive_load_monitoring",
+    "query": "non-intrusive load monitoring motor fault detection",
+    "requested": 200,
+    "returned": 19,
+    "total_available": 19,
+    "status": "cached"
+  },
+  {
+    "slug": "motor_current_voltage_ml",
+    "query": "motor current voltage machine learning fault classification",
+    "requested": 200,
+    "returned": 72,
+    "total_available": 72,
+    "status": "cached"
+  },
+  {
+    "slug": "induction_motor_voltage_current",
+    "query": "induction motor voltage current characteristic modeling",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 485,
+    "status": "cached"
+  },
+  {
+    "slug": "inverter_fed_motor_fault",
+    "query": "inverter fed induction motor fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 231,
+    "status": "cached"
+  },
+  {
+    "slug": "deep_learning_rotating_fault",
+    "query": "deep learning fault diagnosis rotating machinery review",
+    "requested": 200,
+    "returned": 71,
+    "total_available": 71,
+    "status": "cached"
+  },
+  {
+    "slug": "cnn_motor_fault",
+    "query": "convolutional neural network motor fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 811,
+    "status": "cached"
+  },
+  {
+    "slug": "lstm_motor_fault",
+    "query": "LSTM motor fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 205,
+    "status": "cached"
+  },
+  {
+    "slug": "transfer_learning_motor",
+    "query": "transfer learning motor fault diagnosis",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 225,
+    "status": "cached"
+  },
+  {
+    "slug": "explainable_fault_diagnosis",
+    "query": "explainable artificial intelligence fault diagnosis motor",
+    "requested": 200,
+    "returned": 23,
+    "total_available": 23,
+    "status": "cached"
+  },
+  {
+    "slug": "tinyml_motor",
+    "query": "TinyML motor fault diagnosis edge",
+    "requested": 200,
+    "returned": 6,
+    "total_available": 6,
+    "status": "cached"
+  },
+  {
+    "slug": "edge_ai_motor",
+    "query": "edge AI motor condition monitoring embedded",
+    "requested": 200,
+    "returned": 10,
+    "total_available": 10,
+    "status": "cached"
+  },
+  {
+    "slug": "microcontroller_fault_detection",
+    "query": "microcontroller embedded machine learning fault detection motor",
+    "requested": 200,
+    "returned": 14,
+    "total_available": 14,
+    "status": "cached"
+  },
+  {
+    "slug": "stm32_motor_monitoring",
+    "query": "STM32 motor fault detection monitoring",
+    "requested": 200,
+    "returned": 5,
+    "total_available": 5,
+    "status": "cached"
+  },
+  {
+    "slug": "esp32_pump_monitoring",
+    "query": "ESP32 pump monitoring IoT",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 735,
+    "status": "cached"
+  },
+  {
+    "slug": "iot_pump_monitoring",
+    "query": "IoT water pump monitoring system",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 1967,
+    "status": "cached"
+  },
+  {
+    "slug": "anomaly_detection_time_series",
+    "query": "anomaly detection time series industrial sensors machine learning",
+    "requested": 200,
+    "returned": 142,
+    "total_available": 142,
+    "status": "cached"
+  },
+  {
+    "slug": "unsupervised_pump",
+    "query": "unsupervised anomaly detection pump motor",
+    "requested": 200,
+    "returned": 10,
+    "total_available": 10,
+    "status": "cached"
+  },
+  {
+    "slug": "digital_twin_pump",
+    "query": "digital twin pump monitoring",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 312,
+    "status": "cached"
+  },
+  {
+    "slug": "physics_informed_motor",
+    "query": "physics informed machine learning motor fault diagnosis",
+    "requested": 200,
+    "returned": 14,
+    "total_available": 14,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_simulation",
+    "query": "centrifugal pump simulation model MATLAB Simulink",
+    "requested": 200,
+    "returned": 97,
+    "total_available": 97,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_hydraulic_model",
+    "query": "pump hydraulic model performance curve simulation",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 235,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_affinity_laws",
+    "query": "affinity laws pump speed flow head",
+    "requested": 200,
+    "status": "HTTP 429: {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 12s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":12}"
+  },
+  {
+    "slug": "pump_test_rig",
+    "query": "pump test rig experimental fault diagnosis",
+    "requested": 200,
+    "returned": 14,
+    "total_available": 14,
+    "status": "cached"
+  },
+  {
+    "slug": "motor_pump_model",
+    "query": "induction motor pump system model simulation",
+    "requested": 200,
+    "returned": 200,
+    "total_available": 262,
+    "status": "cached"
+  },
+  {
+    "slug": "pump_degradation",
+    "query": "pump performance degradation wear monitoring",
+    "requested": 200,
+    "returned": 47,
+    "total_available": 47,
+    "status": "cached"
+  },
+  {
+    "slug": "can_sensor_node",
+    "query": "CAN bus sensor node industrial monitoring",
+    "requested": 200,
+    "returned": 24,
+    "total_available": 24,
+    "status": "cached"
+  },
+  {
+    "slug": "esp32_can_bus",
+    "query": "ESP32 CAN bus monitoring system",
+    "requested": 200,
+    "returned": 50,
+    "total_available": 50,
+    "status": "cached"
+  },
+  {
+    "slug": "lora_irrigation",
+    "query": "LoRa wireless irrigation pump monitoring",
+    "requested": 200,
+    "returned": 10,
+    "total_available": 10,
+    "status": "cached"
+  },
+  {
+    "slug": "gsm_pump_alert",
+    "query": "GSM IoT pump fault alert system",
+    "requested": 200,
+    "returned": 3,
+    "total_available": 3,
+    "status": "cached"
+  }
+]

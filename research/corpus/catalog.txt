@@ -1,0 +1,378 @@
+
+## pump_fault_monitoring
+P001 | 2027 | c0 | Pressure-invariant fault diagnosis of centrifugal pumps from outlet flow measurements: A physics-informed
+P002 | 2026 | c14 | An Industrial-Scale Predictive Maintenance Framework for Centrifugal Pumps Using Hybrid Ensemble Learning
+P003 | 2026 | c13 | Wavelet coherence-aware multi-branch deep ensemble for fault identification in centrifugal pumps
+P004 | 2026 | c7 | Multimodal Sensor Data Fusion for Hydraulic Piston Pump Fault Diagnosis Using a Spectrographic Residual A
+P005 | 2026 | c2 | Development Status and Prospects of Centrifugal Pump Cavitation: A Bibliometric Analysis Using CiteSpace
+P006 | 2026 | c1 | A segmented feature learning network using frequency band weighting enhancement for axial flow pump fault
+P007 | 2026 | c1 | IOT-Enabled Real-Time Monitoring and Predictive Maintenance of PV-FED BLDC Irrigation Water Pumping Syste
+P008 | 2026 | c1 | Research on Intelligent Diagnosis of Gas Blockage Fault of Vortex Pump Based on Multisource Vibration Sig
+P009 | 2026 | c0 | A Feature Fusion Method for Pump Unit Fault Signals Based on Composite Index-Optimized HHO-VMD and SDP
+P010 | 2026 | c0 | A non-intrusive method for cavitation detection in variable-speed pumps enabling energy-efficient system 
+P011 | 2026 | c0 | A Review on Electrical Submersible Pump Failures and Diagnosis Methods in Deep Water Wells
+P012 | 2026 | c0 | Adaptive control algorithms for electric drives of irrigation pumping units in the context of agricultura
+P013 | 2026 | c0 | ADS-Based Hybrid IRBwSA–Vision Transformer Framework for Intelligent Fault Diagnosis of Industrial Centri
+P014 | 2026 | c0 | AquaMonitor: IoT-Based Overhead Water Tank Monitoring and Automated Pump Control System
+P015 | 2026 | c0 | Arduino-Based Low-Cost Smart Irrigation System with Multi-Sensor Monitoring and Intelligent Pump Control
+P016 | 2026 | c0 | Cloud-Based IoT Monitoring System for Pump Canal Operations: A Case Study of Narayanpur Pump Canal, Mirza
+P017 | 2026 | c0 | Design and Implementation of a Smart Water Pump Control System with Dry-Run Protection
+P018 | 2026 | c0 | Electrical submersible pump fault diagnosis: A comprehensive review and practical recommendations for rea
+P019 | 2026 | c0 | Fault analysis of centrifugal pump impeller based on flow field simulation
+P020 | 2026 | c0 | Intelligent Fault Diagnosis and Fault-Tolerant Control of PV-BLDC Water Pumping Systems Using an STO-Enha
+P021 | 2026 | c0 | Machine Learning for Electric Submersible Pump Fault Diagnosis: Physical Interpretability, Cross-Unit Gen
+P022 | 2026 | c0 | Ml-Assisted Irrigation Advisory System and Flow- Based Dry Run Protection in Agricultural Pumps
+P023 | 2026 | c0 | Non-clogging pump cavitation diagnosis based on dual-stream convolutional feature fusion
+P024 | 2026 | c0 | One-Class Signal World Model for Label-Efficient Fault Diagnosis in a Multistage Centrifugal Pump
+P025 | 2026 | c0 | Real-Time IoT Monitoring of a Solar-Powered Water Pump System for Agricultural Irrigation
+P026 | 2026 | c0 | Research on Fault Diagnosis Method for Multi-phase Flow Pump Gas Lock Based on Transformer-BiGRU
+P027 | 2026 | c0 | Research on monitoring and fault diagnosis of intelligent water pump based on multi-sensor fusion
+P028 | 2026 | c0 | Self-Supervised Contrastive Representation Learning for Acoustic Monitoring of Centrifugal Pumps
+P029 | 2026 | c0 | Time series analysis and health diagnosis algorithm design of operation characteristic signal of pumping 
+P030 | 2026 | c0 | TinyML Fault Detection in Water Pump Systems: Leveraging Acoustic Analysis on the Edge
+P031 | 2026 | c0 | Unsupervised Multi-Sensor Condition Monitoring of AODD Pump Systems Using Physics-Informed Health Indices
+P032 | 2026 | c0 | Wavelet Graph Transformer Fusion Network for Intelligent Fault Diagnosis of Axial Piston Pump under Stron
+P033 | 2025 | c31 | Multi-sensor observer-based residual learning with Auto-Permutation Feature Importance for fault diagnosi
+P034 | 2025 | c30 | InceptionV3 based blockage fault diagnosis of centrifugal pump
+P035 | 2025 | c27 | Evaluation of supervised machine learning techniques for cavitation detection and diagnosis in a pump-as-
+P036 | 2025 | c10 | Edge-based intelligent fault diagnosis for centrifugal pumps in microbreweries
+P037 | 2025 | c9 | Blockage detection in centrifugal pump using semi-supervised machine learning based on SVM and LSTM
+P038 | 2025 | c8 | Research on Fault Diagnosis of Vertical Centrifugal Pump Based on Multi-Channel Information Fusion
+P039 | 2025 | c8 | Sensor-Based Monitoring Data from an Industrial System of Centrifugal Pumps
+P040 | 2025 | c5 | Conditional Feature Generative Adversarial Network for Fault Diagnosis of Axial Piston Pump
+P041 | 2025 | c5 | Fault Diagnosis Method for Main Pump Motor Shielding Sleeve Based on Attention Mechanism and Multi-Source
+P042 | 2025 | c4 | CNN-Transformer-BiGRU: A Pump Fault Detection Model for Industrialized Recirculating Aquaculture Systems
+P043 | 2025 | c4 | Review on Fault Diagnosis of Electric Submersible Pump using Machine Learning
+P044 | 2025 | c3 | Online Current Signature Analysis Approach for Cavitation Assessment in Hydraulic Pumps
+P045 | 2025 | c2 | ANN vs. traditional machine learning models: A comparative study on open switch fault diagnosis in VSIs f
+P046 | 2025 | c2 | Comparative Analysis of LSTM and XGBoost Methods for Predictive Maintenance of Industrial Pump System
+P047 | 2025 | c1 | Cavitation Detection Method for Pumps Based on Motor Current Signature Analysis
+P048 | 2025 | c1 | Design and Execution of an ATmega328P-Based Agricultural Motor Controller with Dry-Run and Overcurrent Pr
+P049 | 2025 | c1 | IoT-Driven Automatic Pump Activation And Leak Detection System
+P050 | 2025 | c1 | Physics-informed assisted data generation and refinement framework for centrifugal pump bearing fault dia
+P051 | 2025 | c0 | Health State Recognition Method for Electric-Driven Centrifugal Pumps Based on SOM-BP Cascaded Neural Net
+P052 | 2025 | c0 | Implementation and Adaptation of Machine Learning Approaches for the Diagnosis of Pumping Systems
+P053 | 2025 | c0 | Research on Blockage-Induced Cavitation Fault Identification of Centrifugal Pumps Based on CFD-Experiment
+P054 | 2024 | c91 | Multicavitation States Diagnosis of the Vortex Pump Using a Combined DT-CWT-VMD and BO-LW-KNN Based on Mo
+P055 | 2024 | c58 | Motor current and vibration monitoring dataset for various faults in an E-motor-driven centrifugal pump
+P056 | 2024 | c47 | Centrifugal Pump Fault Detection with Convolutional Neural Network Transfer Learning
+P057 | 2024 | c46 | Hybrid Deep Learning Model for Fault Diagnosis in Centrifugal Pumps: A Comparative Study of VGG16, ResNet
+P058 | 2024 | c32 | Fault Diagnosis in Centrifugal Pumps: A Dual-Scalogram Approach with Convolution Autoencoder and Artifici
+P059 | 2024 | c29 | Cavitation detection via motor current signal analysis for a centrifugal pump in the pumped storage pump 
+P060 | 2024 | c28 | Artificial Intelligence-Driven Prognostics and Health Management for Centrifugal Pumps: A Comprehensive R
+P061 | 2024 | c26 | Off-Design Operation and Cavitation Detection in Centrifugal Pumps Using Vibration and Motor Stator Curre
+P062 | 2024 | c22 | Fault Diagnosis of a Multistage Centrifugal Pump Using Explanatory Ratio Linear Discriminant Analysis
+P063 | 2024 | c21 | Advanced Data Augmentation Techniques for Enhanced Fault Diagnosis in Industrial Centrifugal Pumps
+P064 | 2024 | c21 | Scale-Fractal Detrended Fluctuation Analysis for Fault Diagnosis of a Centrifugal Pump and a Reciprocatin
+P065 | 2024 | c17 | Centrifugal Pump Cavitation Fault Diagnosis Based on Feature-Level Multi-Source Information Fusion
+P066 | 2024 | c14 | Conditional Generative Adversarial Networks with Optimized Machine Learning for Fault Detection of Triple
+P067 | 2024 | c10 | Fault Diagnosis Generalization Improvement Through Contrastive Learning for a Multistage Centrifugal Pump
+P068 | 2024 | c7 | Research on Fault Detection and Automatic Diagnosis Technology of Water Hammer in Centrifugal Pump
+P069 | 2024 | c6 | A Fault Diagnosis Approach for Triplex Pump Based on Digital Twin and Ensemble Learning
+P070 | 2024 | c4 | Implementation of Artificial Intelligence-Based Fault Classification and Anomaly Detection: A Case Study 
+P071 | 2024 | c2 | Analysis of nonlinear vibration response to wear fault of big-end bearing shell of connecting rod in the 
+P072 | 2024 | c2 | Anomaly Detection in Cyber-Physical Systems: A Case Study on Pump Health Monitoring
+P073 | 2024 | c2 | Design and Build a Water Pump Control System Using a Monitoring System Based on Telegram Communication
+P074 | 2024 | c2 | Diagnosis of different degree of blockage levels in the Centrifugal Pump Employing Vibration, Pressure an
+P075 | 2024 | c2 | Health Assessment of Pump Stations using Time Series Anomaly Detection
+P076 | 2024 | c1 | Adopting Support Vector Machine Algorithm for Fault Diagnosis in Polymer Impeller Centrifugal Pump
+P077 | 2024 | c1 | Fault Diagnosis of Precision Screw Pump Based on Multi-Scale Convolutional Neural Networks
+P078 | 2024 | c0 | Design and Implementation of SPV Based Water Pumping System Using AHM for Agriculture Applications - A Re
+P079 | 2024 | c0 | Fault Diagnosis of Pump Rotor-Bearing System Based on Frequency Temporal Series Graph Under Time-Varying 
+P080 | 2024 | c0 | Intelligent Fault Diagnosis of Centrifugal Pump Valves in Microbreweries
+P081 | 2023 | c68 | Deep Learning for Enhanced Fault Diagnosis of Monoblock Centrifugal Pumps: Spectrogram-Based Analysis
+P082 | 2023 | c50 | Centrifugal Pump Fault Diagnosis Based on a Novel SobelEdge Scalogram and CNN
+P083 | 2023 | c46 | An Intelligent Framework for Fault Diagnosis of Centrifugal Pump Leveraging Wavelet Coherence Analysis an
+P084 | 2023 | c26 | Technical and environmental aspects of solar photo-voltaic water pumping systems: a comprehensive survey
+P085 | 2023 | c17 | Research on Vertical SEC Centrifugal Pump Multi-Fault Diagnosis Based on WPT–SVM
+P086 | 2023 | c16 | Improved dynamic kernel PCA based on local preserving projections and its application for electric submer
+P087 | 2023 | c15 | Numerical Simulation of Cavitation Characteristics of a Centrifugal Pump Based on an Improved ZGB Model
+P088 | 2023 | c12 | Condition Monitoring of an Axial Piston Pump on a Mini Excavator
+P089 | 2023 | c11 | A Novel Multi–Scale One–Dimensional Convolutional Neural Network for Intelligent Fault Diagnosis of Centr
+P090 | 2023 | c9 | Fault diagnosis of horizontal centrifugal pump orifice ring wear and blade fracture based on complete ens
+P091 | 2023 | c9 | Monitoring Pumping Units by Convolutional Neural Networks for Operating Point Estimations
+P092 | 2023 | c8 | IoT Based Remote Monitoring, Control, and Protection of Irrigation Water Pumping System
+P093 | 2023 | c7 | Blockage Detection in Centrifugal Pump Using Butterfly Optimization-Based Feature Selection
+P094 | 2023 | c6 | Can pretrained networks be used in fault diagnosis of monoblock centrifugal pump?
+P095 | 2023 | c4 | A Novel Intelligent Fault Diagnosis Method for Self-Priming Centrifugal Pumps
+P096 | 2023 | c4 | Deep Denoising Convolutional Autoencoder-Based Fault Diagnosis of A Centrifugal Pump
+P097 | 2023 | c3 | Internet of Things Enabled System for Water Pump Monitoring
+P098 | 2023 | c3 | IoT Monitoring Scheme in Solar-based Motor Drive for Water Pump Applications
+P099 | 2023 | c2 | Depthwise Separable Convolutional Neural Network for Fault Diagnosis in Motor of CRF Pump-Unit Using Infr
+P100 | 2023 | c2 | Intelligent Fault Diagnosis of Centrifugal Pumps via Self-Attention and Convolutional Fusion Method Based
+P101 | 2023 | c2 | Intelligent Fault Diagnosis of Pumping Based on DWR-VGG
+P102 | 2023 | c0 | Study on cavitation fault features of centrifugal pumps based on principal component analysis
+P103 | 2023 | c0 | Study on Fault Diagnosis for Submersible Motors Based on LSTM-AE
+P104 | 2022 | c167 | Review of Machine Learning Based Fault Detection for Centrifugal Pump Induction Motors
+P105 | 2022 | c133 | Monitoring and Predictive Maintenance of Centrifugal Pumps Based on Smart Sensors
+P106 | 2022 | c49 | Research on diagnosis method of centrifugal pump rotor faults based on IPSO-VMD and RVM
+P107 | 2022 | c39 | Application of machine learning for inter turn fault detection in pumping system
+P108 | 2022 | c38 | A Centrifugal Pump Fault Diagnosis Framework Based on Supervised Contrastive Learning
+P109 | 2022 | c30 | Intelligent Water Level Monitoring and Water Pump Controlling System using IOT
+P110 | 2022 | c23 | A comprehensive review on fault detection and analysis in the pumping system
+P111 | 2022 | c23 | SVM Algorithm for Vibration Fault Diagnosis in Centrifugal Pump
+P112 | 2022 | c19 | Adversarial Fault Detector Guided by One-Class Learning for a Multistage Centrifugal Pump
+P113 | 2022 | c17 | A Multiclass Fault Diagnosis Framework Using Context-Based Multilayered Bayesian Method for Centrifugal P
+P114 | 2022 | c17 | End-Ring Wear in Deep-Well Submersible Motor Pumps
+P115 | 2022 | c14 | Condition monitoring of water pump bearings using ensemble classifier
+P116 | 2022 | c11 | Operation diagnosis for centrifugal pumps using stator current-based indicators
+P117 | 2022 | c9 | Bearing Fault Detection For Water Pumping System Using Artificial Neural Network
+P118 | 2022 | c6 | Pump Fault Detection Using Autoencoding Neural Network
+P119 | 2022 | c5 | Data augmentation for deep learning-based detection of pump anomalous conditions
+P120 | 2022 | c5 | Intelligent fault diagnosis system design and implementation of diaphragm pump based on artificial intell
+P121 | 2022 | c3 | Centrifugal pump fault diagnosis method based on EAS and stacked capsule autoencoder
+P122 | 2022 | c3 | Vibration Transfer Analysis of Unbalance-Rubbing-Bearing Fault of Centrifugal Pump Considering Measuring 
+P123 | 2022 | c1 | IOT based Research Proposal on Water Pump Automation System for Turbidity, Pipeline Leakage and Fluid Lev
+P124 | 2022 | c1 | Research on Intelligent Diagnosis of Wear Faults of Centrifugal Pumps Based on Stacked Autoencoder
+P125 | 2021 | c104 | Blockage and cavitation detection in centrifugal pumps from dynamic pressure signal using deep learning a
+P126 | 2021 | c75 | A Fault Diagnosis Framework for Centrifugal Pumps by Scalogram-Based Imaging and Deep Learning
+P127 | 2021 | c46 | Faults detection and classification in a centrifugal pump from vibration data using markov parameters
+P128 | 2021 | c46 | Multistage Centrifugal Pump Fault Diagnosis Using Informative Ratio Principal Component Analysis
+P129 | 2021 | c42 | A data-driven pipeline pressure procedure for remote monitoring of centrifugal pumps
+P130 | 2021 | c39 | Fault Diagnosis in Centrifugal Pump using Support Vector Machine and Artificial Neural Network
+P131 | 2021 | c31 | A semi-supervised fault diagnosis method for axial piston pump bearings based on DCGAN
+P132 | 2021 | c31 | Centrifugal pump impeller defect identification by the improved adaptive variational mode decomposition t
+P133 | 2021 | c30 | Fault Prediction of Centrifugal Pump Based on Improved KNN
+P134 | 2021 | c28 | A LoRa-Based Multisensor IoT Platform for Agriculture Monitoring and Submersible Pump Control in a Water 
+P135 | 2021 | c19 | A Novel Framework for Centrifugal Pump Fault Diagnosis by Selecting Fault Characteristic Coefficients of 
+P136 | 2021 | c19 | Identification of cavitation in centrifugal pump by artificial immune network
+P137 | 2021 | c19 | Numerical Investigation of the Performance of a Submersible Pump: Prediction of Recirculation, Vortex For
+P138 | 2021 | c15 | Comparative analysis of internal flow characteristics of LBE-cooled fast reactor main coolant pump with d
+P139 | 2021 | c12 | An intelligent fault diagnosis for centrifugal pumps based on electric current information available in i
+P140 | 2021 | c10 | Two Current-Based Methods for the Detection of Bearing and Impeller Faults in Variable Speed Pumps
+P141 | 2021 | c4 | Convolution Diagnosis Model of Centrifugal Pump Based on Fractal Dimension
+P142 | 2021 | c3 | Fault diagnosis method of centrifugal pump based on PARAFAC-SVM
+P143 | 2021 | c3 | Modified Stacked Convolutional Auto-Encoder for Hydraulic Pump Fault Diagnosis with Unbalanced Data
+P144 | 2021 | c2 | End-ring wear in deep well submersible motor pumps
+P145 | 2020 | c277 | Machine Learning Approach Using MLP and SVM Algorithms for the Fault Prediction of a Centrifugal Pump in 
+P146 | 2020 | c65 | HHT-based feature extraction of pump operation instability under cavitation conditions through motor curr
+P147 | 2020 | c54 | An integrated machine learning: Utility theory framework for real-time predictive maintenance in pumping 
+P148 | 2020 | c41 | A Sparse Autoencoder-Based Unsupervised Scheme for Pump Fault Detection and Isolation
+P149 | 2020 | c34 | Research on Identification Method of Wear Degradation of External Gear Pump Based on Flow Field Analysis
+P150 | 2020 | c31 | Multistage Centrifugal Pump Fault Diagnosis by Selecting Fault Characteristic Modes of Vibration and Usin
+P151 | 2020 | c11 | Support Vector Machine-Based Fault Diagnosis of a Centrifugal Pump Using Electrical Signature Analysis
+P152 | 2020 | c5 | Research on Bearing Fault Diagnosis of Submersible Pump Motor Based on LMD and SVDD
+P153 | 2020 | c3 | PREDICTING THE TECHNICAL CONDITION OF AN ELECTRIC SUBMERSIBLE PUMP BASED ON NEURAL NETWORK MODELING
+P154 | 2020 | c0 | Monitoring system for 5-kW Solar pumping system
+P155 | 2019 | c165 | Fault diagnosis of a centrifugal pump using MLP-GABP and SVM with CWT
+P156 | 2019 | c78 | An Industrial Digitalization Platform for Condition Monitoring and Predictive Maintenance of Pumping Equi
+P157 | 2019 | c32 | Cavitation Detection in Centrifugal Pump Based on Interior Flow‐Borne Noise Using WPD‐PCA‐RBF
+P158 | 2019 | c28 | Design of a Novel Electric Diagnostic Technique for Fault Analysis of Centrifugal Pumps
+P159 | 2019 | c22 | Multifault Diagnosis of Combined Hydraulic and Mechanical Centrifugal Pump Faults Using Continuous Wavele
+P160 | 2019 | c18 | Electrical Fault Detection Using Machine Learning Algorithm For Centrifugal Water Pumps
+P161 | 2019 | c12 | Motor Current Signal Analysis Based on Machine Learning for Centrifugal Pump Fault Diagnosis
+P162 | 2019 | c11 | Health Monitoring of Centrifugal Pumps Using Digital Models
+P163 | 2019 | c8 | Novel method for online wear estimation of centrifugal pumps using multi-fidelity modeling
+P164 | 2019 | c6 | Study of-Electromechanical coupling in A Motor-Driven Centrifugal Pump for Fault Detection and Diagnosis
+P165 | 2019 | c5 | Centrifugal pump fault diagnosis based on MEEMD-PE Time-frequency information entropy and Random forest
+P166 | 2019 | c2 | Adaptive compressive sensing method based on optimal classification for bearing vibration signals in axia
+P167 | 2019 | c2 | Application of Data Reduction Techniques to Dynamic Condition Monitoring of an Axial Piston Pump
+P168 | 2019 | c2 | Condition-based monitoring of a small centrifugal pump by vibration analysis
+P169 | 2019 | c0 | Flood Prevention Through Condition Monitoring of Pumping Stations
+P170 | 2018 | c66 | Centrifugal Pump Cavitation Detection Using Machine Learning Algorithm Technique
+P171 | 2018 | c7 | Diagnosis of Electric Submersible Centrifugal Pump
+P172 | 2018 | c6 | Multi-Kernel Learning Based Autonomous Fault Diagnosis for Centrifugal Pumps
+P173 | 2018 | c5 | Design of Pump Fault Diagnosis System Based on T-FMEA
+P174 | 2018 | c5 | Monitoring an isolated solar water pumping system through IoT
+P175 | 2018 | c4 | A Fault Diagnosis Method Based on Multi-scale Entropy for Centrifugal Pump
+P176 | 2018 | c4 | Centrifugal Pumps Fault Diagnosis Using Multivariate Multiscale Symbolic Dynamic Entropy and Logistic Reg
+P177 | 2018 | c2 | Vibration Transmissibility Measurement on Multi Pump Damage Detection Using Accelerometer Array
+P178 | 2018 | c1 | Development of the pump protection system against cavitation on the basis of the stator current signature
+P179 | 2018 | c1 | Sensorless Temperature Estimator of the Rotor for Submersible Motor Based on Input Voltages and Currents
+P180 | 2017 | c44 | Experimental Time-Domain Vibration-Based Fault Diagnosis of Centrifugal Pumps Using Support Vector Machin
+P181 | 2017 | c39 | Oscillatory behavior-based wavelet decomposition for the monitoring of bearing condition in centrifugal p
+P182 | 2017 | c9 | Kalman filter based sensor fault detection and identification in an electro-pump system
+P183 | 2017 | c7 | Binary feature selection classifier ensemble for fault diagnosis of submersible motor pump
+P184 | 2017 | c6 | Reliability Evaluation of Axial Piston Pump Based on Degradation Failure
+P185 | 2016 | c39 | Fault diagnosis for centrifugal pumps using deep learning and softmax regression
+P186 | 2016 | c31 | Fault diagnosis for centrifugal pumps based on complementary ensemble empirical mode decomposition, sampl
+P187 | 2016 | c22 | Submersible Motor Pump Fault Diagnosis System: A Comparative Study of Classification Methods
+P188 | 2015 | c22 | Research on the induction motor current signature for centrifugal pump at cavitation condition
+P189 | 2015 | c21 | Induction motor current signature for centrifugal pump load
+P190 | 2015 | c17 | Optimum IMFs Selection Based Envelope Analysis of Bearing Fault Diagnosis in Plunger Pump
+P191 | 2015 | c7 | Automatic Decision Method of Optimum Symptom Parameters and Frequency Bands for Intelligent Machinery Dia
+P192 | 2014 | c158 | Fault diagnosis of monoblock centrifugal pump using SVM
+P193 | 2014 | c108 | Comparison of dimensionality reduction techniques for the fault diagnosis of mono block centrifugal pump 
+P194 | 2014 | c40 | Intelligent Diagnosis Method for Centrifugal Pump System Using Vibration Signal and Support Vector Machin
+P195 | 2013 | c86 | Rough set based rule learning and fuzzy classification of wavelet features for fault diagnosis of monoblo
+P196 | 2013 | c31 | SELECTION OF DISCRETE WAVELETS FOR FAULT DIAGNOSIS OF MONOBLOCK CENTRIFUGAL PUMP USING THE J48 ALGORITHM
+P197 | 2012 | c51 | Diagnosis of Centrifugal Pump Faults Using Vibration Methods
+P198 | 2012 | c36 | Vibration Fault Diagnosis Method of Centrifugal Pump Based on EMD Complexity Feature and Least Square Sup
+P199 | 2011 | c18 | Response of Various Vibration Parameters to the Condition Monitoring of Ball Bearing Used in Centrifugal 
+P200 | 2010 | c26 | Diagnosis of Submersible Centrifugal Pumps: A Motor Current and Power Signature Approaches
+P201 | 2009 | c4 | Application of a Balancing Filter for Model-Based Fault Diagnosis on a Centrifugal Pump in Active Magneti
+P202 | 2008 | c21 | Sensorless Detection of Impeller Cracks in Motor Driven Centrifugal Pumps
+P203 | 2008 | c12 | Sensorless Detection and Isolation of Faults in Motor-Pump Systems
+P204 | 2006 | c16 | Sensorless Detection of Cavitation in Centrifugal Pumps
+P205 | 2005 | c16 | Cavitation Detection of a Centrifugal Pump Using Noise Spectrum
+P206 | 2004 | c33 | Fault Diagnosis in a Centrifugal Pump Using Active Magnetic Bearings
+P207 | 2004 | c22 | Cavitation Detection of a Centrifugal Pump Using Instantanous Angular Speed
+P208 | 2004 | c21 | Model based fault diagnosis in a centrifugal pump application using structural analysis
+P209 | 2004 | c15 | Fault Diagnosis of a Centrifugal Pump by Vibration Analysis
+P210 | 2001 | c60 | Component-based multi-model approach for fault detection and diagnosis of a centrifugal pump
+
+## pump_electrical_modeling
+P211 | 2026 | c0 | Flow estimation and local current state recognition using motor current in a centrifugal pump under varia
+P212 | 2025 | c2 | Reduced-order linearized dynamic model for induction motor-driven centrifugal fan-pump system
+P213 | 2025 | c0 | Modeling, Sizing and Simulation of a Water Pumping System Based on an Induction Motor and a Centrifugal P
+P214 | 2024 | c5 | Trend Prediction and Operation Alarm Model Based on PCA-Based MTL and AM for the Operating Parameters of 
+P215 | 2024 | c1 | Modeling the Power Characteristics for Centrifugal Pump System: A Simulation Approach
+P216 | 2019 | c4 | Model for Torque Estimation of Pump System with Horizontal Pipe Network
+P217 | 2017 | c0 | Parametric identification of mathematical model of inverter drive hydraulic pump with induction motor
+P218 | 2010 | c16 | Voltage flicker assessment of induction motors used in the integrated water pumping station
+P219 | 2008 | c45 | Performance Analysis of Centrifugal Pumps Subjected to Voltage Variation and Unbalance
+
+## pump_iot_farm
+P220 | 2026 | c0 | Optimised IoT-Enabled Solar Water Pumping System with Real-Time Adaptive Control toward Next-Generation S
+P221 | 2025 | c0 | Development of an IoT-Based Water Pumping Management System for Rice Fields
+P222 | 2025 | c0 | IoT Integrated Dual-Side Water Pumping System For Sustainable Agriculture
+P223 | 2018 | c19 | Internet of Things Data Acquisition System Applied to Photovoltaic Water Pumping
+
+## motor_voltage_protection
+P224 | 2026 | c0 | Developing Explainable TinyML Models for Early Fault Detection in Industrial Machinery
+P225 | 2026 | c0 | Electrical Machine Load Estimation Based on Thermal Imaging and Deep Learning Approach
+P226 | 2026 | c0 | Mathematical model of an induction motor for functional diagnostics under supply network voltage unbalanc
+P227 | 2025 | c25 | Modeling of Induction Motor Response to Voltage Sags with Re-Acceleration Analysis
+P228 | 2025 | c0 | Open-Circuit and Voltage Unbalance Faults Diagnosis for Induction Motors Using Artificial Intelligence Al
+P229 | 2025 | c0 | Protection of Three Phase Induction Motor under Single Phasing Conditions in Three Phase Systems
+P230 | 2025 | c0 | Stator Inter Turn Short Circuit Fault and Voltage Unbalances of Three Phase Induction Motor
+P231 | 2024 | c28 | Fault Detection of Interturn Short Circuit in Induction Motors Under Nonstationary Conditions and Unbalan
+P232 | 2024 | c14 | An Efficient Protection Scheme Against Single-Phasing Fault for Three-Phase Induction Motor
+P233 | 2024 | c4 | An Investigation into the Impact of Symmetrical Voltage Sag on the Performance of Three Phase Induction M
+P234 | 2023 | c13 | Machine Learning Based Method for Impedance Estimation and Unbalance Supply Voltage Detection in Inductio
+P235 | 2023 | c1 | Balanced/Unbalanced Voltage Sag Ride-Through in VSI-Fed Induction Motor Drive Used for Constant Speed App
+P236 | 2023 | c0 | A Comparative Study of the Effect of Voltage Unbalance and Sinlge Phasing on Three Phase Induction Motor 
+P237 | 2022 | c2 | Simulation of induction motor behavior under voltage sags using alternative transient program
+P238 | 2021 | c0 | Model Predictive Control and Position Sensorless Control Algorithm for Induction Motor
+P239 | 2020 | c56 | Assessing Voltage Unbalance Conditions in IE2, IE3 and IE4 Classes Induction Motors
+P240 | 2020 | c16 | Effect of Symmetrical Voltage Sag on Induction Motor Considering Phase-Angle Factors Based on a New 2-D M
+P241 | 2020 | c6 | Open gate fault diagnosis and tolerant for voltage source inverter fed speed sensorless induction motor d
+P242 | 2020 | c5 | Analysis and Speed Control of Induction Motor during Input Supply Voltage Sag
+P243 | 2019 | c3 | Automatic Fault Diagnosis System for Voltage Source Inverter Driven Induction Motor
+P244 | 2017 | c13 | Unbalanced voltage effects and its analysis on an induction motor
+P245 | 2017 | c10 | Comparative Study of Fault Diagnostic Methods in Voltage Source Inverter Fed Three Phase Induction Motor 
+P246 | 2017 | c2 | Impact of transformer impedance on squirrel-cage induction motors behavior during symmetrical and unsymme
+P247 | 2017 | c2 | Sensorless torque control of an induction motor through quadrature voltage injection
+P248 | 2016 | c3 | Fault analysis of voltage source inverter fed induction motor drive
+P249 | 2016 | c0 | A Study of the Induction Motor/ASD Immunity in the Presence of Voltage Sags
+P250 | 2014 | c1 | Improvement of Overvoltages of PWM Inverter Fed Induction Motor Drives
+P251 | 2013 | c16 | Analytical Modeling of Sideband Current Harmonic Components in Induction Machine Drive With Voltage Sourc
+P252 | 2013 | c5 | Diagnosis of cage induction motors subject to unbalanced supply voltage conditions including space and ti
+P253 | 2013 | c4 | Adjustable frequency single phase induction motor driver for low supply voltage starting
+P254 | 2013 | c3 | Broken bars fault diagnosis in induction machine fed by a voltage source inverter
+P255 | 2012 | c15 | High performance single and multiple faults diagnosis in voltage source inverter fed induction motor driv
+P256 | 2012 | c5 | Effect of voltage unbalance and stator inter turn short circuit on the characteristics of an induction mo
+P257 | 2011 | c16 | Voltage fluctuation suppression method of floating capacitors in a new modular multilevel converter
+P258 | 2010 | c99 | Multiple IGBTs open circuit faults diagnosis in voltage source inverter fed induction motor using modifie
+P259 | 2010 | c7 | Investigating the Performance of Shunt FACTS for the Operation of Induction Motors under Different Voltag
+P260 | 2009 | c37 | Analysis of Three-phase Induction Motor Performance under Different Voltage Unbalance Conditions Using Si
+P261 | 2009 | c15 | Voltage Sag Effects on the Process Continuity of a Refinery with Induction Motors Loads
+P262 | 2008 | c58 | A Model Reduction Perspective on Thermal Models for Induction Machine Overload Relays
+P263 | 2007 | c48 | A VHDL Holistic Modeling Approach and FPGA Implementation of a Digital Sensorless Induction Motor Control
+P264 | 2007 | c40 | Mean Current Vector Based Online Real-Time Fault Diagnosis for Voltage Source Inverter fed Induction Moto
+P265 | 2007 | c26 | A Novel Protecting Method for Induction Motor Against Faults Due to Voltage Unbalance and Single Phasing
+P266 | 2007 | c21 | A High-Performance Strategy for Sensorless Induction Motor Drive Using Variable Link Voltage
+P267 | 2006 | c6 | Behavior of the Scheme Source - Capacitor - Induction Motor when Voltage Sags and Short Interruptions Tak
+P268 | 2006 | c0 | ATP prediction of voltage sag effect on sensitive loads.
+P269 | 2004 | c25 | A STATCOM simulation model to improve voltage sag due to starting of high power induction motor
+P270 | 2002 | c125 | Behavior of induction motor due to voltage sags and short interruptions
+P271 | 2002 | c5 | Torque behavior of a RFO induction motor drive under voltage sag conditions
+P272 | 2001 | c1 | Behavior of Induction Motor Protection Due to Voltage Sags and Short Interruptions
+
+## motor_mcsa_ml
+P273 | 2026 | c8 | Effective Variable‐Speed Bearing Fault Diagnosis From Motor Current Signals Using Kurtosis‐Guided VMD and
+P274 | 2026 | c6 | Enhancing non-stationary rotodynamic monitoring through current signature analysis
+P275 | 2026 | c5 | From Vibration to Motor Current: A Cross-Modal Meta-Learning-Driven Fault Diagnosis Framework for Harmoni
+P276 | 2026 | c0 | Deep Learning Approaches for Bearing Fault Diagnosis Using Motor Current Signals
+P277 | 2026 | c0 | Quickest change detection via statistical electrical signature analysis for motor diagnosis
+P278 | 2026 | c0 | Real-Time Fault Diagnosis of Induction Motors Based on Stator Current Analysis and Embedded Machine Learn
+P279 | 2026 | c0 | Vibration–Current Signature Fusion with a Self-Learning Edge Monitor for AI-Enabled Fault Detection in In
+P280 | 2025 | c16 | Clarke-Park Transformation-Based Input Configuration for CNN Diagnosis of Stator Faults in Three Phase In
+P281 | 2025 | c7 | Convolutional & Spiking Neural Networks for the Efficient Classification of Rotor Faults in Induction Mot
+P282 | 2025 | c5 | Novel Unified Normalized DC Current-Based Diagnosis Scheme of Interturn and Open-Switch Faults for VSI-Fe
+P283 | 2025 | c3 | Diagnosing Broken Rotor Bar Faults in Speed‐Sensorless Squirrel Cage Induction Motors Using Principal Com
+P284 | 2025 | c3 | Resolving anomalies of current signatures owing to stator winding faults and voltage unbalances in induct
+P285 | 2025 | c2 | Motor Current Signature Analysis for Fault Detection in Induction Motors Using Fft and Cwt
+P286 | 2025 | c1 | Analysis and Implementation of Current Signature Analysis for Fault Detection in Single-Phase Induction M
+P287 | 2025 | c1 | Experimental fault diagnosis for cylindrical roller bearings in high-speed railway motors via stator curr
+P288 | 2025 | c0 | Transfer Learning Based Motor Fault Diagnosis Using Motor Current Signals Robust to Speed, Load, and Capa
+P289 | 2024 | c22 | Broken Rotor Bar Fault Detection of Induction Machine Based on Rectified Orthogonal Axes of Stator Curren
+P290 | 2024 | c4 | Combined-Fault Detection and Diagnosis in Induction Motor Using Motor Current Signature Analysis
+P291 | 2024 | c1 | Single-step prediction of motor fault current based on LSTM
+P292 | 2024 | c0 | Gearbox Cross-speed Fault Diagnosis Based on Transfer Learning of Stator Current
+P293 | 2023 | c399 | Motor Fault Diagnostics Based on Current Signatures: A Review
+P294 | 2023 | c91 | Common Diagnosis Approach to Three-Class Induction Motor Faults Using Stator Current Feature and Support 
+P295 | 2023 | c36 | Induction Motor Bearing Fault Diagnosis Based on Singular Value Decomposition of the Stator Current
+P296 | 2023 | c19 | A Bearing Fault Feature Cross-Domain Transfer Method Based on Motor Current Signals
+P297 | 2023 | c9 | Fusion of Vibration and Current signals for Improved Multi Class Fault Diagnosis of Three Phase Induction
+P298 | 2023 | c6 | Machine Learning Based Bearing Fault Detection of IM Fed by Variable Frequency Drive Using Motor Current 
+P299 | 2022 | c116 | Broken Rotor Bar Fault Diagnosis Techniques Based on Motor Current Signature Analysis for Induction Motor
+P300 | 2022 | c10 | An Optimized Intelligent Technique for Bearing Fault Diagnosis using Motor Current Signal Analysis
+P301 | 2022 | c10 | Dynamic Eccentricity Faut Diagnosis for Inverter-Fed Induction Motor Using Stator Current Temporal Envelo
+P302 | 2022 | c5 | Induction Motor Modelling for Bearing Fault Diagnosis Using Stator Currents
+P303 | 2022 | c3 | A Statistical Approach on the Stator Current Performance Analysis Under Balanced, Unbalanced and Intertur
+P304 | 2021 | c48 | Induction Motor Broken Rotor Bar Fault Diagnosis Based on Third-Order Energy Operator Demodulated Current
+P305 | 2020 | c130 | Convolutional Neural Network-Based Stator Current Data-Driven Incipient Stator Fault Diagnosis of Inverte
+P306 | 2020 | c94 | Convolutional Neural Network and Motor Current Signature Analysis during the Transient State for Detectio
+P307 | 2020 | c23 | A Feature Inherited Hierarchical Convolutional Neural Network (FI-HCNN) for Motor Fault Severity Estimati
+P308 | 2020 | c3 | Steady State Analytical Study of Stator Current Harmonic Spectrum Components on Three-Phase Induction Mot
+P309 | 2019 | c415 | A Motor Current Signal-Based Bearing Fault Diagnosis Using Deep Learning and Information Fusion
+P310 | 2019 | c92 | LSTM Based Bearing Fault Diagnosis of Electrical Machines using Motor Current Signal
+P311 | 2019 | c24 | Condition Monitoring of Bearing Faults Using the Stator Current and Shrinkage Methods
+P312 | 2019 | c24 | Diagnosis and Comparison between Stator Current Analysis and Vibration Analysis of Static Eccentricity Fa
+P313 | 2019 | c5 | A Comparative Study between Two Stator Current HHT and FFT Techniques for IM Broken Bar Fault Diagnosis
+P314 | 2019 | c3 | Distributed Motor Current Signature Analysis in an IoT Environment
+P315 | 2018 | c47 | Detection of Induction Motor Coupling Unbalanced and Misalignment via Advanced Transient Current Signatur
+P316 | 2018 | c22 | Induction motor faults diagnosis using support vector machine to the motor current signature
+P317 | 2018 | c3 | Rotor Flux Observer for Speed Sensorless IFOC Induction Motor at Low Speeds
+P318 | 2018 | c1 | Sequence Circuit-Based Modeling of a Doubly Fed Induction Wind Generator for Eccentricity Diagnosis by Sp
+P319 | 2016 | c192 | Detection of Bearing Faults in Mechanical Systems Using Stator Current Monitoring
+P320 | 2016 | c19 | Induction motor broken bar fault detection based on MCSA, MSCSA and PCA: A comparative study
+P321 | 2016 | c5 | Acquisition and pre-processing of three phase induction motor stator current signal for fault diagnosis u
+P322 | 2016 | c0 | Diagnosis of Induction Motor Faults Using Inverter Input Current Analysis
+P323 | 2015 | c45 | Diagnosis of eccentricity and broken rotor bar related faults of induction motor by means of motor curren
+P324 | 2014 | c143 | Motor Current Signature Analysis for Bearing Fault Detection in Mechanical Systems
+P325 | 2014 | c8 | Open and closed-loop motor control system with incipient broken rotor bar fault detection using current s
+P326 | 2013 | c36 | Simple sensorless diagnosis method for open-switch faults in SVM-VSI-fed induction motor drive
+P327 | 2013 | c34 | A time-domain fault detection method based on an electrical machine stator current measurement for planet
+P328 | 2013 | c31 | Fault diagnosis of induction motor using Motor Current Signature Analysis
+P329 | 2012 | c26 | Separating induction Motor Current Signature for stator winding faults from that due to supply voltage un
+P330 | 2012 | c25 | Study of DC motor diagnosis based on the vibration spectrum and current analysis
+P331 | 2012 | c13 | Gear Fault Detection in Planetary Gearbox Using Stator Current Measurement of AC Motors
+P332 | 2011 | c17 | A Review of Voltage and Current Signature Diagnosis in Industrial Drives
+P333 | 2011 | c16 | Diagnosis of induction motors fed by supplies with high harmonic content using motor current signature an
+P334 | 2010 | c1 | A Matlab® Tool for Introducing Basics of Induction Motor Current Signature (IMCS) Analysis
+P335 | 2009 | c150 | Distinguishing Load Torque Oscillations and Eccentricity Faults in Induction Motors Using Stator Current 
+P336 | 2009 | c27 | An Inverter-Fed Induction Motor Diagnostic Tool Based on Time-Domain Current Analysis
+P337 | 2007 | c91 | Notice of Violation of IEEE Publication Principles: Using Current Signature Analysis Technology to Reliab
+P338 | 2006 | c82 | Fault Diagnosis System of Induction Motors Based on Neural Network and Genetic Algorithm Using Stator Cur
+P339 | 2006 | c24 | Distinguishing Load Torque Oscillations and Eccentricity Faults in Induction Motors Using Stator Current 
+P340 | 2005 | c37 | Motor current signature analysis and fuzzy logic applied to the diagnosis of short-circuit faults in indu
+P341 | 2004 | c2 | A Development of the Algorithm to Detect the Fault of the Induction Motor Using Motor Current Signature A
+P342 | 2003 | c14 | Frequency converter influence on induction motor rotor faults detection using motor current signature ana
+P343 | 2003 | c5 | Formation of self‐excited vibrations in wet rotor motors and their influence on the motor current
+P344 | 2002 | c4 | A Study on Detection of Broken Rotor Bars in Induction Motors Using Current Signature Analysis
+P345 | 2001 | c1355 | Current Signature Analysis to Detect Induction Motor Faults
+P346 | 2001 | c540 | Quantitative evaluation of induction motor broken bars by means of electrical signature analysis
+P347 | 2000 | c36 | Industrial application of current signature analysis to diagnose faults in 3-phase squirrel cage inductio
+P348 | 2000 | c23 | Quantitative evaluation of induction motor broken bars by means of electrical signature analysis
+P349 | 2000 | c12 | Induction motor mechanical fault simulation and stator current signature analysis
+
+## edge_embedded
+P350 | 2026 | c1 | Vibration-Based Predictive Maintenance for Motors Using Edge AI
+P351 | 2026 | c0 | A Lightweight MS-1DCNN-GRU Network for Inter-Turn Short-Circuit Fault Diagnosis of Permanent Magnet Synch
+P352 | 2026 | c0 | An Edge AI-Based Anomaly Detection System for Predictive Motor Maintenance
+P353 | 2026 | c0 | DS-SimDANN for Lightweight Cross-Condition Bearing Fault Diagnosis
+P354 | 2026 | c0 | Edge AI for Predictive Maintenance and Real-Time Fault Diagnosis in Industrial Motors: A Review
+P355 | 2026 | c0 | Hardware Design and Verification of an STM32-Based PMSM In-Wheel Motor Drive Controller
+P356 | 2026 | c0 | Intelligent Fault Diagnosis of Rolling Element Bearings Based on S-Transform and Lightweight 2-D-CNN: Ben
+P357 | 2026 | c0 | Lightweight Edge AI for Real‐Time Fault Diagnosis of Industrial Motors Using STM32 and TinyML
+P358 | 2026 | c0 | Morlet wavelet-embedded convolutional neural network for open circuit fault diagnosis of three stage moto
+P359 | 2026 | c0 | Multi sensor fusion motor bearing lightweight fault diagnosis based on IAOO-CNN-MA-BiLSTM model
+P360 | 2026 | c0 | Real-Time Low-End Embedded AI-Based Motor Anomaly Detection for Industrial Applications
+P361 | 2026 | c0 | TinyCommFL: Efficient Federated TinyML for Real-Time Fault Detection on IIoT Microcontroller Nodes
+P362 | 2024 | c3 | Design of Embedded Motor Diagnostic System Based on Vibration Signal Analysis and Machine Learning
+P363 | 2023 | c55 | Edge Solution for Real-Time Motor Fault Diagnosis Based on Efficient Convolutional Neural Network
+P364 | 2022 | c23 | A motor bearing fault diagnosis method based on multi-source data and one-dimensional lightweight convolu
+P365 | 2022 | c13 | Intelligent Bearing Fault Diagnosis With a Lightweight Neural Network
+P366 | 2019 | c99 | In Situ Motor Fault Diagnosis Using Enhanced Convolutional Neural Network in an Embedded System

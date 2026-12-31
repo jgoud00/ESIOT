@@ -1,0 +1,11 @@
+query,results,saved
+"""induction motor"" AND startup",3,3
+"""induction motor"" AND ""voltage sag""",1,1
+"""dry running"" AND pump",0,0
+"""pump"" AND ""motor current""",12,12
+"""induction motor"" AND ""equivalent circuit""",5,5
+"""MG160MA""",0,0
+"""F 32/160B""",0,0
+"""NK 80-250/270""",0,0
+"""induction motor"" AND ""voltage unbalance""",3,3
+"""loss of prime"" AND pump",0,0

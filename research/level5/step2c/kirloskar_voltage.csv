@@ -1,0 +1,7 @@
+source_pdf_page,voltage_V,metric,value,unit,interpretation
+77,350,rated_current,5.5,A,nameplate and not a measured curve point
+78,190,current,8,A,reported running current
+78,200,overall_efficiency,33,percent,reported efficiency
+78,280,power_factor,0.88,ratio,reported power factor
+78,350,power_factor,0.8,ratio,reported power factor
+78,400,power_factor,0.7,ratio,reported power factor

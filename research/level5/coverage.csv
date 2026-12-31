@@ -1,0 +1,131 @@
+machine,regime,signal,available,independent_run_count,uncertainty_or_limit,target_if_matched,use,evidence
+Pedrollo F32/160B,nominal,head_m,8 tabulated points,0,"catalogue curves Grade 3B, no instrument log",5%,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,shaft_kW,7 chart points,0,"catalogue curves Grade 3B, no instrument log",curve check only,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,NPSH_m,7 family chart points,0,"catalogue curves Grade 3B, no instrument log",chart check only,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,speed_rpm,curve reference only,0,"catalogue curves Grade 3B, no instrument log",2%,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,current_RMS_A,catalogue only,0,"catalogue curves Grade 3B, no instrument log",5%,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,active_power_W,no matched recordings,0,"catalogue curves Grade 3B, no instrument log",5%,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,flow_L_min,published grid only,0,"catalogue curves Grade 3B, no instrument log",5%,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,startup_peak_A,missing,0,"catalogue curves Grade 3B, no instrument log",10%,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,acceleration_s,missing,0,"catalogue curves Grade 3B, no instrument log",10%,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,nominal,temperature_C,missing,0,"catalogue curves Grade 3B, no instrument log",5 degC,no independent validation,"F series PDF pp 2-3,15"
+Pedrollo F32/160B,fixed-frequency voltage sweep,voltage_V,missing,0,unknown,recorded input,unverified,source search
+Pedrollo F32/160B,fixed-frequency voltage sweep,current_RMS_A,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,fixed-frequency voltage sweep,speed_rpm,missing,0,unknown,2%,unverified,source search
+Pedrollo F32/160B,fixed-frequency voltage sweep,head_m,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,fixed-frequency voltage sweep,flow_L_min,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,hydraulic load change,voltage_V,missing,0,unknown,recorded input,unverified,source search
+Pedrollo F32/160B,hydraulic load change,current_RMS_A,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,hydraulic load change,speed_rpm,missing,0,unknown,2%,unverified,source search
+Pedrollo F32/160B,hydraulic load change,head_m,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,hydraulic load change,flow_L_min,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,dry-run onset,voltage_V,missing,0,unknown,recorded input,unverified,source search
+Pedrollo F32/160B,dry-run onset,current_RMS_A,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,dry-run onset,speed_rpm,missing,0,unknown,2%,unverified,source search
+Pedrollo F32/160B,dry-run onset,head_m,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,dry-run onset,flow_L_min,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,sag recovery,voltage_V,missing,0,unknown,recorded input,unverified,source search
+Pedrollo F32/160B,sag recovery,current_RMS_A,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,sag recovery,speed_rpm,missing,0,unknown,2%,unverified,source search
+Pedrollo F32/160B,sag recovery,head_m,missing,0,unknown,5%,unverified,source search
+Pedrollo F32/160B,sag recovery,flow_L_min,missing,0,unknown,5%,unverified,source search
+NLN M2,healthy 1 @75%,speed_rpm,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 2
+NLN M2,healthy 1 @75%,discharge_bar,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 2
+NLN M2,healthy 1 @75%,flow_m3_h,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 2
+NLN M2,healthy 1 @75%,current_3ch_A,1 group of 15s columns,unknown,chain accuracy unknown,N/A,waveform checks only,NLN npz
+NLN M2,healthy 1 @75%,voltage_3ch_V,1 group of 15s columns,unknown,chain accuracy unknown,N/A,waveform checks only,NLN npz
+NLN M2,BPFI 1 @100%,speed_rpm,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 22
+NLN M2,BPFI 1 @100%,discharge_bar,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 22
+NLN M2,BPFI 1 @100%,flow_m3_h,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 22
+NLN M2,BPFI 1 @100%,current_3ch_A,1 group of 15s columns,unknown,chain accuracy unknown,N/A,waveform checks only,NLN npz
+NLN M2,BPFI 1 @100%,voltage_3ch_V,1 group of 15s columns,unknown,chain accuracy unknown,N/A,waveform checks only,NLN npz
+NLN M2,BPFI 3 @75%,speed_rpm,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 29
+NLN M2,BPFI 3 @75%,discharge_bar,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 29
+NLN M2,BPFI 3 @75%,flow_m3_h,1 condition summary,unknown,M2 header omits tolerance,N/A,context only,measurement overview M2 order 29
+NLN M2,BPFI 3 @75%,current_3ch_A,1 group of 15s columns,unknown,chain accuracy unknown,N/A,waveform checks only,NLN npz
+NLN M2,BPFI 3 @75%,voltage_3ch_V,1 group of 15s columns,unknown,chain accuracy unknown,N/A,waveform checks only,NLN npz
+NLN M4,suction cavitation,speed_rpm,4 conditions,unknown,+/-5 rpm,N/A,condition summaries only,measurement overview M4 orders 28-36
+NLN M4,suction cavitation,flow_m3_h,4 conditions,unknown,+/-5 m3/h,N/A,condition summaries only,measurement overview M4 orders 28-36
+NLN M4,suction cavitation,discharge_bar,4 conditions,unknown,+/-0.1 bar,N/A,condition summaries only,measurement overview M4 orders 28-36
+NLN M4,discharge cavitation,speed_rpm,5 conditions,unknown,+/-5 rpm,N/A,condition summaries only,measurement overview M4 orders 28-36
+NLN M4,discharge cavitation,flow_m3_h,5 conditions,unknown,+/-5 m3/h,N/A,condition summaries only,measurement overview M4 orders 28-36
+NLN M4,discharge cavitation,discharge_bar,5 conditions,unknown,+/-0.1 bar,N/A,condition summaries only,measurement overview M4 orders 28-36
+Delton Pump1,Air_Entrainment,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Air_Entrainment,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Air_Entrainment,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Air_Entrainment,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Air_Entrainment,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Discharge_Blockage,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Discharge_Blockage,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Discharge_Blockage,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Discharge_Blockage,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Discharge_Blockage,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Seal_Leak,current_RMS_A,30 recordings represented in features / 4 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Seal_Leak,flow_L_min,30 recordings represented in features / 4 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Seal_Leak,vibration_g,30 recordings represented in features / 4 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Seal_Leak,P1_Bar,30 recordings represented in features / 4 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Seal_Leak,P2_Raw,30 recordings represented in features / 4 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Suction_Blockage,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Suction_Blockage,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Suction_Blockage,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Suction_Blockage,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump1,Suction_Blockage,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Air_Entrainment,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Air_Entrainment,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Air_Entrainment,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Air_Entrainment,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Air_Entrainment,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Discharge_Blockage,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Discharge_Blockage,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Discharge_Blockage,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Discharge_Blockage,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Discharge_Blockage,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Imbalance,current_RMS_A,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Imbalance,flow_L_min,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Imbalance,vibration_g,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Imbalance,P1_Bar,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Imbalance,P2_Raw,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Normal,current_RMS_A,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Normal,flow_L_min,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Normal,vibration_g,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Normal,P1_Bar,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Normal,P2_Raw,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Suction_Blockage,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Suction_Blockage,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Suction_Blockage,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Suction_Blockage,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump2,Suction_Blockage,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Air_Entrainment,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Air_Entrainment,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Air_Entrainment,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Air_Entrainment,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Air_Entrainment,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Discharge_Blockage,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Discharge_Blockage,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Discharge_Blockage,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Discharge_Blockage,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Discharge_Blockage,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Imbalance,current_RMS_A,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Imbalance,flow_L_min,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Imbalance,vibration_g,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Imbalance,P1_Bar,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Imbalance,P2_Raw,15 recordings represented in features / 1 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Normal,current_RMS_A,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Normal,flow_L_min,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Normal,vibration_g,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Normal,P1_Bar,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Normal,P2_Raw,15 recordings represented in features / 3 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Suction_Blockage,current_RMS_A,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Suction_Blockage,flow_L_min,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Suction_Blockage,vibration_g,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Suction_Blockage,P1_Bar,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+Delton Pump3,Suction_Blockage,P2_Raw,10 recordings represented in features / 2 dates,unknown,no reference calibration,N/A,"fault context only, no absolute pressure",qb80_groups.csv
+CIRA A,plant operation,outlet_pressure_PV,3 unit-days,unknown,unknown,N/A,industrial context only,CIRA CSV headers
+CIRA A,plant operation,casing_temperature_PV,3 unit-days,unknown,unknown,N/A,industrial context only,CIRA CSV headers
+CIRA B,plant operation,outlet_pressure_PV,3 unit-days,unknown,unknown,N/A,industrial context only,CIRA CSV headers
+CIRA B,plant operation,casing_temperature_PV,3 unit-days,unknown,unknown,N/A,industrial context only,CIRA CSV headers
+CIRA C,plant operation,outlet_pressure_PV,2 unit-days,unknown,unknown,N/A,industrial context only,CIRA CSV headers
+CIRA C,plant operation,casing_temperature_PV,2 unit-days,unknown,unknown,N/A,industrial context only,CIRA CSV headers
+Oviedo,Q=45.5 m3/h,acoustic spectrum,ascending and descending,unknown,microphone 0.2 dB at calibration per readme,N/A,licence review required,FFT workbook
+Oviedo,Q=103.9 m3/h,acoustic spectrum,ascending and descending,unknown,microphone 0.2 dB at calibration per readme,N/A,licence review required,FFT workbook
+Oviedo,Q=180 m3/h,acoustic spectrum,ascending and descending,unknown,microphone 0.2 dB at calibration per readme,N/A,licence review required,FFT workbook
