@@ -1,0 +1,20 @@
+{
+ "about": "Messages between the supervisor and the alert gateway. SIMULATION ONLY. Every frame is classical CAN with an 11-bit identifier and 8 data bytes, big-endian, all fields unsigned.",
+ "layout": ["sequence u8", "a u8", "b u8", "c u8", "d u8", "tick u16, 0.2 s each, wraps after 3.6 h", "crc u8"],
+ "crc": {"name": "CRC-8/SAE-J1850", "polynomial": "0x1D", "start": "0xFF", "final_xor": "0xFF", "covers": "identifier as two bytes, then data bytes 0 to 6", "check_of_123456789": "0x4B"},
+ "frames": {
+  "status": {"id": "0x100", "from": "supervisor", "every_ticks": 1, "a": "state, low 4 bits; rule, high 4 bits", "b": "reason code", "c": "signal / healthy value, 0.01 per bit, capped at 2.55", "d": "voltage / rated, 0.01 per bit, capped at 2.55"},
+  "event": {"id": "0x101", "from": "supervisor", "every_ticks": "when the state changes, repeated until acknowledged", "a": "as status", "b": "as status", "c": "as status", "d": "as status", "tick": "when it happened, not when it was sent"},
+  "heartbeat": {"id": "0x102", "from": "supervisor", "every_ticks": 5, "a": "state, low 4 bits; bit 7 set if the contactor is asked to close", "b": "bit 0 invalid sensing, bit 1 events were dropped", "c": "advised fault code, 0 none", "d": "confidence in %"},
+  "command": {"id": "0x200", "from": "gateway", "every_ticks": "when needed", "a": "command code", "b": "for `acknowledge`: event sequence", "c": "0", "d": "0", "tick": "the last supervisor tick the gateway has seen, which proves that the command is fresh"}
+ },
+ "states": ["IDLE", "STARTING", "RUNNING", "CONFIRMING", "TRIP", "RETRY", "LOCKOUT", "SENSOR_FAULT"],
+ "rules": ["", "R0", "R1", "R2", "R3", "R4", "R5"],
+ "advice": ["", "HEALTHY", "DRY_RUN", "OUTLET_RESTRICTED", "SUCTION_RESTRICTED", "JAM", "SUPPLY_FAULT", "UNKNOWN"],
+ "commands": {"start": 1, "stop": 2, "reset": 3, "acknowledge": 4},
+ "reasons": ["", "underload", "a phase is lost", "voltages are unbalanced", "voltage too low", "voltage too high", "contactor does not stay closed", "overcurrent", "underload and advice", "retry", "contacts did not open", "reset by hand", "stopped by hand", "start requested", "contacts open", "sensor"],
+ "command_max_age_ticks": 10,
+ "link_timeout_ticks": 10,
+ "outbox": 32,
+ "outbox_policy": "The oldest event is dropped when the outbox is full, and bit 1 of the heartbeat is set. Sequence numbers never repeat before they wrap at 256."
+}

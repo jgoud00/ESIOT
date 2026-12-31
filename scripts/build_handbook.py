@@ -14,6 +14,13 @@ CHAPTERS = [
     ("11", "Motor measurements"),
     ("12", "Voltage and restriction tests"),
     ("research/level5/README", "External data guide"),
+    ("docs/measurement_status", "Phases 6 and 7: no measurements"),
+    ("21", "Improved protection"),
+    ("22", "Naming the fault"),
+    ("23", "Messages to the farmer"),
+    ("24", "Wider benchmark"),
+    ("25", "3D replay"),
+    ("docs/release_checklist", "Release checklist"),
 ]
 STYLE = """
 *{box-sizing:border-box} html{scroll-padding-top:24px} body{margin:0;background:#f4f6f6;color:#162e3a;font:16px/1.62 'Segoe UI',sans-serif}
@@ -24,7 +31,7 @@ article{padding:4% 5%;background:white;border-top:5px solid #09786d;margin-botto
 h1,h2,h3{line-height:1.22;break-after:avoid}h1{font-size:clamp(26px,3vw,38px);letter-spacing:-.035em;margin-top:12px}
 h2{margin:2em 0 .6em;border-top:1px solid #c6d4d6;padding-top:1em;font-size:24px}h3{margin-top:1.8em;font-size:19px}
 table{border-collapse:collapse;font-size:14px;width:100%;line-height:1.48}td,th{padding:10px;text-align:left;vertical-align:top;border:1px solid #ccdcdc}
-th{background:#153747;color:white}tr:nth-child(even){background:#f0f6f5}tr{break-inside:avoid}li{margin:6px 0}ul,ol{padding-left:24px}
+th{background:#153747;color:white}tr:nth-child(even){background:#f0f6f5}tr{break-inside:avoid}li{margin:6px 0}ul,ol{padding-left:24px}img{max-width:100%}
 pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px solid #08766b}pre{white-space:pre-wrap}code{font-size:.9em}
 @media(max-width:850px){main{display:block;padding:12px}nav{position:static;max-height:none;margin-bottom:20px}td,th{padding:5px;font-size:12px}}
 @media print{main{display:block;padding:0}nav{position:static;max-height:none}article{break-before:page;padding:0;border:none}body{font-size:10pt;background:white}td,th{font-size:9pt;color:#132e3a;padding:5px}a{color:inherit}}
@@ -41,16 +48,16 @@ def build():
         content = markdown.markdown(path.read_text(encoding="utf8"), extensions=["tables", "fenced_code", "sane_lists"])
 
         def rewrite(match):
-            url = match[1]
+            kind, url = match.groups()
             if url.startswith(("https://", "http://", "#")):
                 return match[0]
             dest = (path.parent / url).resolve()
             href = anchors.get(dest, "../" + dest.relative_to(ROOT).as_posix())
-            return f'href="{href}"'
+            return f'{kind}="{href}"'
 
-        content = re.sub('href="([^"]+)"', rewrite, content)
+        content = re.sub('(href|src)="([^"]+)"', rewrite, content)
         content = content.replace("<li>[x] ", "<li>☑ ").replace("<li>[ ] ", "<li>☐ ")
-        body.append(f'<article id="part{i}"><small>CHAPTER {i:02} / 07</small>{content}</article>')
+        body.append(f'<article id="part{i}"><small>CHAPTER {i:02} / {len(CHAPTERS):02}</small>{content}</article>')
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pump Guardian | Project handbook</title><style>{STYLE}</style></head>

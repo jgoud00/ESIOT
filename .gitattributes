@@ -1,0 +1,2 @@
+# Archived copies must stay byte-identical to their SHA256SUMS
+/archive/** -text

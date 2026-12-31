@@ -1,0 +1,9 @@
+// Builds the two exported units and the two stand-alone references. Run by: python sim/fmu_runner.py build
+print("version " + getVersion() + "\n");
+loadFile("SwitchedLoad.mo"); loadFile("PumpGuardian.mo"); loadFile("Native.mo"); print(getErrorString());
+setCommandLineOptions("--fmiFlags=s:cvode");
+setCommandLineOptions("--tearingStrictness=veryStrict");  // parameters change after the build, so never divide by one print(getErrorString());
+print("fmu " + buildModelFMU(SwitchedLoad, version = "2.0", fmuType = "cs", platforms = {"static"}) + "\n"); print(getErrorString());
+print("fmu " + buildModelFMU(PumpGuardian, version = "2.0", fmuType = "cs", platforms = {"static"}) + "\n"); print(getErrorString());
+buildModel(Native.Load, method = "dassl", tolerance = 1e-9, outputFormat = "csv"); print(getErrorString());
+buildModel(Native.Pump, method = "dassl", tolerance = 1e-8, outputFormat = "csv"); print(getErrorString());

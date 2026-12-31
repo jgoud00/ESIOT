@@ -20,3 +20,10 @@ __pycache__/
 !/research/level5/step2c/data_request.md
 !/research/level5/step2c/SHA256SUMS
 !/research/level5/step2c/*.csv
+
+# Repeat runs of the frozen study; compare with results/, do not publish
+/results/rerun/
+
+# Separate Python environment for the exported model, and its build files
+/.venv-fmu/
+/plant/build/

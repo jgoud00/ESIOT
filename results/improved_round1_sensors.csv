@@ -1,0 +1,8 @@
+error,pump,method,runs,found_as_sensor_fault,stopped_as_dry,not_stopped,stopped_before_the_error,delay_p50,delay_p95
+one current reads 5% high,healthy,commissioned power,48,43,0,5,0,1.0,2.36
+all currents read 30% high,healthy,commissioned power,48,40,0,8,0,1.0,3.86
+all currents read 20% low,healthy,commissioned power,48,40,1,7,0,1.0,1.8
+all voltages read 10% high,healthy,commissioned power,48,10,0,24,0,2.0,3.34
+all voltages read 10% low,healthy,commissioned power,48,20,0,20,0,1.0,4.17
+all currents read 30% high,dry,fixed power,48,0,34,14,0,0.677,2.543
+all currents read 30% high,dry,commissioned power,48,43,4,1,0,-2.647,0.978

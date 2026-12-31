@@ -1,8 +1,8 @@
 # Pump Guardian | Project record and implementation roadmap
 
-**31 December 2026 · Simulation only · Next task: Step 3, tool compatibility**
+**31 December 2026 · Simulation only · All phases closed, release waits for authors and licence**
 
-The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main question is now: **which electrical signal best detects a dry run when supply voltage is unstable: fixed current, voltage-adjusted current or active power?** The target is fewer false trips while detecting at least 95% of simulated dry runs. The [scope](07_simulation_only_scope.md) records why the question changed. Only fixed limits in steady running have been tested, not a controller over time.
+The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main question is now: **which electrical signal best detects a dry run when supply voltage is unstable: current, power factor or active power, with or without voltage adjustment?** The target is fewer false trips while detecting at least 95% of simulated dry runs. The [scope](07_simulation_only_scope.md) records why the question changed. The [time-based test](16_results.md) is complete in simulation, and a [supervisor](21_improvements.md) with retry and lockout uses its result.
 
 ## 1. Where the project stands
 
@@ -15,12 +15,23 @@ The project asks whether a small agricultural pump can be protected using its el
 | Step 2C | Targeted search, extraction and electrical analysis completed | [Investigation](12_step_2c_results.md), [10 operating conditions](research/level5/step2c/motor4_summary.csv), [74 trace columns](research/level5/step2c/motor4_trace_rms.csv) |
 | Steady-state small test | Completed, exploratory | [Script](sim/small_test.py), [results](results/small_test.csv), [plot](results/small_test.png). Active power did best, then voltage-adjusted current, then fixed current. Assumed motor values. |
 | Novelty check | Completed, rapid search | [Findings](14_novelty_check.md). Comparison still usable with a narrow claim. One thesis must be read by hand; IEEE Xplore and Scopus not searched. |
-| Target-specific experimental validation | Open | Zero independent matched Pedrollo sessions. No sealed external evaluation set. |
-| Tool compatibility and time-based simulator | Pending | No project FMU, dynamic simulator, locked environment or runtime benchmark. |
-| AI, protection, messaging and visualization | Pending | No trained classifier, relay simulation, gateway or viewer. |
-| Final results and release | Pending | No pump protection accuracy, safety certification, hardware timing or field performance claims. |
+| Target-specific experimental validation | Closed without data, by decision | [Status](docs/measurement_status.md). Zero independent matched Pedrollo sessions. |
+| Time-based simulation and frozen test | Completed, simulation only | [Protocol](15_test_protocol.md), [results](16_results.md), [code](sim/dynamic.py). H1, H6 and H7 supported on 400 new virtual pumps. |
+| First-trip analysis | Completed, added after the test | [Rules](docs/scoring_amendment.md), [summary](results/first_trip_summary.csv), [tests](tests/test_trip_timing.py). Current methods often stopped the pump before water loss. Frozen verdicts unchanged. |
+| Coupled physical model | Completed, simulation only | [Results](17_physical_model.md), [code](sim/plant.py), [values and sources](configs/). Three-phase supply, contactor, motor, water, faults and heat. 36 of 43 values assumed. |
+| Numerical checks | Completed for the Python model | [Limits and verdicts](18_numerical_checks.md), [code](sim/verify.py). All passed; water energy only just when a suction valve slams shut. Repeated on the exported model in Phase 5. |
+| Sensors and supervisor | Completed, simulation only | [Rules and results](19_protection.md), [code](sim/supervisor.py), [thresholds](configs/protection.json). P1–P4 held on every tick. H5 failed: 95% of dry trips within 1.77 s against a goal of 1.5 s. P5 and P6 belong to the CAN phase. |
+| Improved protection | Completed, simulation only | [Results](21_improvements.md). H5 passed: 95% of dry trips within 1.08 s. No missed dry run, no false trip. Finding all currents 30% high failed its limit (71% against 80%). The first round had failed three limits. |
+| Motor heating | Completed, simulation only | [Code](sim/thermal.py), [table](results/thermal.csv). All heat values assumed. Not part of the frozen test. |
+| Paper draft | Drafted, needs review | [Word file](paper/dry_run_paper.docx). |
+| OpenModelica and FMU route | Completed on one computer | [Exported model](20_exported_model.md), [compatibility report](results/compatibility.md). Agrees with the Python model within 1% in 24 cases. The switched load failed at 200 µs steps and passed at 20 µs. Not needed for the current paper. |
+| Fault naming | Completed, simulation only | [Results](22_diagnosis.md). Better than rules (macro-F1 0.71 against 0.57). **H4 failed**: a restricted outlet cannot be named. The advice never changed a trip. |
+| Messages | Completed, simulation only | [Results](23_messages.md). P5 and P6 held in 30 runs over six links. |
+| 3D replay | Completed | [Page](25_replay.md). Works offline. |
+| Wider benchmark | Completed, simulation only | [Results](24_benchmark.md). Five methods, five seeds. |
+| Release | Prepared, not published | [Checklist](docs/release_checklist.md). No pump protection accuracy, safety certification, hardware timing or field performance claims. |
 
-**Level 4** is the intended coupled physical simulation. It needs a working plant with verified electrical, shaft, water and thermal interactions. **Level 5** also requires calibration and independent measured tests on the machine and operating conditions being claimed. Both are project milestones. Neither is complete. A motor-only success must be reported under the motor's own identity.
+**Level 4** is the intended coupled physical simulation. It needs a working plant with verified electrical, shaft, water and thermal interactions. **Level 5** also requires calibration and independent measured tests on the machine and operating conditions being claimed. Level 4 was reached on 31 December 2026 in simulation: the electrical, shaft, water and [heating](sim/thermal.py) parts are linked and numerically checked ([results](16_results.md)). Loss of prime is simplified and the motor and heat values are assumed. Level 5 is not complete. A motor-only success must be reported under the motor's own identity.
 
 ### Research accounting
 
@@ -59,6 +70,8 @@ Motor 4 showed 21.39 A in the healthy reference, 14.36 A with strong inlet restr
 Use both cases to check whether an electrical-only classifier becomes overconfident. Keep true head and flow hidden from the classifier. An anomaly may justify a protective response even when the cause stays UNKNOWN. An alert should communicate what was observed and how certain the diagnosis is.
 
 ## 3. Implementation sequence
+
+> **History.** Steps 3 to 8 are the original plan. Section 1 says what was done. Step 6 item 4 (fitting to measurements) was not done.
 
 The week numbers are planning estimates from the [active plan](09_level_5_plan.md). Start at Step 3. Record the build, inputs, command, exit status, test results and failures in the handoff after each milestone. The proposed paths below describe future work.
 
@@ -134,7 +147,7 @@ Freeze the protocol before opening the test set. Compare diagnoses on identical 
 | Hypothesis | Decision to record |
 |---|---|
 | H1 • Fewer false trips | At dry-run recall ≥0.95, support requires a ≥50% reduction in false trips per healthy pump-hour versus B0 with a paired 95% interval excluding zero. Withdraw the claim below 25% or if the interval includes zero. Report 25–50% as a partial effect that does not meet the support criterion. Report unreachable recall or an undefined relative change when baseline trips are zero. |
-| H6 • Best signal | Primary for the revised question. Active power versus voltage-adjusted current at dry-run recall ≥0.95, with the same ≥50% support and <25% withdrawal rule as H1. Confirm on new time-based runs. |
+| H6 • Best signal | Primary for the revised question. Active power versus voltage-adjusted current at dry-run recall ≥0.95, with the same ≥50% support and <25% withdrawal rule as H1. Supported in the [frozen simulation test](16_results.md). |
 | H2 • Added context | Check a two-percentage-point gain and consistency across voltage and load splits. Predeclare the primary endpoint. |
 | H3 • Compact classifier | Compare macro-F1, parameter count, stored size and PC latency. A loss over five percentage points misses the proposed criterion. |
 | H4 • Fault naming | If partial-blockage naming F1 is below 0.60 or confounder confusion exceeds 30%, downgrade the claim to anomaly detection. |

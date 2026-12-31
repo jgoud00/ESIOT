@@ -1,0 +1,7 @@
+method,limit,false_trip_pct,false_trip_lo,false_trip_hi,missed_dry_pct,missed_dry_lo,missed_dry_hi,tripped_dry_pct,tripped_dry_start_pct,tripped_blockage_pct,tripped_valve_shut_pct,delay_median_s,delay_p95_s,false_trip_at_95pct_recall
+fixed current,0.9898,70.375,68.825,71.975,2.25,1.7188,2.8125,96.75,99.4167,94.3333,98.3333,1.1351,1.9147,34.875
+adjusted current,0.8695,23.05,21.725,24.425,3.1562,2.5312,3.8125,95.7,98.75,57.5833,94.5,1.3176,2.4066,15.0
+fixed power factor,0.8726,39.45,37.75,41.1756,2.3438,1.7188,3.0,96.5,99.5833,53.4167,84.75,1.4307,2.6973,24.2
+adjusted power factor,0.7762,3.375,2.85,3.925,3.375,2.5,4.2812,95.75,98.0833,11.75,67.5,1.7279,2.8908,2.15
+fixed power,0.5451,0.025,0.0,0.075,4.7188,3.6555,5.8445,94.5,96.5833,1.0,59.1667,1.8653,2.8299,0.025
+adjusted power,0.5462,0.075,0.0,0.175,4.7812,3.5937,6.0312,94.8,95.9167,0.9167,56.6667,1.8779,2.8751,0.075

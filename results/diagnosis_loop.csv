@@ -1,0 +1,12 @@
+case,runs,r0_to_r3_changed,stopped_without_advice,stopped_with_advice,first_stopped_by_r4,earlier_s_median,earlier_s_max
+dry,40,0,40,40,0,0.0,0.0
+dry start,20,0,20,20,0,0.0,0.0
+healthy,80,0,0,0,0,,
+healthy normal load,20,0,0,0,0,,
+jam,40,0,30,30,0,0.0,0.0
+outlet restricted,40,0,8,8,0,0.0,0.0
+outlet shut,20,0,19,19,0,0.0,0.0
+phase lost,20,0,20,20,0,0.0,0.0
+suction restricted,40,0,8,8,0,0.0,0.0
+supply level,20,0,20,20,0,0.0,0.0
+supply unbalance,20,0,20,20,0,0.0,0.0

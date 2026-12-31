@@ -1,0 +1,102 @@
+{
+ "about": "Frames of configs/can_frames.json. fields: sequence, a, b, c, d, tick",
+ "valid": [
+  {
+   "kind": "status",
+   "fields": [
+    7,
+    66,
+    1,
+    58,
+    99,
+    1234
+   ],
+   "id": "0x100",
+   "data": "0742013a6304d2c6"
+  },
+  {
+   "kind": "event",
+   "fields": [
+    255,
+    20,
+    1,
+    31,
+    100,
+    65535
+   ],
+   "id": "0x101",
+   "data": "ff14011f64ffff56"
+  },
+  {
+   "kind": "heartbeat",
+   "fields": [
+    1,
+    130,
+    0,
+    2,
+    93,
+    25
+   ],
+   "id": "0x102",
+   "data": "018200025d001934"
+  },
+  {
+   "kind": "command",
+   "fields": [
+    3,
+    3,
+    0,
+    0,
+    0,
+    1300
+   ],
+   "id": "0x200",
+   "data": "0303000000051443"
+  },
+  {
+   "kind": "status",
+   "fields": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "id": "0x100",
+   "data": "0000000000000019"
+  }
+ ],
+ "invalid": [
+  {
+   "why": "wrong checksum",
+   "id": "0x100",
+   "data": "0742013a6304d200"
+  },
+  {
+   "why": "one bit changed",
+   "id": "0x100",
+   "data": "0642013a6304d2c6"
+  },
+  {
+   "why": "status sent under the event identifier",
+   "id": "0x101",
+   "data": "0742013a6304d2c6"
+  },
+  {
+   "why": "too short",
+   "id": "0x100",
+   "data": "0742013a6304d2"
+  },
+  {
+   "why": "too long",
+   "id": "0x100",
+   "data": "0742013a6304d2c600"
+  },
+  {
+   "why": "unknown identifier",
+   "id": "0x300",
+   "data": "0742013a6304d2c6"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+id,new,old,false_trips_new,false_trips_old,healthy_runs,reduction,lo,hi
+H1,adjusted current,fixed current,888,2855,4000,0.689,0.6662,0.7104
+H6,fixed power,adjusted current,0,888,4000,1.0,1.0,1.0
+H7,fixed power,adjusted power factor,0,24,4000,1.0,1.0,1.0

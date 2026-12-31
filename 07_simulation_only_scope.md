@@ -31,11 +31,11 @@
 
 ### 2.0 Research question (revised 31 December 2026)
 
-> **Which electrical signal best detects a dry run when supply voltage is unstable: fixed current, voltage-adjusted current or active power?**
+> **Which electrical signal best detects a dry run when supply voltage is unstable: current, power factor or active power, with or without voltage adjustment?**
 
-**Why it changed.** The original question asked whether voltage-compensated current beats a fixed current limit. A steady-state [small test](sim/small_test.py) ([results](results/small_test.csv)) supported that, but a plain active-power limit using the same voltage and current sensors did better than both. Voltage-adjusted current is now one of three signals compared, not the assumed winner.
+**Why it changed.** The original question asked whether voltage-compensated current beats a fixed current limit. A steady-state [small test](sim/small_test.py) ([results](results/small_test.csv)) supported that, but a plain active-power limit using the same voltage and current sensors did better than both. Voltage-adjusted current is now one of the methods compared, not the assumed winner. Power factor was added after the novelty check.
 
-**How to report it.** This revision was made after seeing the small test, so that test is exploratory and cannot confirm the new question. Confirm it with new time-based runs, using limits frozen beforehand. Power-based pump monitoring already exists [P012], and power-based dry-run trips are already sold and patented ([novelty check](14_novelty_check.md)). The contribution is the controlled comparison across voltage and water load, not power monitoring itself.
+**How to report it.** This revision was made after seeing the small test, so that test is exploratory and cannot confirm the new question. The confirming time-based test used limits frozen beforehand ([protocol](15_test_protocol.md), [results](16_results.md)). It replaces the seed count and hourly false-trip rate planned in report 06. Power-based pump monitoring already exists [P012], and power-based dry-run trips are already sold and patented ([novelty check](14_novelty_check.md)). The contribution is the controlled comparison across voltage and water load, not power monitoring itself.
 
 ### 2.1 One-line PS
 

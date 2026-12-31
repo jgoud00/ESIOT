@@ -1,0 +1,23 @@
+{
+ "about": "Pedrollo F 32/160B, 2.2 kW, 400 V star, 50 Hz. The published curve is research/level5/pedrollo_curve.csv. Rotor resistance and magnetising reactance are solved from the nameplate in sim/small_test.py, so they are not listed here.",
+ "nameplate": {
+  "voltage_V": 400,
+  "current_A": 4.9,
+  "power_W": 2200,
+  "speed_rpm": 2900,
+  "source": "research/level5/pedrollo_F_EN_50Hz.pdf pp. 2-3. Speed is the reference of the pump curve."
+ },
+ "parameters": {
+  "r1": {"value": 2.75, "low": 1.5, "high": 4, "unit": "ohm per phase at 20 C", "status": "assumed", "source": "Not published for this pump. Range of 15_test_protocol.md. "},
+  "x": {"value": 4, "low": 2, "high": 6, "unit": "ohm at 50 Hz, stator and rotor each", "status": "assumed", "source": "Not published for this pump. Range of 15_test_protocol.md. "},
+  "sat": {"value": 0.25, "low": 0, "high": 0.5, "unit": "share of magnetising current from saturation at rated flux", "status": "assumed", "source": "Not published for this pump. Range of 15_test_protocol.md. "},
+  "iron": {"value": 65, "low": 30, "high": 100, "unit": "W at rated flux", "status": "assumed", "source": "Not published for this pump. Range of 15_test_protocol.md. "},
+  "mech": {"value": 37.5, "low": 15, "high": 60, "unit": "W friction and fan at 2900 rpm", "status": "assumed", "source": "Not published for this pump. Range of 15_test_protocol.md. "},
+  "j": {"value": 0.008, "low": 0.004, "high": 0.012, "unit": "kg m2, motor and impeller", "status": "assumed", "source": "Not published for this pump. Range of 15_test_protocol.md. "},
+  "stick": {"value": 0.2, "low": 0.1, "high": 0.5, "unit": "N m breakaway friction of seal and bearings, fades out above about 100 rpm", "status": "assumed", "source": "Not published for this pump. Without it a motor missing one phase would creep away from standstill"},
+  "dry": {"value": 0.3, "low": 0.1, "high": 0.5, "unit": "dry shaft load, share of load at 300 L/min", "status": "assumed", "source": "Not published for this pump. Range of 15_test_protocol.md. Published ratios for other pumps are in 16_results.md"},
+  "p0": {"value": 940, "low": 700, "high": 1340, "unit": "W shaft power at 2900 rpm and zero flow, pump full of water", "status": "assumed", "source": "Curve is unpublished below 100 L/min. 940 W extends its first segment; 1340 W is the published value at 100 L/min, so the high case is a flat curve"},
+  "wear": {"value": 0, "low": 0, "high": 0.2, "unit": "internal leakage at 2900 rpm, share of 300 L/min", "status": "assumed", "source": "Not published for this pump. Wear is modelled only as leakage from outlet to inlet"},
+  "cav": {"value": 0.114, "low": 0.06, "high": 0.25, "unit": "steepness of head loss below required suction head", "status": "assumed", "source": "Head loss is fixed at 3 % where available equals required suction head, which is how required suction head (NPSH3) is defined. How fast it collapses below that is assumed"}
+ }
+}

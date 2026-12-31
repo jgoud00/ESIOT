@@ -1,0 +1,1065 @@
+run,t,from,to,rule,reason,case
+0,0.2,IDLE,STARTING,,start requested,healthy
+0,0.22,,,,contacts closed,healthy
+0,2.4,STARTING,RUNNING,,,healthy
+1,0.2,IDLE,STARTING,,start requested,dip to 65% for 0.6 s
+1,0.22,,,,contacts closed,dip to 65% for 0.6 s
+1,2.4,STARTING,RUNNING,,,dip to 65% for 0.6 s
+2,0.2,IDLE,STARTING,,start requested,"dip to 40% for 0.9 s, contactor opens"
+2,0.22,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens"
+2,2.4,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens"
+2,6.01,,,,contacts apart,"dip to 40% for 0.9 s, contactor opens"
+2,6.0188,,,,current stopped,"dip to 40% for 0.9 s, contactor opens"
+2,6.2,RUNNING,STARTING,,the contactor opened by itself,"dip to 40% for 0.9 s, contactor opens"
+2,6.92,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens"
+2,9.0,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens"
+3,0.2,IDLE,STARTING,,start requested,"dip, then water lost"
+3,0.22,,,,contacts closed,"dip, then water lost"
+3,2.4,STARTING,RUNNING,,,"dip, then water lost"
+3,8.6,RUNNING,CONFIRMING,,,"dip, then water lost"
+3,9.4,CONFIRMING,TRIP,R3,underload,"dip, then water lost"
+3,9.41,,,,contacts apart,"dip, then water lost"
+3,9.417,,,,current stopped,"dip, then water lost"
+3,9.8,TRIP,RETRY,,contacts open,"dip, then water lost"
+3,14.8,RETRY,STARTING,,retry 1,"dip, then water lost"
+3,14.82,,,,contacts closed,"dip, then water lost"
+3,17.0,STARTING,RUNNING,,,"dip, then water lost"
+3,17.2,RUNNING,CONFIRMING,,,"dip, then water lost"
+3,18.0,CONFIRMING,TRIP,R3,underload,"dip, then water lost"
+3,18.01,,,,contacts apart,"dip, then water lost"
+3,18.017,,,,current stopped,"dip, then water lost"
+3,18.4,TRIP,RETRY,,contacts open,"dip, then water lost"
+3,23.4,RETRY,STARTING,,retry 2,"dip, then water lost"
+3,23.42,,,,contacts closed,"dip, then water lost"
+3,25.6,STARTING,RUNNING,,,"dip, then water lost"
+3,25.8,RUNNING,CONFIRMING,,,"dip, then water lost"
+3,26.6,CONFIRMING,TRIP,R3,underload,"dip, then water lost"
+3,26.61,,,,contacts apart,"dip, then water lost"
+3,26.617,,,,current stopped,"dip, then water lost"
+3,27.0,TRIP,LOCKOUT,,contacts open,"dip, then water lost"
+4,0.2,IDLE,STARTING,,start requested,water lost for good
+4,0.22,,,,contacts closed,water lost for good
+4,2.4,STARTING,RUNNING,,,water lost for good
+4,7.2,RUNNING,CONFIRMING,,,water lost for good
+4,8.0,CONFIRMING,TRIP,R3,underload,water lost for good
+4,8.01,,,,contacts apart,water lost for good
+4,8.017,,,,current stopped,water lost for good
+4,8.4,TRIP,RETRY,,contacts open,water lost for good
+4,13.4,RETRY,STARTING,,retry 1,water lost for good
+4,13.42,,,,contacts closed,water lost for good
+4,15.6,STARTING,RUNNING,,,water lost for good
+4,15.8,RUNNING,CONFIRMING,,,water lost for good
+4,16.6,CONFIRMING,TRIP,R3,underload,water lost for good
+4,16.61,,,,contacts apart,water lost for good
+4,16.617,,,,current stopped,water lost for good
+4,17.0,TRIP,RETRY,,contacts open,water lost for good
+4,22.0,RETRY,STARTING,,retry 2,water lost for good
+4,22.02,,,,contacts closed,water lost for good
+4,24.2,STARTING,RUNNING,,,water lost for good
+4,24.4,RUNNING,CONFIRMING,,,water lost for good
+4,25.2,CONFIRMING,TRIP,R3,underload,water lost for good
+4,25.21,,,,contacts apart,water lost for good
+4,25.217,,,,current stopped,water lost for good
+4,25.6,TRIP,LOCKOUT,,contacts open,water lost for good
+4,28.4,LOCKOUT,IDLE,,reset by hand,water lost for good
+4,28.6,IDLE,STARTING,,start requested,water lost for good
+4,28.62,,,,contacts closed,water lost for good
+4,30.8,STARTING,RUNNING,,,water lost for good
+4,31.0,RUNNING,CONFIRMING,,,water lost for good
+4,31.8,CONFIRMING,TRIP,R3,underload,water lost for good
+4,31.81,,,,contacts apart,water lost for good
+4,31.817,,,,current stopped,water lost for good
+5,0.2,IDLE,STARTING,,start requested,"water lost, back during the wait"
+5,0.22,,,,contacts closed,"water lost, back during the wait"
+5,2.4,STARTING,RUNNING,,,"water lost, back during the wait"
+5,7.2,RUNNING,CONFIRMING,,,"water lost, back during the wait"
+5,8.0,CONFIRMING,TRIP,R3,underload,"water lost, back during the wait"
+5,8.01,,,,contacts apart,"water lost, back during the wait"
+5,8.017,,,,current stopped,"water lost, back during the wait"
+5,8.4,TRIP,RETRY,,contacts open,"water lost, back during the wait"
+5,13.4,RETRY,STARTING,,retry 1,"water lost, back during the wait"
+5,13.42,,,,contacts closed,"water lost, back during the wait"
+5,15.6,STARTING,RUNNING,,,"water lost, back during the wait"
+6,0.2,IDLE,STARTING,,start requested,dry start
+6,0.22,,,,contacts closed,dry start
+6,2.4,STARTING,RUNNING,,,dry start
+6,2.6,RUNNING,CONFIRMING,,,dry start
+6,3.4,CONFIRMING,TRIP,R3,underload,dry start
+6,3.41,,,,contacts apart,dry start
+6,3.417,,,,current stopped,dry start
+6,3.8,TRIP,RETRY,,contacts open,dry start
+6,8.8,RETRY,STARTING,,retry 1,dry start
+6,8.82,,,,contacts closed,dry start
+6,11.0,STARTING,RUNNING,,,dry start
+6,11.2,RUNNING,CONFIRMING,,,dry start
+6,12.0,CONFIRMING,TRIP,R3,underload,dry start
+6,12.01,,,,contacts apart,dry start
+6,12.017,,,,current stopped,dry start
+6,12.4,TRIP,RETRY,,contacts open,dry start
+6,17.4,RETRY,STARTING,,retry 2,dry start
+6,17.42,,,,contacts closed,dry start
+6,19.6,STARTING,RUNNING,,,dry start
+6,19.8,RUNNING,CONFIRMING,,,dry start
+6,20.6,CONFIRMING,TRIP,R3,underload,dry start
+6,20.61,,,,contacts apart,dry start
+6,20.617,,,,current stopped,dry start
+6,21.0,TRIP,LOCKOUT,,contacts open,dry start
+7,0.2,IDLE,STARTING,,start requested,outlet shut
+7,0.22,,,,contacts closed,outlet shut
+7,2.4,STARTING,RUNNING,,,outlet shut
+7,6.4,RUNNING,CONFIRMING,,,outlet shut
+7,7.2,CONFIRMING,TRIP,R3,underload,outlet shut
+7,7.21,,,,contacts apart,outlet shut
+7,7.2164,,,,current stopped,outlet shut
+7,7.6,TRIP,RETRY,,contacts open,outlet shut
+7,12.6,RETRY,STARTING,,retry 1,outlet shut
+7,12.62,,,,contacts closed,outlet shut
+7,14.8,STARTING,RUNNING,,,outlet shut
+7,15.0,RUNNING,CONFIRMING,,,outlet shut
+7,15.8,CONFIRMING,TRIP,R3,underload,outlet shut
+7,15.81,,,,contacts apart,outlet shut
+7,15.8164,,,,current stopped,outlet shut
+7,16.2,TRIP,RETRY,,contacts open,outlet shut
+7,21.2,RETRY,STARTING,,retry 2,outlet shut
+7,21.22,,,,contacts closed,outlet shut
+7,23.4,STARTING,RUNNING,,,outlet shut
+7,23.6,RUNNING,CONFIRMING,,,outlet shut
+7,24.4,CONFIRMING,TRIP,R3,underload,outlet shut
+7,24.41,,,,contacts apart,outlet shut
+7,24.4164,,,,current stopped,outlet shut
+7,24.8,TRIP,LOCKOUT,,contacts open,outlet shut
+8,0.2,IDLE,STARTING,,start requested,outlet valve 60% closed
+8,0.22,,,,contacts closed,outlet valve 60% closed
+8,2.4,STARTING,RUNNING,,,outlet valve 60% closed
+9,0.2,IDLE,STARTING,,start requested,jammed while running
+9,0.22,,,,contacts closed,jammed while running
+9,2.4,STARTING,RUNNING,,,jammed while running
+9,6.2,RUNNING,TRIP,R2,overcurrent,jammed while running
+9,6.21,,,,contacts apart,jammed while running
+9,6.2166,,,,current stopped,jammed while running
+9,6.6,TRIP,LOCKOUT,,contacts open,jammed while running
+10,0.2,IDLE,STARTING,,start requested,jammed at the start
+10,0.22,,,,contacts closed,jammed at the start
+10,2.4,STARTING,RUNNING,,,jammed at the start
+10,2.6,RUNNING,TRIP,R2,overcurrent,jammed at the start
+10,2.61,,,,contacts apart,jammed at the start
+10,2.6166,,,,current stopped,jammed at the start
+10,3.0,TRIP,LOCKOUT,,contacts open,jammed at the start
+11,0.2,IDLE,STARTING,,start requested,phase lost
+11,0.22,,,,contacts closed,phase lost
+11,2.4,STARTING,RUNNING,,,phase lost
+11,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost
+11,6.41,,,,contacts apart,phase lost
+11,6.4122,,,,current stopped,phase lost
+11,6.8,TRIP,LOCKOUT,,contacts open,phase lost
+12,0.2,IDLE,STARTING,,start requested,phase missing at the start
+12,0.22,,,,contacts closed,phase missing at the start
+12,0.6,STARTING,TRIP,R1,a phase is lost,phase missing at the start
+12,0.61,,,,contacts apart,phase missing at the start
+12,0.6134,,,,current stopped,phase missing at the start
+12,1.0,TRIP,LOCKOUT,,contacts open,phase missing at the start
+13,0.2,IDLE,STARTING,,start requested,phase lost after the voltage sensors
+13,0.22,,,,contacts closed,phase lost after the voltage sensors
+13,2.4,STARTING,RUNNING,,,phase lost after the voltage sensors
+13,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost after the voltage sensors
+13,6.41,,,,contacts apart,phase lost after the voltage sensors
+13,6.4122,,,,current stopped,phase lost after the voltage sensors
+13,6.8,TRIP,LOCKOUT,,contacts open,phase lost after the voltage sensors
+14,0.2,IDLE,STARTING,,start requested,unbalance 6%
+14,0.22,,,,contacts closed,unbalance 6%
+14,2.4,STARTING,RUNNING,,,unbalance 6%
+14,3.4,RUNNING,TRIP,R1,voltages are unbalanced,unbalance 6%
+14,3.41,,,,contacts apart,unbalance 6%
+14,3.4184,,,,current stopped,unbalance 6%
+14,3.8,TRIP,LOCKOUT,,contacts open,unbalance 6%
+15,0.2,IDLE,STARTING,,start requested,unbalance 3%
+15,0.22,,,,contacts closed,unbalance 3%
+15,2.4,STARTING,RUNNING,,,unbalance 3%
+16,0.2,IDLE,STARTING,,start requested,harmonics at the EN 50160 limit
+16,0.22,,,,contacts closed,harmonics at the EN 50160 limit
+16,2.4,STARTING,RUNNING,,,harmonics at the EN 50160 limit
+17,0.2,IDLE,STARTING,,start requested,voltage 70% for 5 s
+17,0.22,,,,contacts closed,voltage 70% for 5 s
+17,2.4,STARTING,RUNNING,,,voltage 70% for 5 s
+17,8.0,RUNNING,TRIP,R1,voltage too low,voltage 70% for 5 s
+17,8.01,,,,contacts apart,voltage 70% for 5 s
+17,8.0182,,,,current stopped,voltage 70% for 5 s
+17,8.4,TRIP,RETRY,,contacts open,voltage 70% for 5 s
+17,16.0,RETRY,STARTING,,retry 1,voltage 70% for 5 s
+17,16.02,,,,contacts closed,voltage 70% for 5 s
+17,18.2,STARTING,RUNNING,,,voltage 70% for 5 s
+18,0.2,IDLE,STARTING,,start requested,voltage 125%
+18,0.22,,,,contacts closed,voltage 125%
+18,2.4,STARTING,RUNNING,,,voltage 125%
+18,8.0,RUNNING,TRIP,R1,voltage too high,voltage 125%
+18,8.01,,,,contacts apart,voltage 125%
+18,8.0164,,,,current stopped,voltage 125%
+18,8.4,TRIP,RETRY,,contacts open,voltage 125%
+19,0.2,IDLE,STARTING,,start requested,supply gone for 3 s
+19,0.22,,,,contacts closed,supply gone for 3 s
+19,2.4,STARTING,RUNNING,,,supply gone for 3 s
+19,6.01,,,,contacts apart,supply gone for 3 s
+19,6.018,,,,current stopped,supply gone for 3 s
+19,6.2,RUNNING,STARTING,,the contactor opened by itself,supply gone for 3 s
+19,8.0,STARTING,TRIP,R1,voltage too low,supply gone for 3 s
+19,8.2,TRIP,RETRY,,contacts open,supply gone for 3 s
+19,14.0,RETRY,STARTING,,retry 1,supply gone for 3 s
+19,14.02,,,,contacts closed,supply gone for 3 s
+19,16.2,STARTING,RUNNING,,,supply gone for 3 s
+20,0.2,IDLE,STARTING,,start requested,"contactor needs 85%, supply 80%"
+20,2.4,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80%"
+20,2.6,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80%"
+20,7.6,RETRY,STARTING,,retry 1,"contactor needs 85%, supply 80%"
+20,9.8,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80%"
+20,10.0,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80%"
+20,15.0,RETRY,STARTING,,retry 2,"contactor needs 85%, supply 80%"
+20,17.2,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80%"
+20,17.4,TRIP,LOCKOUT,,contacts open,"contactor needs 85%, supply 80%"
+21,0.2,IDLE,STARTING,,start requested,jam on a weak supply
+21,0.22,,,,contacts closed,jam on a weak supply
+21,2.4,STARTING,RUNNING,,,jam on a weak supply
+21,8.0,RUNNING,TRIP,R1,voltage too low,jam on a weak supply
+21,8.01,,,,contacts apart,jam on a weak supply
+21,8.0166,,,,current stopped,jam on a weak supply
+21,8.4,TRIP,LOCKOUT,,contacts open,jam on a weak supply
+22,0.2,IDLE,STARTING,,start requested,one voltage: missing
+22,0.22,,,,contacts closed,one voltage: missing
+22,2.4,STARTING,RUNNING,,,one voltage: missing
+22,6.2,RUNNING,SENSOR_FAULT,R0,V ab samples missing,one voltage: missing
+22,6.21,,,,contacts apart,one voltage: missing
+22,6.2154,,,,current stopped,one voltage: missing
+23,0.2,IDLE,STARTING,,start requested,one current: missing
+23,0.22,,,,contacts closed,one current: missing
+23,2.4,STARTING,RUNNING,,,one current: missing
+23,6.2,RUNNING,SENSOR_FAULT,R0,I b samples missing,one current: missing
+23,6.21,,,,contacts apart,one current: missing
+23,6.2154,,,,current stopped,one current: missing
+24,0.2,IDLE,STARTING,,start requested,one voltage: zero
+24,0.22,,,,contacts closed,one voltage: zero
+24,2.4,STARTING,RUNNING,,,one voltage: zero
+24,6.2,RUNNING,SENSOR_FAULT,R0,voltages do not add to zero,one voltage: zero
+24,6.21,,,,contacts apart,one voltage: zero
+24,6.2154,,,,current stopped,one voltage: zero
+25,0.2,IDLE,STARTING,,start requested,one current: zero
+25,0.22,,,,contacts closed,one current: zero
+25,2.4,STARTING,RUNNING,,,one current: zero
+25,6.2,RUNNING,SENSOR_FAULT,R0,currents do not add to zero,one current: zero
+25,6.21,,,,contacts apart,one current: zero
+25,6.2154,,,,current stopped,one current: zero
+26,0.2,IDLE,STARTING,,start requested,all currents: zero
+26,0.22,,,,contacts closed,all currents: zero
+26,2.4,STARTING,RUNNING,,,all currents: zero
+26,6.2,RUNNING,CONFIRMING,,,all currents: zero
+26,6.4,CONFIRMING,SENSOR_FAULT,R0,no current although the contacts are closed,all currents: zero
+26,6.41,,,,contacts apart,all currents: zero
+26,6.4154,,,,current stopped,all currents: zero
+27,0.2,IDLE,STARTING,,start requested,all voltages: zero
+27,0.22,,,,contacts closed,all voltages: zero
+27,2.4,STARTING,RUNNING,,,all voltages: zero
+27,6.4,RUNNING,SENSOR_FAULT,R0,no voltage although current flows,all voltages: zero
+27,6.41,,,,contacts apart,all voltages: zero
+27,6.4154,,,,current stopped,all voltages: zero
+28,0.2,IDLE,STARTING,,start requested,one voltage: stuck
+28,0.22,,,,contacts closed,one voltage: stuck
+28,2.4,STARTING,RUNNING,,,one voltage: stuck
+28,6.2,RUNNING,SENSOR_FAULT,R0,voltages do not add to zero,one voltage: stuck
+28,6.21,,,,contacts apart,one voltage: stuck
+28,6.2154,,,,current stopped,one voltage: stuck
+29,0.2,IDLE,STARTING,,start requested,one current: stuck
+29,0.22,,,,contacts closed,one current: stuck
+29,2.4,STARTING,RUNNING,,,one current: stuck
+29,6.2,RUNNING,SENSOR_FAULT,R0,currents do not add to zero,one current: stuck
+29,6.21,,,,contacts apart,one current: stuck
+29,6.2154,,,,current stopped,one current: stuck
+30,0.2,IDLE,STARTING,,start requested,all channels: stuck
+30,0.22,,,,contacts closed,all channels: stuck
+30,2.4,STARTING,RUNNING,,,all channels: stuck
+30,6.2,RUNNING,SENSOR_FAULT,R0,V ab stuck,all channels: stuck
+30,6.21,,,,contacts apart,all channels: stuck
+30,6.2154,,,,current stopped,all channels: stuck
+31,0.2,IDLE,STARTING,,start requested,one current: gain 1.5
+31,0.22,,,,contacts closed,one current: gain 1.5
+31,2.4,STARTING,RUNNING,,,one current: gain 1.5
+31,6.2,RUNNING,SENSOR_FAULT,R0,currents do not add to zero,one current: gain 1.5
+31,6.21,,,,contacts apart,one current: gain 1.5
+31,6.2154,,,,current stopped,one current: gain 1.5
+32,0.2,IDLE,STARTING,,start requested,one voltage: gain 0.8
+32,0.22,,,,contacts closed,one voltage: gain 0.8
+32,2.4,STARTING,RUNNING,,,one voltage: gain 0.8
+32,6.2,RUNNING,SENSOR_FAULT,R0,voltages do not add to zero,one voltage: gain 0.8
+32,6.21,,,,contacts apart,one voltage: gain 0.8
+32,6.2154,,,,current stopped,one voltage: gain 0.8
+33,0.2,IDLE,STARTING,,start requested,one current: gain 20
+33,0.22,,,,contacts closed,one current: gain 20
+33,2.4,STARTING,RUNNING,,,one current: gain 20
+33,6.2,RUNNING,SENSOR_FAULT,R0,I a stuck,one current: gain 20
+33,6.21,,,,contacts apart,one current: gain 20
+33,6.2154,,,,current stopped,one current: gain 20
+34,0.2,IDLE,STARTING,,start requested,one current: noise 0.1
+34,0.22,,,,contacts closed,one current: noise 0.1
+34,2.4,STARTING,RUNNING,,,one current: noise 0.1
+34,6.2,RUNNING,SENSOR_FAULT,R0,I b jumping,one current: noise 0.1
+34,6.21,,,,contacts apart,one current: noise 0.1
+34,6.2154,,,,current stopped,one current: noise 0.1
+35,0.2,IDLE,STARTING,,start requested,two voltages: swap
+35,0.22,,,,contacts closed,two voltages: swap
+35,2.4,STARTING,RUNNING,,,two voltages: swap
+35,6.2,RUNNING,CONFIRMING,,,two voltages: swap
+35,6.4,CONFIRMING,SENSOR_FAULT,R0,channels swapped,two voltages: swap
+35,6.41,,,,contacts apart,two voltages: swap
+35,6.4154,,,,current stopped,two voltages: swap
+36,0.2,IDLE,STARTING,,start requested,two currents: swap
+36,0.22,,,,contacts closed,two currents: swap
+36,2.4,STARTING,RUNNING,,,two currents: swap
+36,6.2,RUNNING,CONFIRMING,,,two currents: swap
+36,6.4,CONFIRMING,SENSOR_FAULT,R0,channels swapped,two currents: swap
+36,6.41,,,,contacts apart,two currents: swap
+36,6.4154,,,,current stopped,two currents: swap
+37,0.2,IDLE,STARTING,,start requested,one current: gain 1.05
+37,0.22,,,,contacts closed,one current: gain 1.05
+37,2.4,STARTING,RUNNING,,,one current: gain 1.05
+38,0.2,IDLE,STARTING,,start requested,all currents: gain 1.3
+38,0.22,,,,contacts closed,all currents: gain 1.3
+38,2.4,STARTING,RUNNING,,,all currents: gain 1.3
+39,0.2,IDLE,STARTING,,start requested,contact feedback: contact 0
+39,0.22,,,,contacts closed,contact feedback: contact 0
+39,2.4,STARTING,RUNNING,,,contact feedback: contact 0
+39,6.2,RUNNING,STARTING,,the contactor opened by itself,contact feedback: contact 0
+39,6.4,STARTING,SENSOR_FAULT,R0,current although the contacts are open,contact feedback: contact 0
+39,6.41,,,,contacts apart,contact feedback: contact 0
+39,6.4154,,,,current stopped,contact feedback: contact 0
+40,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,healthy [advice NORMAL]
+40,0.2,IDLE,STARTING,,start requested,healthy [advice NORMAL]
+40,0.22,,,,contacts closed,healthy [advice NORMAL]
+40,2.4,STARTING,RUNNING,,,healthy [advice NORMAL]
+41,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,dip to 65% for 0.6 s [advice NORMAL]
+41,0.2,IDLE,STARTING,,start requested,dip to 65% for 0.6 s [advice NORMAL]
+41,0.22,,,,contacts closed,dip to 65% for 0.6 s [advice NORMAL]
+41,2.4,STARTING,RUNNING,,,dip to 65% for 0.6 s [advice NORMAL]
+42,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,0.2,IDLE,STARTING,,start requested,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,0.22,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,2.4,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,6.01,,,,contacts apart,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,6.0188,,,,current stopped,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,6.2,RUNNING,STARTING,,the contactor opened by itself,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,6.92,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+42,9.0,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens [advice NORMAL]"
+43,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,"dip, then water lost [advice NORMAL]"
+43,0.2,IDLE,STARTING,,start requested,"dip, then water lost [advice NORMAL]"
+43,0.22,,,,contacts closed,"dip, then water lost [advice NORMAL]"
+43,2.4,STARTING,RUNNING,,,"dip, then water lost [advice NORMAL]"
+43,8.6,RUNNING,CONFIRMING,,,"dip, then water lost [advice NORMAL]"
+43,9.4,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice NORMAL]"
+43,9.41,,,,contacts apart,"dip, then water lost [advice NORMAL]"
+43,9.417,,,,current stopped,"dip, then water lost [advice NORMAL]"
+43,9.8,TRIP,RETRY,,contacts open,"dip, then water lost [advice NORMAL]"
+43,14.8,RETRY,STARTING,,retry 1,"dip, then water lost [advice NORMAL]"
+43,14.82,,,,contacts closed,"dip, then water lost [advice NORMAL]"
+43,17.0,STARTING,RUNNING,,,"dip, then water lost [advice NORMAL]"
+43,17.2,RUNNING,CONFIRMING,,,"dip, then water lost [advice NORMAL]"
+43,18.0,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice NORMAL]"
+43,18.01,,,,contacts apart,"dip, then water lost [advice NORMAL]"
+43,18.017,,,,current stopped,"dip, then water lost [advice NORMAL]"
+43,18.4,TRIP,RETRY,,contacts open,"dip, then water lost [advice NORMAL]"
+43,23.4,RETRY,STARTING,,retry 2,"dip, then water lost [advice NORMAL]"
+43,23.42,,,,contacts closed,"dip, then water lost [advice NORMAL]"
+43,25.6,STARTING,RUNNING,,,"dip, then water lost [advice NORMAL]"
+43,25.8,RUNNING,CONFIRMING,,,"dip, then water lost [advice NORMAL]"
+43,26.6,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice NORMAL]"
+43,26.61,,,,contacts apart,"dip, then water lost [advice NORMAL]"
+43,26.617,,,,current stopped,"dip, then water lost [advice NORMAL]"
+43,27.0,TRIP,LOCKOUT,,contacts open,"dip, then water lost [advice NORMAL]"
+44,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,water lost for good [advice NORMAL]
+44,0.2,IDLE,STARTING,,start requested,water lost for good [advice NORMAL]
+44,0.22,,,,contacts closed,water lost for good [advice NORMAL]
+44,2.4,STARTING,RUNNING,,,water lost for good [advice NORMAL]
+44,7.2,RUNNING,CONFIRMING,,,water lost for good [advice NORMAL]
+44,8.0,CONFIRMING,TRIP,R3,underload,water lost for good [advice NORMAL]
+44,8.01,,,,contacts apart,water lost for good [advice NORMAL]
+44,8.017,,,,current stopped,water lost for good [advice NORMAL]
+44,8.4,TRIP,RETRY,,contacts open,water lost for good [advice NORMAL]
+44,13.4,RETRY,STARTING,,retry 1,water lost for good [advice NORMAL]
+44,13.42,,,,contacts closed,water lost for good [advice NORMAL]
+44,15.6,STARTING,RUNNING,,,water lost for good [advice NORMAL]
+44,15.8,RUNNING,CONFIRMING,,,water lost for good [advice NORMAL]
+44,16.6,CONFIRMING,TRIP,R3,underload,water lost for good [advice NORMAL]
+44,16.61,,,,contacts apart,water lost for good [advice NORMAL]
+44,16.617,,,,current stopped,water lost for good [advice NORMAL]
+44,17.0,TRIP,RETRY,,contacts open,water lost for good [advice NORMAL]
+44,22.0,RETRY,STARTING,,retry 2,water lost for good [advice NORMAL]
+44,22.02,,,,contacts closed,water lost for good [advice NORMAL]
+44,24.2,STARTING,RUNNING,,,water lost for good [advice NORMAL]
+44,24.4,RUNNING,CONFIRMING,,,water lost for good [advice NORMAL]
+44,25.2,CONFIRMING,TRIP,R3,underload,water lost for good [advice NORMAL]
+44,25.21,,,,contacts apart,water lost for good [advice NORMAL]
+44,25.217,,,,current stopped,water lost for good [advice NORMAL]
+44,25.6,TRIP,LOCKOUT,,contacts open,water lost for good [advice NORMAL]
+44,28.4,LOCKOUT,IDLE,,reset by hand,water lost for good [advice NORMAL]
+44,28.6,IDLE,STARTING,,start requested,water lost for good [advice NORMAL]
+44,28.62,,,,contacts closed,water lost for good [advice NORMAL]
+44,30.8,STARTING,RUNNING,,,water lost for good [advice NORMAL]
+44,31.0,RUNNING,CONFIRMING,,,water lost for good [advice NORMAL]
+44,31.8,CONFIRMING,TRIP,R3,underload,water lost for good [advice NORMAL]
+44,31.81,,,,contacts apart,water lost for good [advice NORMAL]
+44,31.817,,,,current stopped,water lost for good [advice NORMAL]
+45,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,"water lost, back during the wait [advice NORMAL]"
+45,0.2,IDLE,STARTING,,start requested,"water lost, back during the wait [advice NORMAL]"
+45,0.22,,,,contacts closed,"water lost, back during the wait [advice NORMAL]"
+45,2.4,STARTING,RUNNING,,,"water lost, back during the wait [advice NORMAL]"
+45,7.2,RUNNING,CONFIRMING,,,"water lost, back during the wait [advice NORMAL]"
+45,8.0,CONFIRMING,TRIP,R3,underload,"water lost, back during the wait [advice NORMAL]"
+45,8.01,,,,contacts apart,"water lost, back during the wait [advice NORMAL]"
+45,8.017,,,,current stopped,"water lost, back during the wait [advice NORMAL]"
+45,8.4,TRIP,RETRY,,contacts open,"water lost, back during the wait [advice NORMAL]"
+45,13.4,RETRY,STARTING,,retry 1,"water lost, back during the wait [advice NORMAL]"
+45,13.42,,,,contacts closed,"water lost, back during the wait [advice NORMAL]"
+45,15.6,STARTING,RUNNING,,,"water lost, back during the wait [advice NORMAL]"
+46,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,dry start [advice NORMAL]
+46,0.2,IDLE,STARTING,,start requested,dry start [advice NORMAL]
+46,0.22,,,,contacts closed,dry start [advice NORMAL]
+46,2.4,STARTING,RUNNING,,,dry start [advice NORMAL]
+46,2.6,RUNNING,CONFIRMING,,,dry start [advice NORMAL]
+46,3.4,CONFIRMING,TRIP,R3,underload,dry start [advice NORMAL]
+46,3.41,,,,contacts apart,dry start [advice NORMAL]
+46,3.417,,,,current stopped,dry start [advice NORMAL]
+46,3.8,TRIP,RETRY,,contacts open,dry start [advice NORMAL]
+46,8.8,RETRY,STARTING,,retry 1,dry start [advice NORMAL]
+46,8.82,,,,contacts closed,dry start [advice NORMAL]
+46,11.0,STARTING,RUNNING,,,dry start [advice NORMAL]
+46,11.2,RUNNING,CONFIRMING,,,dry start [advice NORMAL]
+46,12.0,CONFIRMING,TRIP,R3,underload,dry start [advice NORMAL]
+46,12.01,,,,contacts apart,dry start [advice NORMAL]
+46,12.017,,,,current stopped,dry start [advice NORMAL]
+46,12.4,TRIP,RETRY,,contacts open,dry start [advice NORMAL]
+46,17.4,RETRY,STARTING,,retry 2,dry start [advice NORMAL]
+46,17.42,,,,contacts closed,dry start [advice NORMAL]
+46,19.6,STARTING,RUNNING,,,dry start [advice NORMAL]
+46,19.8,RUNNING,CONFIRMING,,,dry start [advice NORMAL]
+46,20.6,CONFIRMING,TRIP,R3,underload,dry start [advice NORMAL]
+46,20.61,,,,contacts apart,dry start [advice NORMAL]
+46,20.617,,,,current stopped,dry start [advice NORMAL]
+46,21.0,TRIP,LOCKOUT,,contacts open,dry start [advice NORMAL]
+47,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,outlet shut [advice NORMAL]
+47,0.2,IDLE,STARTING,,start requested,outlet shut [advice NORMAL]
+47,0.22,,,,contacts closed,outlet shut [advice NORMAL]
+47,2.4,STARTING,RUNNING,,,outlet shut [advice NORMAL]
+47,6.4,RUNNING,CONFIRMING,,,outlet shut [advice NORMAL]
+47,7.2,CONFIRMING,TRIP,R3,underload,outlet shut [advice NORMAL]
+47,7.21,,,,contacts apart,outlet shut [advice NORMAL]
+47,7.2164,,,,current stopped,outlet shut [advice NORMAL]
+47,7.6,TRIP,RETRY,,contacts open,outlet shut [advice NORMAL]
+47,12.6,RETRY,STARTING,,retry 1,outlet shut [advice NORMAL]
+47,12.62,,,,contacts closed,outlet shut [advice NORMAL]
+47,14.8,STARTING,RUNNING,,,outlet shut [advice NORMAL]
+47,15.0,RUNNING,CONFIRMING,,,outlet shut [advice NORMAL]
+47,15.8,CONFIRMING,TRIP,R3,underload,outlet shut [advice NORMAL]
+47,15.81,,,,contacts apart,outlet shut [advice NORMAL]
+47,15.8164,,,,current stopped,outlet shut [advice NORMAL]
+47,16.2,TRIP,RETRY,,contacts open,outlet shut [advice NORMAL]
+47,21.2,RETRY,STARTING,,retry 2,outlet shut [advice NORMAL]
+47,21.22,,,,contacts closed,outlet shut [advice NORMAL]
+47,23.4,STARTING,RUNNING,,,outlet shut [advice NORMAL]
+47,23.6,RUNNING,CONFIRMING,,,outlet shut [advice NORMAL]
+47,24.4,CONFIRMING,TRIP,R3,underload,outlet shut [advice NORMAL]
+47,24.41,,,,contacts apart,outlet shut [advice NORMAL]
+47,24.4164,,,,current stopped,outlet shut [advice NORMAL]
+47,24.8,TRIP,LOCKOUT,,contacts open,outlet shut [advice NORMAL]
+48,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,outlet valve 60% closed [advice NORMAL]
+48,0.2,IDLE,STARTING,,start requested,outlet valve 60% closed [advice NORMAL]
+48,0.22,,,,contacts closed,outlet valve 60% closed [advice NORMAL]
+48,2.4,STARTING,RUNNING,,,outlet valve 60% closed [advice NORMAL]
+49,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,jammed while running [advice NORMAL]
+49,0.2,IDLE,STARTING,,start requested,jammed while running [advice NORMAL]
+49,0.22,,,,contacts closed,jammed while running [advice NORMAL]
+49,2.4,STARTING,RUNNING,,,jammed while running [advice NORMAL]
+49,6.2,RUNNING,TRIP,R2,overcurrent,jammed while running [advice NORMAL]
+49,6.21,,,,contacts apart,jammed while running [advice NORMAL]
+49,6.2166,,,,current stopped,jammed while running [advice NORMAL]
+49,6.6,TRIP,LOCKOUT,,contacts open,jammed while running [advice NORMAL]
+50,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,jammed at the start [advice NORMAL]
+50,0.2,IDLE,STARTING,,start requested,jammed at the start [advice NORMAL]
+50,0.22,,,,contacts closed,jammed at the start [advice NORMAL]
+50,2.4,STARTING,RUNNING,,,jammed at the start [advice NORMAL]
+50,2.6,RUNNING,TRIP,R2,overcurrent,jammed at the start [advice NORMAL]
+50,2.61,,,,contacts apart,jammed at the start [advice NORMAL]
+50,2.6166,,,,current stopped,jammed at the start [advice NORMAL]
+50,3.0,TRIP,LOCKOUT,,contacts open,jammed at the start [advice NORMAL]
+51,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,phase lost [advice NORMAL]
+51,0.2,IDLE,STARTING,,start requested,phase lost [advice NORMAL]
+51,0.22,,,,contacts closed,phase lost [advice NORMAL]
+51,2.4,STARTING,RUNNING,,,phase lost [advice NORMAL]
+51,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost [advice NORMAL]
+51,6.41,,,,contacts apart,phase lost [advice NORMAL]
+51,6.4122,,,,current stopped,phase lost [advice NORMAL]
+51,6.8,TRIP,LOCKOUT,,contacts open,phase lost [advice NORMAL]
+52,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,phase missing at the start [advice NORMAL]
+52,0.2,IDLE,STARTING,,start requested,phase missing at the start [advice NORMAL]
+52,0.22,,,,contacts closed,phase missing at the start [advice NORMAL]
+52,0.6,STARTING,TRIP,R1,a phase is lost,phase missing at the start [advice NORMAL]
+52,0.61,,,,contacts apart,phase missing at the start [advice NORMAL]
+52,0.6134,,,,current stopped,phase missing at the start [advice NORMAL]
+52,1.0,TRIP,LOCKOUT,,contacts open,phase missing at the start [advice NORMAL]
+53,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,phase lost after the voltage sensors [advice NORMAL]
+53,0.2,IDLE,STARTING,,start requested,phase lost after the voltage sensors [advice NORMAL]
+53,0.22,,,,contacts closed,phase lost after the voltage sensors [advice NORMAL]
+53,2.4,STARTING,RUNNING,,,phase lost after the voltage sensors [advice NORMAL]
+53,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost after the voltage sensors [advice NORMAL]
+53,6.41,,,,contacts apart,phase lost after the voltage sensors [advice NORMAL]
+53,6.4122,,,,current stopped,phase lost after the voltage sensors [advice NORMAL]
+53,6.8,TRIP,LOCKOUT,,contacts open,phase lost after the voltage sensors [advice NORMAL]
+54,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,unbalance 6% [advice NORMAL]
+54,0.2,IDLE,STARTING,,start requested,unbalance 6% [advice NORMAL]
+54,0.22,,,,contacts closed,unbalance 6% [advice NORMAL]
+54,2.4,STARTING,RUNNING,,,unbalance 6% [advice NORMAL]
+54,3.4,RUNNING,TRIP,R1,voltages are unbalanced,unbalance 6% [advice NORMAL]
+54,3.41,,,,contacts apart,unbalance 6% [advice NORMAL]
+54,3.4184,,,,current stopped,unbalance 6% [advice NORMAL]
+54,3.8,TRIP,LOCKOUT,,contacts open,unbalance 6% [advice NORMAL]
+55,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,unbalance 3% [advice NORMAL]
+55,0.2,IDLE,STARTING,,start requested,unbalance 3% [advice NORMAL]
+55,0.22,,,,contacts closed,unbalance 3% [advice NORMAL]
+55,2.4,STARTING,RUNNING,,,unbalance 3% [advice NORMAL]
+56,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,harmonics at the EN 50160 limit [advice NORMAL]
+56,0.2,IDLE,STARTING,,start requested,harmonics at the EN 50160 limit [advice NORMAL]
+56,0.22,,,,contacts closed,harmonics at the EN 50160 limit [advice NORMAL]
+56,2.4,STARTING,RUNNING,,,harmonics at the EN 50160 limit [advice NORMAL]
+57,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,voltage 70% for 5 s [advice NORMAL]
+57,0.2,IDLE,STARTING,,start requested,voltage 70% for 5 s [advice NORMAL]
+57,0.22,,,,contacts closed,voltage 70% for 5 s [advice NORMAL]
+57,2.4,STARTING,RUNNING,,,voltage 70% for 5 s [advice NORMAL]
+57,8.0,RUNNING,TRIP,R1,voltage too low,voltage 70% for 5 s [advice NORMAL]
+57,8.01,,,,contacts apart,voltage 70% for 5 s [advice NORMAL]
+57,8.0182,,,,current stopped,voltage 70% for 5 s [advice NORMAL]
+57,8.4,TRIP,RETRY,,contacts open,voltage 70% for 5 s [advice NORMAL]
+57,16.0,RETRY,STARTING,,retry 1,voltage 70% for 5 s [advice NORMAL]
+57,16.02,,,,contacts closed,voltage 70% for 5 s [advice NORMAL]
+57,18.2,STARTING,RUNNING,,,voltage 70% for 5 s [advice NORMAL]
+58,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,voltage 125% [advice NORMAL]
+58,0.2,IDLE,STARTING,,start requested,voltage 125% [advice NORMAL]
+58,0.22,,,,contacts closed,voltage 125% [advice NORMAL]
+58,2.4,STARTING,RUNNING,,,voltage 125% [advice NORMAL]
+58,8.0,RUNNING,TRIP,R1,voltage too high,voltage 125% [advice NORMAL]
+58,8.01,,,,contacts apart,voltage 125% [advice NORMAL]
+58,8.0164,,,,current stopped,voltage 125% [advice NORMAL]
+58,8.4,TRIP,RETRY,,contacts open,voltage 125% [advice NORMAL]
+59,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,supply gone for 3 s [advice NORMAL]
+59,0.2,IDLE,STARTING,,start requested,supply gone for 3 s [advice NORMAL]
+59,0.22,,,,contacts closed,supply gone for 3 s [advice NORMAL]
+59,2.4,STARTING,RUNNING,,,supply gone for 3 s [advice NORMAL]
+59,6.01,,,,contacts apart,supply gone for 3 s [advice NORMAL]
+59,6.018,,,,current stopped,supply gone for 3 s [advice NORMAL]
+59,6.2,RUNNING,STARTING,,the contactor opened by itself,supply gone for 3 s [advice NORMAL]
+59,8.0,STARTING,TRIP,R1,voltage too low,supply gone for 3 s [advice NORMAL]
+59,8.2,TRIP,RETRY,,contacts open,supply gone for 3 s [advice NORMAL]
+59,14.0,RETRY,STARTING,,retry 1,supply gone for 3 s [advice NORMAL]
+59,14.02,,,,contacts closed,supply gone for 3 s [advice NORMAL]
+59,16.2,STARTING,RUNNING,,,supply gone for 3 s [advice NORMAL]
+60,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,0.2,IDLE,STARTING,,start requested,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,2.4,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,2.6,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,7.6,RETRY,STARTING,,retry 1,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,9.8,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,10.0,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,15.0,RETRY,STARTING,,retry 2,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,17.2,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice NORMAL]"
+60,17.4,TRIP,LOCKOUT,,contacts open,"contactor needs 85%, supply 80% [advice NORMAL]"
+61,0.2,IDLE,IDLE,R5,advice: NORMAL 1.00,jam on a weak supply [advice NORMAL]
+61,0.2,IDLE,STARTING,,start requested,jam on a weak supply [advice NORMAL]
+61,0.22,,,,contacts closed,jam on a weak supply [advice NORMAL]
+61,2.4,STARTING,RUNNING,,,jam on a weak supply [advice NORMAL]
+61,8.0,RUNNING,TRIP,R1,voltage too low,jam on a weak supply [advice NORMAL]
+61,8.01,,,,contacts apart,jam on a weak supply [advice NORMAL]
+61,8.0166,,,,current stopped,jam on a weak supply [advice NORMAL]
+61,8.4,TRIP,LOCKOUT,,contacts open,jam on a weak supply [advice NORMAL]
+62,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,healthy [advice DRY_RUN]
+62,0.2,IDLE,STARTING,,start requested,healthy [advice DRY_RUN]
+62,0.22,,,,contacts closed,healthy [advice DRY_RUN]
+62,2.4,STARTING,RUNNING,,,healthy [advice DRY_RUN]
+63,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,dip to 65% for 0.6 s [advice DRY_RUN]
+63,0.2,IDLE,STARTING,,start requested,dip to 65% for 0.6 s [advice DRY_RUN]
+63,0.22,,,,contacts closed,dip to 65% for 0.6 s [advice DRY_RUN]
+63,2.4,STARTING,RUNNING,,,dip to 65% for 0.6 s [advice DRY_RUN]
+64,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,0.2,IDLE,STARTING,,start requested,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,0.22,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,2.4,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,6.01,,,,contacts apart,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,6.0188,,,,current stopped,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,6.2,RUNNING,STARTING,,the contactor opened by itself,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,6.92,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+64,9.0,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens [advice DRY_RUN]"
+65,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,"dip, then water lost [advice DRY_RUN]"
+65,0.2,IDLE,STARTING,,start requested,"dip, then water lost [advice DRY_RUN]"
+65,0.22,,,,contacts closed,"dip, then water lost [advice DRY_RUN]"
+65,2.4,STARTING,RUNNING,,,"dip, then water lost [advice DRY_RUN]"
+65,8.2,RUNNING,CONFIRMING,,,"dip, then water lost [advice DRY_RUN]"
+65,9.0,CONFIRMING,TRIP,R4,underload and advice,"dip, then water lost [advice DRY_RUN]"
+65,9.01,,,,contacts apart,"dip, then water lost [advice DRY_RUN]"
+65,9.017,,,,current stopped,"dip, then water lost [advice DRY_RUN]"
+65,9.4,TRIP,RETRY,,contacts open,"dip, then water lost [advice DRY_RUN]"
+65,14.4,RETRY,STARTING,,retry 1,"dip, then water lost [advice DRY_RUN]"
+65,14.42,,,,contacts closed,"dip, then water lost [advice DRY_RUN]"
+65,16.6,STARTING,RUNNING,,,"dip, then water lost [advice DRY_RUN]"
+65,16.8,RUNNING,CONFIRMING,,,"dip, then water lost [advice DRY_RUN]"
+65,17.6,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice DRY_RUN]"
+65,17.61,,,,contacts apart,"dip, then water lost [advice DRY_RUN]"
+65,17.617,,,,current stopped,"dip, then water lost [advice DRY_RUN]"
+65,18.0,TRIP,RETRY,,contacts open,"dip, then water lost [advice DRY_RUN]"
+65,23.0,RETRY,STARTING,,retry 2,"dip, then water lost [advice DRY_RUN]"
+65,23.02,,,,contacts closed,"dip, then water lost [advice DRY_RUN]"
+65,25.2,STARTING,RUNNING,,,"dip, then water lost [advice DRY_RUN]"
+65,25.4,RUNNING,CONFIRMING,,,"dip, then water lost [advice DRY_RUN]"
+65,26.2,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice DRY_RUN]"
+65,26.21,,,,contacts apart,"dip, then water lost [advice DRY_RUN]"
+65,26.217,,,,current stopped,"dip, then water lost [advice DRY_RUN]"
+65,26.6,TRIP,LOCKOUT,,contacts open,"dip, then water lost [advice DRY_RUN]"
+66,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,water lost for good [advice DRY_RUN]
+66,0.2,IDLE,STARTING,,start requested,water lost for good [advice DRY_RUN]
+66,0.22,,,,contacts closed,water lost for good [advice DRY_RUN]
+66,2.4,STARTING,RUNNING,,,water lost for good [advice DRY_RUN]
+66,6.8,RUNNING,CONFIRMING,,,water lost for good [advice DRY_RUN]
+66,7.6,CONFIRMING,TRIP,R4,underload and advice,water lost for good [advice DRY_RUN]
+66,7.61,,,,contacts apart,water lost for good [advice DRY_RUN]
+66,7.617,,,,current stopped,water lost for good [advice DRY_RUN]
+66,8.0,TRIP,RETRY,,contacts open,water lost for good [advice DRY_RUN]
+66,13.0,RETRY,STARTING,,retry 1,water lost for good [advice DRY_RUN]
+66,13.02,,,,contacts closed,water lost for good [advice DRY_RUN]
+66,15.2,STARTING,RUNNING,,,water lost for good [advice DRY_RUN]
+66,15.4,RUNNING,CONFIRMING,,,water lost for good [advice DRY_RUN]
+66,16.2,CONFIRMING,TRIP,R3,underload,water lost for good [advice DRY_RUN]
+66,16.21,,,,contacts apart,water lost for good [advice DRY_RUN]
+66,16.217,,,,current stopped,water lost for good [advice DRY_RUN]
+66,16.6,TRIP,RETRY,,contacts open,water lost for good [advice DRY_RUN]
+66,21.6,RETRY,STARTING,,retry 2,water lost for good [advice DRY_RUN]
+66,21.62,,,,contacts closed,water lost for good [advice DRY_RUN]
+66,23.8,STARTING,RUNNING,,,water lost for good [advice DRY_RUN]
+66,24.0,RUNNING,CONFIRMING,,,water lost for good [advice DRY_RUN]
+66,24.8,CONFIRMING,TRIP,R3,underload,water lost for good [advice DRY_RUN]
+66,24.81,,,,contacts apart,water lost for good [advice DRY_RUN]
+66,24.817,,,,current stopped,water lost for good [advice DRY_RUN]
+66,25.2,TRIP,LOCKOUT,,contacts open,water lost for good [advice DRY_RUN]
+66,28.4,LOCKOUT,IDLE,,reset by hand,water lost for good [advice DRY_RUN]
+66,28.6,IDLE,STARTING,,start requested,water lost for good [advice DRY_RUN]
+66,28.62,,,,contacts closed,water lost for good [advice DRY_RUN]
+66,30.8,STARTING,RUNNING,,,water lost for good [advice DRY_RUN]
+66,31.0,RUNNING,CONFIRMING,,,water lost for good [advice DRY_RUN]
+66,31.8,CONFIRMING,TRIP,R3,underload,water lost for good [advice DRY_RUN]
+66,31.81,,,,contacts apart,water lost for good [advice DRY_RUN]
+66,31.817,,,,current stopped,water lost for good [advice DRY_RUN]
+67,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,"water lost, back during the wait [advice DRY_RUN]"
+67,0.2,IDLE,STARTING,,start requested,"water lost, back during the wait [advice DRY_RUN]"
+67,0.22,,,,contacts closed,"water lost, back during the wait [advice DRY_RUN]"
+67,2.4,STARTING,RUNNING,,,"water lost, back during the wait [advice DRY_RUN]"
+67,6.8,RUNNING,CONFIRMING,,,"water lost, back during the wait [advice DRY_RUN]"
+67,7.6,CONFIRMING,TRIP,R4,underload and advice,"water lost, back during the wait [advice DRY_RUN]"
+67,7.61,,,,contacts apart,"water lost, back during the wait [advice DRY_RUN]"
+67,7.617,,,,current stopped,"water lost, back during the wait [advice DRY_RUN]"
+67,8.0,TRIP,RETRY,,contacts open,"water lost, back during the wait [advice DRY_RUN]"
+67,13.0,RETRY,STARTING,,retry 1,"water lost, back during the wait [advice DRY_RUN]"
+67,13.02,,,,contacts closed,"water lost, back during the wait [advice DRY_RUN]"
+67,15.2,STARTING,RUNNING,,,"water lost, back during the wait [advice DRY_RUN]"
+68,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,dry start [advice DRY_RUN]
+68,0.2,IDLE,STARTING,,start requested,dry start [advice DRY_RUN]
+68,0.22,,,,contacts closed,dry start [advice DRY_RUN]
+68,2.4,STARTING,RUNNING,,,dry start [advice DRY_RUN]
+68,2.6,RUNNING,CONFIRMING,,,dry start [advice DRY_RUN]
+68,3.4,CONFIRMING,TRIP,R3,underload,dry start [advice DRY_RUN]
+68,3.41,,,,contacts apart,dry start [advice DRY_RUN]
+68,3.417,,,,current stopped,dry start [advice DRY_RUN]
+68,3.8,TRIP,RETRY,,contacts open,dry start [advice DRY_RUN]
+68,8.8,RETRY,STARTING,,retry 1,dry start [advice DRY_RUN]
+68,8.82,,,,contacts closed,dry start [advice DRY_RUN]
+68,11.0,STARTING,RUNNING,,,dry start [advice DRY_RUN]
+68,11.2,RUNNING,CONFIRMING,,,dry start [advice DRY_RUN]
+68,12.0,CONFIRMING,TRIP,R3,underload,dry start [advice DRY_RUN]
+68,12.01,,,,contacts apart,dry start [advice DRY_RUN]
+68,12.017,,,,current stopped,dry start [advice DRY_RUN]
+68,12.4,TRIP,RETRY,,contacts open,dry start [advice DRY_RUN]
+68,17.4,RETRY,STARTING,,retry 2,dry start [advice DRY_RUN]
+68,17.42,,,,contacts closed,dry start [advice DRY_RUN]
+68,19.6,STARTING,RUNNING,,,dry start [advice DRY_RUN]
+68,19.8,RUNNING,CONFIRMING,,,dry start [advice DRY_RUN]
+68,20.6,CONFIRMING,TRIP,R3,underload,dry start [advice DRY_RUN]
+68,20.61,,,,contacts apart,dry start [advice DRY_RUN]
+68,20.617,,,,current stopped,dry start [advice DRY_RUN]
+68,21.0,TRIP,LOCKOUT,,contacts open,dry start [advice DRY_RUN]
+69,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,outlet shut [advice DRY_RUN]
+69,0.2,IDLE,STARTING,,start requested,outlet shut [advice DRY_RUN]
+69,0.22,,,,contacts closed,outlet shut [advice DRY_RUN]
+69,2.4,STARTING,RUNNING,,,outlet shut [advice DRY_RUN]
+69,6.4,RUNNING,CONFIRMING,,,outlet shut [advice DRY_RUN]
+69,7.2,CONFIRMING,TRIP,R3,underload,outlet shut [advice DRY_RUN]
+69,7.21,,,,contacts apart,outlet shut [advice DRY_RUN]
+69,7.2164,,,,current stopped,outlet shut [advice DRY_RUN]
+69,7.6,TRIP,RETRY,,contacts open,outlet shut [advice DRY_RUN]
+69,12.6,RETRY,STARTING,,retry 1,outlet shut [advice DRY_RUN]
+69,12.62,,,,contacts closed,outlet shut [advice DRY_RUN]
+69,14.8,STARTING,RUNNING,,,outlet shut [advice DRY_RUN]
+69,15.0,RUNNING,CONFIRMING,,,outlet shut [advice DRY_RUN]
+69,15.8,CONFIRMING,TRIP,R3,underload,outlet shut [advice DRY_RUN]
+69,15.81,,,,contacts apart,outlet shut [advice DRY_RUN]
+69,15.8164,,,,current stopped,outlet shut [advice DRY_RUN]
+69,16.2,TRIP,RETRY,,contacts open,outlet shut [advice DRY_RUN]
+69,21.2,RETRY,STARTING,,retry 2,outlet shut [advice DRY_RUN]
+69,21.22,,,,contacts closed,outlet shut [advice DRY_RUN]
+69,23.4,STARTING,RUNNING,,,outlet shut [advice DRY_RUN]
+69,23.6,RUNNING,CONFIRMING,,,outlet shut [advice DRY_RUN]
+69,24.4,CONFIRMING,TRIP,R3,underload,outlet shut [advice DRY_RUN]
+69,24.41,,,,contacts apart,outlet shut [advice DRY_RUN]
+69,24.4164,,,,current stopped,outlet shut [advice DRY_RUN]
+69,24.8,TRIP,LOCKOUT,,contacts open,outlet shut [advice DRY_RUN]
+70,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,outlet valve 60% closed [advice DRY_RUN]
+70,0.2,IDLE,STARTING,,start requested,outlet valve 60% closed [advice DRY_RUN]
+70,0.22,,,,contacts closed,outlet valve 60% closed [advice DRY_RUN]
+70,2.4,STARTING,RUNNING,,,outlet valve 60% closed [advice DRY_RUN]
+71,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,jammed while running [advice DRY_RUN]
+71,0.2,IDLE,STARTING,,start requested,jammed while running [advice DRY_RUN]
+71,0.22,,,,contacts closed,jammed while running [advice DRY_RUN]
+71,2.4,STARTING,RUNNING,,,jammed while running [advice DRY_RUN]
+71,6.2,RUNNING,TRIP,R2,overcurrent,jammed while running [advice DRY_RUN]
+71,6.21,,,,contacts apart,jammed while running [advice DRY_RUN]
+71,6.2166,,,,current stopped,jammed while running [advice DRY_RUN]
+71,6.6,TRIP,LOCKOUT,,contacts open,jammed while running [advice DRY_RUN]
+72,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,jammed at the start [advice DRY_RUN]
+72,0.2,IDLE,STARTING,,start requested,jammed at the start [advice DRY_RUN]
+72,0.22,,,,contacts closed,jammed at the start [advice DRY_RUN]
+72,2.4,STARTING,RUNNING,,,jammed at the start [advice DRY_RUN]
+72,2.6,RUNNING,TRIP,R2,overcurrent,jammed at the start [advice DRY_RUN]
+72,2.61,,,,contacts apart,jammed at the start [advice DRY_RUN]
+72,2.6166,,,,current stopped,jammed at the start [advice DRY_RUN]
+72,3.0,TRIP,LOCKOUT,,contacts open,jammed at the start [advice DRY_RUN]
+73,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,phase lost [advice DRY_RUN]
+73,0.2,IDLE,STARTING,,start requested,phase lost [advice DRY_RUN]
+73,0.22,,,,contacts closed,phase lost [advice DRY_RUN]
+73,2.4,STARTING,RUNNING,,,phase lost [advice DRY_RUN]
+73,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost [advice DRY_RUN]
+73,6.41,,,,contacts apart,phase lost [advice DRY_RUN]
+73,6.4122,,,,current stopped,phase lost [advice DRY_RUN]
+73,6.8,TRIP,LOCKOUT,,contacts open,phase lost [advice DRY_RUN]
+74,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,phase missing at the start [advice DRY_RUN]
+74,0.2,IDLE,STARTING,,start requested,phase missing at the start [advice DRY_RUN]
+74,0.22,,,,contacts closed,phase missing at the start [advice DRY_RUN]
+74,0.6,STARTING,TRIP,R1,a phase is lost,phase missing at the start [advice DRY_RUN]
+74,0.61,,,,contacts apart,phase missing at the start [advice DRY_RUN]
+74,0.6134,,,,current stopped,phase missing at the start [advice DRY_RUN]
+74,1.0,TRIP,LOCKOUT,,contacts open,phase missing at the start [advice DRY_RUN]
+75,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,phase lost after the voltage sensors [advice DRY_RUN]
+75,0.2,IDLE,STARTING,,start requested,phase lost after the voltage sensors [advice DRY_RUN]
+75,0.22,,,,contacts closed,phase lost after the voltage sensors [advice DRY_RUN]
+75,2.4,STARTING,RUNNING,,,phase lost after the voltage sensors [advice DRY_RUN]
+75,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost after the voltage sensors [advice DRY_RUN]
+75,6.41,,,,contacts apart,phase lost after the voltage sensors [advice DRY_RUN]
+75,6.4122,,,,current stopped,phase lost after the voltage sensors [advice DRY_RUN]
+75,6.8,TRIP,LOCKOUT,,contacts open,phase lost after the voltage sensors [advice DRY_RUN]
+76,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,unbalance 6% [advice DRY_RUN]
+76,0.2,IDLE,STARTING,,start requested,unbalance 6% [advice DRY_RUN]
+76,0.22,,,,contacts closed,unbalance 6% [advice DRY_RUN]
+76,2.4,STARTING,RUNNING,,,unbalance 6% [advice DRY_RUN]
+76,3.4,RUNNING,TRIP,R1,voltages are unbalanced,unbalance 6% [advice DRY_RUN]
+76,3.41,,,,contacts apart,unbalance 6% [advice DRY_RUN]
+76,3.4184,,,,current stopped,unbalance 6% [advice DRY_RUN]
+76,3.8,TRIP,LOCKOUT,,contacts open,unbalance 6% [advice DRY_RUN]
+77,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,unbalance 3% [advice DRY_RUN]
+77,0.2,IDLE,STARTING,,start requested,unbalance 3% [advice DRY_RUN]
+77,0.22,,,,contacts closed,unbalance 3% [advice DRY_RUN]
+77,2.4,STARTING,RUNNING,,,unbalance 3% [advice DRY_RUN]
+78,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,harmonics at the EN 50160 limit [advice DRY_RUN]
+78,0.2,IDLE,STARTING,,start requested,harmonics at the EN 50160 limit [advice DRY_RUN]
+78,0.22,,,,contacts closed,harmonics at the EN 50160 limit [advice DRY_RUN]
+78,2.4,STARTING,RUNNING,,,harmonics at the EN 50160 limit [advice DRY_RUN]
+79,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,voltage 70% for 5 s [advice DRY_RUN]
+79,0.2,IDLE,STARTING,,start requested,voltage 70% for 5 s [advice DRY_RUN]
+79,0.22,,,,contacts closed,voltage 70% for 5 s [advice DRY_RUN]
+79,2.4,STARTING,RUNNING,,,voltage 70% for 5 s [advice DRY_RUN]
+79,8.0,RUNNING,TRIP,R1,voltage too low,voltage 70% for 5 s [advice DRY_RUN]
+79,8.01,,,,contacts apart,voltage 70% for 5 s [advice DRY_RUN]
+79,8.0182,,,,current stopped,voltage 70% for 5 s [advice DRY_RUN]
+79,8.4,TRIP,RETRY,,contacts open,voltage 70% for 5 s [advice DRY_RUN]
+79,16.0,RETRY,STARTING,,retry 1,voltage 70% for 5 s [advice DRY_RUN]
+79,16.02,,,,contacts closed,voltage 70% for 5 s [advice DRY_RUN]
+79,18.2,STARTING,RUNNING,,,voltage 70% for 5 s [advice DRY_RUN]
+80,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,voltage 125% [advice DRY_RUN]
+80,0.2,IDLE,STARTING,,start requested,voltage 125% [advice DRY_RUN]
+80,0.22,,,,contacts closed,voltage 125% [advice DRY_RUN]
+80,2.4,STARTING,RUNNING,,,voltage 125% [advice DRY_RUN]
+80,8.0,RUNNING,TRIP,R1,voltage too high,voltage 125% [advice DRY_RUN]
+80,8.01,,,,contacts apart,voltage 125% [advice DRY_RUN]
+80,8.0164,,,,current stopped,voltage 125% [advice DRY_RUN]
+80,8.4,TRIP,RETRY,,contacts open,voltage 125% [advice DRY_RUN]
+81,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,supply gone for 3 s [advice DRY_RUN]
+81,0.2,IDLE,STARTING,,start requested,supply gone for 3 s [advice DRY_RUN]
+81,0.22,,,,contacts closed,supply gone for 3 s [advice DRY_RUN]
+81,2.4,STARTING,RUNNING,,,supply gone for 3 s [advice DRY_RUN]
+81,6.01,,,,contacts apart,supply gone for 3 s [advice DRY_RUN]
+81,6.018,,,,current stopped,supply gone for 3 s [advice DRY_RUN]
+81,6.2,RUNNING,STARTING,,the contactor opened by itself,supply gone for 3 s [advice DRY_RUN]
+81,8.0,STARTING,TRIP,R1,voltage too low,supply gone for 3 s [advice DRY_RUN]
+81,8.2,TRIP,RETRY,,contacts open,supply gone for 3 s [advice DRY_RUN]
+81,14.0,RETRY,STARTING,,retry 1,supply gone for 3 s [advice DRY_RUN]
+81,14.02,,,,contacts closed,supply gone for 3 s [advice DRY_RUN]
+81,16.2,STARTING,RUNNING,,,supply gone for 3 s [advice DRY_RUN]
+82,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,0.2,IDLE,STARTING,,start requested,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,2.4,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,2.6,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,7.6,RETRY,STARTING,,retry 1,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,9.8,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,10.0,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,15.0,RETRY,STARTING,,retry 2,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,17.2,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+82,17.4,TRIP,LOCKOUT,,contacts open,"contactor needs 85%, supply 80% [advice DRY_RUN]"
+83,0.2,IDLE,IDLE,R5,advice: DRY_RUN 1.00,jam on a weak supply [advice DRY_RUN]
+83,0.2,IDLE,STARTING,,start requested,jam on a weak supply [advice DRY_RUN]
+83,0.22,,,,contacts closed,jam on a weak supply [advice DRY_RUN]
+83,2.4,STARTING,RUNNING,,,jam on a weak supply [advice DRY_RUN]
+83,8.0,RUNNING,TRIP,R1,voltage too low,jam on a weak supply [advice DRY_RUN]
+83,8.01,,,,contacts apart,jam on a weak supply [advice DRY_RUN]
+83,8.0166,,,,current stopped,jam on a weak supply [advice DRY_RUN]
+83,8.4,TRIP,LOCKOUT,,contacts open,jam on a weak supply [advice DRY_RUN]
+84,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,healthy [advice JAM_OR_BLOCKAGE]
+84,0.2,IDLE,STARTING,,start requested,healthy [advice JAM_OR_BLOCKAGE]
+84,0.22,,,,contacts closed,healthy [advice JAM_OR_BLOCKAGE]
+84,2.4,STARTING,RUNNING,,,healthy [advice JAM_OR_BLOCKAGE]
+85,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,dip to 65% for 0.6 s [advice JAM_OR_BLOCKAGE]
+85,0.2,IDLE,STARTING,,start requested,dip to 65% for 0.6 s [advice JAM_OR_BLOCKAGE]
+85,0.22,,,,contacts closed,dip to 65% for 0.6 s [advice JAM_OR_BLOCKAGE]
+85,2.4,STARTING,RUNNING,,,dip to 65% for 0.6 s [advice JAM_OR_BLOCKAGE]
+86,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,0.2,IDLE,STARTING,,start requested,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,0.22,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,2.4,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,6.01,,,,contacts apart,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,6.0188,,,,current stopped,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,6.2,RUNNING,STARTING,,the contactor opened by itself,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,6.92,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+86,9.0,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens [advice JAM_OR_BLOCKAGE]"
+87,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,0.2,IDLE,STARTING,,start requested,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,0.22,,,,contacts closed,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,2.4,STARTING,RUNNING,,,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,8.6,RUNNING,CONFIRMING,,,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,9.4,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,9.41,,,,contacts apart,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,9.417,,,,current stopped,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,9.8,TRIP,RETRY,,contacts open,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,14.8,RETRY,STARTING,,retry 1,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,14.82,,,,contacts closed,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,17.0,STARTING,RUNNING,,,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,17.2,RUNNING,CONFIRMING,,,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,18.0,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,18.01,,,,contacts apart,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,18.017,,,,current stopped,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,18.4,TRIP,RETRY,,contacts open,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,23.4,RETRY,STARTING,,retry 2,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,23.42,,,,contacts closed,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,25.6,STARTING,RUNNING,,,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,25.8,RUNNING,CONFIRMING,,,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,26.6,CONFIRMING,TRIP,R3,underload,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,26.61,,,,contacts apart,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,26.617,,,,current stopped,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+87,27.0,TRIP,LOCKOUT,,contacts open,"dip, then water lost [advice JAM_OR_BLOCKAGE]"
+88,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,water lost for good [advice JAM_OR_BLOCKAGE]
+88,0.2,IDLE,STARTING,,start requested,water lost for good [advice JAM_OR_BLOCKAGE]
+88,0.22,,,,contacts closed,water lost for good [advice JAM_OR_BLOCKAGE]
+88,2.4,STARTING,RUNNING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,7.2,RUNNING,CONFIRMING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,8.0,CONFIRMING,TRIP,R3,underload,water lost for good [advice JAM_OR_BLOCKAGE]
+88,8.01,,,,contacts apart,water lost for good [advice JAM_OR_BLOCKAGE]
+88,8.017,,,,current stopped,water lost for good [advice JAM_OR_BLOCKAGE]
+88,8.4,TRIP,RETRY,,contacts open,water lost for good [advice JAM_OR_BLOCKAGE]
+88,13.4,RETRY,STARTING,,retry 1,water lost for good [advice JAM_OR_BLOCKAGE]
+88,13.42,,,,contacts closed,water lost for good [advice JAM_OR_BLOCKAGE]
+88,15.6,STARTING,RUNNING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,15.8,RUNNING,CONFIRMING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,16.6,CONFIRMING,TRIP,R3,underload,water lost for good [advice JAM_OR_BLOCKAGE]
+88,16.61,,,,contacts apart,water lost for good [advice JAM_OR_BLOCKAGE]
+88,16.617,,,,current stopped,water lost for good [advice JAM_OR_BLOCKAGE]
+88,17.0,TRIP,RETRY,,contacts open,water lost for good [advice JAM_OR_BLOCKAGE]
+88,22.0,RETRY,STARTING,,retry 2,water lost for good [advice JAM_OR_BLOCKAGE]
+88,22.02,,,,contacts closed,water lost for good [advice JAM_OR_BLOCKAGE]
+88,24.2,STARTING,RUNNING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,24.4,RUNNING,CONFIRMING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,25.2,CONFIRMING,TRIP,R3,underload,water lost for good [advice JAM_OR_BLOCKAGE]
+88,25.21,,,,contacts apart,water lost for good [advice JAM_OR_BLOCKAGE]
+88,25.217,,,,current stopped,water lost for good [advice JAM_OR_BLOCKAGE]
+88,25.6,TRIP,LOCKOUT,,contacts open,water lost for good [advice JAM_OR_BLOCKAGE]
+88,28.4,LOCKOUT,IDLE,,reset by hand,water lost for good [advice JAM_OR_BLOCKAGE]
+88,28.6,IDLE,STARTING,,start requested,water lost for good [advice JAM_OR_BLOCKAGE]
+88,28.62,,,,contacts closed,water lost for good [advice JAM_OR_BLOCKAGE]
+88,30.8,STARTING,RUNNING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,31.0,RUNNING,CONFIRMING,,,water lost for good [advice JAM_OR_BLOCKAGE]
+88,31.8,CONFIRMING,TRIP,R3,underload,water lost for good [advice JAM_OR_BLOCKAGE]
+88,31.81,,,,contacts apart,water lost for good [advice JAM_OR_BLOCKAGE]
+88,31.817,,,,current stopped,water lost for good [advice JAM_OR_BLOCKAGE]
+89,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,0.2,IDLE,STARTING,,start requested,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,0.22,,,,contacts closed,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,2.4,STARTING,RUNNING,,,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,7.2,RUNNING,CONFIRMING,,,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,8.0,CONFIRMING,TRIP,R3,underload,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,8.01,,,,contacts apart,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,8.017,,,,current stopped,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,8.4,TRIP,RETRY,,contacts open,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,13.4,RETRY,STARTING,,retry 1,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,13.42,,,,contacts closed,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+89,15.6,STARTING,RUNNING,,,"water lost, back during the wait [advice JAM_OR_BLOCKAGE]"
+90,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,dry start [advice JAM_OR_BLOCKAGE]
+90,0.2,IDLE,STARTING,,start requested,dry start [advice JAM_OR_BLOCKAGE]
+90,0.22,,,,contacts closed,dry start [advice JAM_OR_BLOCKAGE]
+90,2.4,STARTING,RUNNING,,,dry start [advice JAM_OR_BLOCKAGE]
+90,2.6,RUNNING,CONFIRMING,,,dry start [advice JAM_OR_BLOCKAGE]
+90,3.4,CONFIRMING,TRIP,R3,underload,dry start [advice JAM_OR_BLOCKAGE]
+90,3.41,,,,contacts apart,dry start [advice JAM_OR_BLOCKAGE]
+90,3.417,,,,current stopped,dry start [advice JAM_OR_BLOCKAGE]
+90,3.8,TRIP,RETRY,,contacts open,dry start [advice JAM_OR_BLOCKAGE]
+90,8.8,RETRY,STARTING,,retry 1,dry start [advice JAM_OR_BLOCKAGE]
+90,8.82,,,,contacts closed,dry start [advice JAM_OR_BLOCKAGE]
+90,11.0,STARTING,RUNNING,,,dry start [advice JAM_OR_BLOCKAGE]
+90,11.2,RUNNING,CONFIRMING,,,dry start [advice JAM_OR_BLOCKAGE]
+90,12.0,CONFIRMING,TRIP,R3,underload,dry start [advice JAM_OR_BLOCKAGE]
+90,12.01,,,,contacts apart,dry start [advice JAM_OR_BLOCKAGE]
+90,12.017,,,,current stopped,dry start [advice JAM_OR_BLOCKAGE]
+90,12.4,TRIP,RETRY,,contacts open,dry start [advice JAM_OR_BLOCKAGE]
+90,17.4,RETRY,STARTING,,retry 2,dry start [advice JAM_OR_BLOCKAGE]
+90,17.42,,,,contacts closed,dry start [advice JAM_OR_BLOCKAGE]
+90,19.6,STARTING,RUNNING,,,dry start [advice JAM_OR_BLOCKAGE]
+90,19.8,RUNNING,CONFIRMING,,,dry start [advice JAM_OR_BLOCKAGE]
+90,20.6,CONFIRMING,TRIP,R3,underload,dry start [advice JAM_OR_BLOCKAGE]
+90,20.61,,,,contacts apart,dry start [advice JAM_OR_BLOCKAGE]
+90,20.617,,,,current stopped,dry start [advice JAM_OR_BLOCKAGE]
+90,21.0,TRIP,LOCKOUT,,contacts open,dry start [advice JAM_OR_BLOCKAGE]
+91,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,outlet shut [advice JAM_OR_BLOCKAGE]
+91,0.2,IDLE,STARTING,,start requested,outlet shut [advice JAM_OR_BLOCKAGE]
+91,0.22,,,,contacts closed,outlet shut [advice JAM_OR_BLOCKAGE]
+91,2.4,STARTING,RUNNING,,,outlet shut [advice JAM_OR_BLOCKAGE]
+91,6.4,RUNNING,CONFIRMING,,,outlet shut [advice JAM_OR_BLOCKAGE]
+91,7.2,CONFIRMING,TRIP,R3,underload,outlet shut [advice JAM_OR_BLOCKAGE]
+91,7.21,,,,contacts apart,outlet shut [advice JAM_OR_BLOCKAGE]
+91,7.2164,,,,current stopped,outlet shut [advice JAM_OR_BLOCKAGE]
+91,7.6,TRIP,RETRY,,contacts open,outlet shut [advice JAM_OR_BLOCKAGE]
+91,12.6,RETRY,STARTING,,retry 1,outlet shut [advice JAM_OR_BLOCKAGE]
+91,12.62,,,,contacts closed,outlet shut [advice JAM_OR_BLOCKAGE]
+91,14.8,STARTING,RUNNING,,,outlet shut [advice JAM_OR_BLOCKAGE]
+91,15.0,RUNNING,CONFIRMING,,,outlet shut [advice JAM_OR_BLOCKAGE]
+91,15.8,CONFIRMING,TRIP,R3,underload,outlet shut [advice JAM_OR_BLOCKAGE]
+91,15.81,,,,contacts apart,outlet shut [advice JAM_OR_BLOCKAGE]
+91,15.8164,,,,current stopped,outlet shut [advice JAM_OR_BLOCKAGE]
+91,16.2,TRIP,RETRY,,contacts open,outlet shut [advice JAM_OR_BLOCKAGE]
+91,21.2,RETRY,STARTING,,retry 2,outlet shut [advice JAM_OR_BLOCKAGE]
+91,21.22,,,,contacts closed,outlet shut [advice JAM_OR_BLOCKAGE]
+91,23.4,STARTING,RUNNING,,,outlet shut [advice JAM_OR_BLOCKAGE]
+91,23.6,RUNNING,CONFIRMING,,,outlet shut [advice JAM_OR_BLOCKAGE]
+91,24.4,CONFIRMING,TRIP,R3,underload,outlet shut [advice JAM_OR_BLOCKAGE]
+91,24.41,,,,contacts apart,outlet shut [advice JAM_OR_BLOCKAGE]
+91,24.4164,,,,current stopped,outlet shut [advice JAM_OR_BLOCKAGE]
+91,24.8,TRIP,LOCKOUT,,contacts open,outlet shut [advice JAM_OR_BLOCKAGE]
+92,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,outlet valve 60% closed [advice JAM_OR_BLOCKAGE]
+92,0.2,IDLE,STARTING,,start requested,outlet valve 60% closed [advice JAM_OR_BLOCKAGE]
+92,0.22,,,,contacts closed,outlet valve 60% closed [advice JAM_OR_BLOCKAGE]
+92,2.4,STARTING,RUNNING,,,outlet valve 60% closed [advice JAM_OR_BLOCKAGE]
+93,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,jammed while running [advice JAM_OR_BLOCKAGE]
+93,0.2,IDLE,STARTING,,start requested,jammed while running [advice JAM_OR_BLOCKAGE]
+93,0.22,,,,contacts closed,jammed while running [advice JAM_OR_BLOCKAGE]
+93,2.4,STARTING,RUNNING,,,jammed while running [advice JAM_OR_BLOCKAGE]
+93,6.2,RUNNING,TRIP,R2,overcurrent,jammed while running [advice JAM_OR_BLOCKAGE]
+93,6.21,,,,contacts apart,jammed while running [advice JAM_OR_BLOCKAGE]
+93,6.2166,,,,current stopped,jammed while running [advice JAM_OR_BLOCKAGE]
+93,6.6,TRIP,LOCKOUT,,contacts open,jammed while running [advice JAM_OR_BLOCKAGE]
+94,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,jammed at the start [advice JAM_OR_BLOCKAGE]
+94,0.2,IDLE,STARTING,,start requested,jammed at the start [advice JAM_OR_BLOCKAGE]
+94,0.22,,,,contacts closed,jammed at the start [advice JAM_OR_BLOCKAGE]
+94,2.4,STARTING,RUNNING,,,jammed at the start [advice JAM_OR_BLOCKAGE]
+94,2.6,RUNNING,TRIP,R2,overcurrent,jammed at the start [advice JAM_OR_BLOCKAGE]
+94,2.61,,,,contacts apart,jammed at the start [advice JAM_OR_BLOCKAGE]
+94,2.6166,,,,current stopped,jammed at the start [advice JAM_OR_BLOCKAGE]
+94,3.0,TRIP,LOCKOUT,,contacts open,jammed at the start [advice JAM_OR_BLOCKAGE]
+95,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,phase lost [advice JAM_OR_BLOCKAGE]
+95,0.2,IDLE,STARTING,,start requested,phase lost [advice JAM_OR_BLOCKAGE]
+95,0.22,,,,contacts closed,phase lost [advice JAM_OR_BLOCKAGE]
+95,2.4,STARTING,RUNNING,,,phase lost [advice JAM_OR_BLOCKAGE]
+95,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost [advice JAM_OR_BLOCKAGE]
+95,6.41,,,,contacts apart,phase lost [advice JAM_OR_BLOCKAGE]
+95,6.4122,,,,current stopped,phase lost [advice JAM_OR_BLOCKAGE]
+95,6.8,TRIP,LOCKOUT,,contacts open,phase lost [advice JAM_OR_BLOCKAGE]
+96,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,phase missing at the start [advice JAM_OR_BLOCKAGE]
+96,0.2,IDLE,STARTING,,start requested,phase missing at the start [advice JAM_OR_BLOCKAGE]
+96,0.22,,,,contacts closed,phase missing at the start [advice JAM_OR_BLOCKAGE]
+96,0.6,STARTING,TRIP,R1,a phase is lost,phase missing at the start [advice JAM_OR_BLOCKAGE]
+96,0.61,,,,contacts apart,phase missing at the start [advice JAM_OR_BLOCKAGE]
+96,0.6134,,,,current stopped,phase missing at the start [advice JAM_OR_BLOCKAGE]
+96,1.0,TRIP,LOCKOUT,,contacts open,phase missing at the start [advice JAM_OR_BLOCKAGE]
+97,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+97,0.2,IDLE,STARTING,,start requested,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+97,0.22,,,,contacts closed,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+97,2.4,STARTING,RUNNING,,,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+97,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+97,6.41,,,,contacts apart,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+97,6.4122,,,,current stopped,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+97,6.8,TRIP,LOCKOUT,,contacts open,phase lost after the voltage sensors [advice JAM_OR_BLOCKAGE]
+98,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,unbalance 6% [advice JAM_OR_BLOCKAGE]
+98,0.2,IDLE,STARTING,,start requested,unbalance 6% [advice JAM_OR_BLOCKAGE]
+98,0.22,,,,contacts closed,unbalance 6% [advice JAM_OR_BLOCKAGE]
+98,2.4,STARTING,RUNNING,,,unbalance 6% [advice JAM_OR_BLOCKAGE]
+98,3.4,RUNNING,TRIP,R1,voltages are unbalanced,unbalance 6% [advice JAM_OR_BLOCKAGE]
+98,3.41,,,,contacts apart,unbalance 6% [advice JAM_OR_BLOCKAGE]
+98,3.4184,,,,current stopped,unbalance 6% [advice JAM_OR_BLOCKAGE]
+98,3.8,TRIP,LOCKOUT,,contacts open,unbalance 6% [advice JAM_OR_BLOCKAGE]
+99,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,unbalance 3% [advice JAM_OR_BLOCKAGE]
+99,0.2,IDLE,STARTING,,start requested,unbalance 3% [advice JAM_OR_BLOCKAGE]
+99,0.22,,,,contacts closed,unbalance 3% [advice JAM_OR_BLOCKAGE]
+99,2.4,STARTING,RUNNING,,,unbalance 3% [advice JAM_OR_BLOCKAGE]
+100,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,harmonics at the EN 50160 limit [advice JAM_OR_BLOCKAGE]
+100,0.2,IDLE,STARTING,,start requested,harmonics at the EN 50160 limit [advice JAM_OR_BLOCKAGE]
+100,0.22,,,,contacts closed,harmonics at the EN 50160 limit [advice JAM_OR_BLOCKAGE]
+100,2.4,STARTING,RUNNING,,,harmonics at the EN 50160 limit [advice JAM_OR_BLOCKAGE]
+101,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,0.2,IDLE,STARTING,,start requested,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,0.22,,,,contacts closed,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,2.4,STARTING,RUNNING,,,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,8.0,RUNNING,TRIP,R1,voltage too low,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,8.01,,,,contacts apart,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,8.0182,,,,current stopped,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,8.4,TRIP,RETRY,,contacts open,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,16.0,RETRY,STARTING,,retry 1,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,16.02,,,,contacts closed,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+101,18.2,STARTING,RUNNING,,,voltage 70% for 5 s [advice JAM_OR_BLOCKAGE]
+102,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,voltage 125% [advice JAM_OR_BLOCKAGE]
+102,0.2,IDLE,STARTING,,start requested,voltage 125% [advice JAM_OR_BLOCKAGE]
+102,0.22,,,,contacts closed,voltage 125% [advice JAM_OR_BLOCKAGE]
+102,2.4,STARTING,RUNNING,,,voltage 125% [advice JAM_OR_BLOCKAGE]
+102,8.0,RUNNING,TRIP,R1,voltage too high,voltage 125% [advice JAM_OR_BLOCKAGE]
+102,8.01,,,,contacts apart,voltage 125% [advice JAM_OR_BLOCKAGE]
+102,8.0164,,,,current stopped,voltage 125% [advice JAM_OR_BLOCKAGE]
+102,8.4,TRIP,RETRY,,contacts open,voltage 125% [advice JAM_OR_BLOCKAGE]
+103,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,0.2,IDLE,STARTING,,start requested,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,0.22,,,,contacts closed,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,2.4,STARTING,RUNNING,,,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,6.01,,,,contacts apart,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,6.018,,,,current stopped,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,6.2,RUNNING,STARTING,,the contactor opened by itself,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,8.0,STARTING,TRIP,R1,voltage too low,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,8.2,TRIP,RETRY,,contacts open,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,14.0,RETRY,STARTING,,retry 1,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,14.02,,,,contacts closed,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+103,16.2,STARTING,RUNNING,,,supply gone for 3 s [advice JAM_OR_BLOCKAGE]
+104,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,0.2,IDLE,STARTING,,start requested,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,2.4,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,2.6,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,7.6,RETRY,STARTING,,retry 1,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,9.8,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,10.0,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,15.0,RETRY,STARTING,,retry 2,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,17.2,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+104,17.4,TRIP,LOCKOUT,,contacts open,"contactor needs 85%, supply 80% [advice JAM_OR_BLOCKAGE]"
+105,0.2,IDLE,IDLE,R5,advice: JAM_OR_BLOCKAGE 1.00,jam on a weak supply [advice JAM_OR_BLOCKAGE]
+105,0.2,IDLE,STARTING,,start requested,jam on a weak supply [advice JAM_OR_BLOCKAGE]
+105,0.22,,,,contacts closed,jam on a weak supply [advice JAM_OR_BLOCKAGE]
+105,2.4,STARTING,RUNNING,,,jam on a weak supply [advice JAM_OR_BLOCKAGE]
+105,8.0,RUNNING,TRIP,R1,voltage too low,jam on a weak supply [advice JAM_OR_BLOCKAGE]
+105,8.01,,,,contacts apart,jam on a weak supply [advice JAM_OR_BLOCKAGE]
+105,8.0166,,,,current stopped,jam on a weak supply [advice JAM_OR_BLOCKAGE]
+105,8.4,TRIP,LOCKOUT,,contacts open,jam on a weak supply [advice JAM_OR_BLOCKAGE]

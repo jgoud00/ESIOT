@@ -1,0 +1,501 @@
+check,case,quantity,change,limit,verdict
+against stand-alone OpenModelica,start and run,"I, % of rating, after the first second",0.007148016890100334,1.0,pass
+against stand-alone OpenModelica,start and run,"rpm, % of rating, after the first second",0.0001058945820283231,1.0,pass
+against stand-alone OpenModelica,start and run,"head, % of rating, after the first second",0.00018896391681266778,1.0,pass
+against stand-alone OpenModelica,start and run,"Q, % of rating, after the first second",0.00015513306281415376,1.0,pass
+against stand-alone OpenModelica,start and run,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,start and run,"peak after an event, %",0.00810401263025844,2.0,pass
+against sim/plant.py,start and run,"I, % of rating, after the first second",0.05391251647320836,1.0,pass
+against sim/plant.py,start and run,"rpm, % of rating, after the first second",0.00018110029663901138,1.0,pass
+against sim/plant.py,start and run,"head, % of rating, after the first second",0.0024881455685346054,1.0,pass
+against sim/plant.py,start and run,"Q, % of rating, after the first second",0.004186273421604862,1.0,pass
+against sim/plant.py,start and run,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,start and run,"peak after an event, %",0.0542337900247193,2.0,pass
+20 to 10 us steps,start and run,"I, % of rating, after the first second",0.005326733915380224,1.0,pass
+20 to 10 us steps,start and run,"rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,start and run,"head, % of rating, after the first second",0.0001390789271056292,1.0,pass
+20 to 10 us steps,start and run,"Q, % of rating, after the first second",0.00010894468573496852,1.0,pass
+20 to 10 us steps,start and run,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,start and run,"peak after an event, %",0.00611241604992516,2.0,pass
+energy,start and run,"unaccounted, % of input",0.005437456614823575,1.0,pass
+water,start and run,"energy unaccounted, % of work",2.687742644967312e-07,1.0,pass
+water,start and run,"sump volume, % of water pumped",4.501438604721732e-07,1.0,pass
+against stand-alone OpenModelica,"start and run, 80% voltage","I, % of rating, after the first second",0.005817154361800916,1.0,pass
+against stand-alone OpenModelica,"start and run, 80% voltage","rpm, % of rating, after the first second",0.00023053776583075323,1.0,pass
+against stand-alone OpenModelica,"start and run, 80% voltage","head, % of rating, after the first second",0.00040021950805169126,1.0,pass
+against stand-alone OpenModelica,"start and run, 80% voltage","Q, % of rating, after the first second",0.00039096007901662233,1.0,pass
+against stand-alone OpenModelica,"start and run, 80% voltage","starting peak, %",1.0780791902272086e-05,2.0,pass
+against stand-alone OpenModelica,"start and run, 80% voltage","peak after an event, %",0.006071967595756649,2.0,pass
+against sim/plant.py,"start and run, 80% voltage","I, % of rating, after the first second",0.05588149084938633,1.0,pass
+against sim/plant.py,"start and run, 80% voltage","rpm, % of rating, after the first second",0.00040192463782283275,1.0,pass
+against sim/plant.py,"start and run, 80% voltage","head, % of rating, after the first second",0.003802337568302505,1.0,pass
+against sim/plant.py,"start and run, 80% voltage","Q, % of rating, after the first second",0.005821887013231238,1.0,pass
+against sim/plant.py,"start and run, 80% voltage","starting peak, %",0.04058592592704846,2.0,pass
+against sim/plant.py,"start and run, 80% voltage","peak after an event, %",0.057947934913735843,2.0,pass
+20 to 10 us steps,"start and run, 80% voltage","I, % of rating, after the first second",0.004179052234043468,1.0,pass
+20 to 10 us steps,"start and run, 80% voltage","rpm, % of rating, after the first second",0.00016612865623881527,1.0,pass
+20 to 10 us steps,"start and run, 80% voltage","head, % of rating, after the first second",0.00028835522100223443,1.0,pass
+20 to 10 us steps,"start and run, 80% voltage","Q, % of rating, after the first second",0.0002852598063138127,1.0,pass
+20 to 10 us steps,"start and run, 80% voltage","starting peak, %",4.978667495374794e-05,2.0,pass
+20 to 10 us steps,"start and run, 80% voltage","peak after an event, %",0.004382478383707214,2.0,pass
+energy,"start and run, 80% voltage","unaccounted, % of input",0.0040006337095951075,1.0,pass
+water,"start and run, 80% voltage","energy unaccounted, % of work",2.9943004209021597e-07,1.0,pass
+water,"start and run, 80% voltage","sump volume, % of water pumped",5.741322446057467e-07,1.0,pass
+against stand-alone OpenModelica,"start and run, 115% voltage","I, % of rating, after the first second",0.006783015804000966,1.0,pass
+against stand-alone OpenModelica,"start and run, 115% voltage","rpm, % of rating, after the first second",4.30414191151644e-05,1.0,pass
+against stand-alone OpenModelica,"start and run, 115% voltage","head, % of rating, after the first second",0.00011062395525129887,1.0,pass
+against stand-alone OpenModelica,"start and run, 115% voltage","Q, % of rating, after the first second",5.810731839043607e-05,1.0,pass
+against stand-alone OpenModelica,"start and run, 115% voltage","starting peak, %",0.0001495531447129879,2.0,pass
+against stand-alone OpenModelica,"start and run, 115% voltage","peak after an event, %",0.0068564438755727266,2.0,pass
+against sim/plant.py,"start and run, 115% voltage","I, % of rating, after the first second",0.05888316306556835,1.0,pass
+against sim/plant.py,"start and run, 115% voltage","rpm, % of rating, after the first second",0.00010326377472163837,1.0,pass
+against sim/plant.py,"start and run, 115% voltage","head, % of rating, after the first second",0.0020165190144609824,1.0,pass
+against sim/plant.py,"start and run, 115% voltage","Q, % of rating, after the first second",0.003598136885708906,1.0,pass
+against sim/plant.py,"start and run, 115% voltage","starting peak, %",0.032647839050144886,2.0,pass
+against sim/plant.py,"start and run, 115% voltage","peak after an event, %",0.05962855090963342,2.0,pass
+20 to 10 us steps,"start and run, 115% voltage","I, % of rating, after the first second",0.004759622492107052,1.0,pass
+20 to 10 us steps,"start and run, 115% voltage","rpm, % of rating, after the first second",2.8472929647376015e-05,1.0,pass
+20 to 10 us steps,"start and run, 115% voltage","head, % of rating, after the first second",5.266205624820941e-05,1.0,pass
+20 to 10 us steps,"start and run, 115% voltage","Q, % of rating, after the first second",3.905913185538642e-05,1.0,pass
+20 to 10 us steps,"start and run, 115% voltage","starting peak, %",7.419873929193569e-05,2.0,pass
+20 to 10 us steps,"start and run, 115% voltage","peak after an event, %",0.004885174686993165,2.0,pass
+energy,"start and run, 115% voltage","unaccounted, % of input",0.007630452099614394,1.0,pass
+water,"start and run, 115% voltage","energy unaccounted, % of work",3.164079051142034e-07,1.0,pass
+water,"start and run, 115% voltage","sump volume, % of water pumped",3.399273522840897e-07,1.0,pass
+against stand-alone OpenModelica,45 Hz,"I, % of rating, after the first second",0.008123885073133167,1.0,pass
+against stand-alone OpenModelica,45 Hz,"rpm, % of rating, after the first second",4.9721845682832844e-05,1.0,pass
+against stand-alone OpenModelica,45 Hz,"head, % of rating, after the first second",8.00042100763676e-05,1.0,pass
+against stand-alone OpenModelica,45 Hz,"Q, % of rating, after the first second",7.694825535509153e-05,1.0,pass
+against stand-alone OpenModelica,45 Hz,"starting peak, %",5.1628923676781025e-05,2.0,pass
+against stand-alone OpenModelica,45 Hz,"peak after an event, %",0.008784315173519944,2.0,pass
+against sim/plant.py,45 Hz,"I, % of rating, after the first second",0.04557295969391217,1.0,pass
+against sim/plant.py,45 Hz,"rpm, % of rating, after the first second",0.00011017821421334921,1.0,pass
+against sim/plant.py,45 Hz,"head, % of rating, after the first second",0.0023735454701778735,1.0,pass
+against sim/plant.py,45 Hz,"Q, % of rating, after the first second",0.004816224852172961,1.0,pass
+against sim/plant.py,45 Hz,"starting peak, %",0.0189445484685607,2.0,pass
+against sim/plant.py,45 Hz,"peak after an event, %",0.04847626348476669,2.0,pass
+20 to 10 us steps,45 Hz,"I, % of rating, after the first second",0.005930591240213046,1.0,pass
+20 to 10 us steps,45 Hz,"rpm, % of rating, after the first second",3.8762661351311496e-05,1.0,pass
+20 to 10 us steps,45 Hz,"head, % of rating, after the first second",6.21342059048402e-05,1.0,pass
+20 to 10 us steps,45 Hz,"Q, % of rating, after the first second",8.000265321091622e-05,1.0,pass
+20 to 10 us steps,45 Hz,"starting peak, %",2.3217138222416726e-05,2.0,pass
+20 to 10 us steps,45 Hz,"peak after an event, %",0.006386871736901458,2.0,pass
+energy,45 Hz,"unaccounted, % of input",0.007096820603658377,1.0,pass
+water,45 Hz,"energy unaccounted, % of work",3.0676579786894726e-07,1.0,pass
+water,45 Hz,"sump volume, % of water pumped",5.023042790705293e-07,1.0,pass
+against stand-alone OpenModelica,52 Hz,"I, % of rating, after the first second",0.005545380429825054,1.0,pass
+against stand-alone OpenModelica,52 Hz,"rpm, % of rating, after the first second",9.609700803060871e-05,1.0,pass
+against stand-alone OpenModelica,52 Hz,"head, % of rating, after the first second",0.00016969281368517386,1.0,pass
+against stand-alone OpenModelica,52 Hz,"Q, % of rating, after the first second",0.00014295473440976517,1.0,pass
+against stand-alone OpenModelica,52 Hz,"starting peak, %",0.0002509565211319066,2.0,pass
+against stand-alone OpenModelica,52 Hz,"peak after an event, %",0.005835912771830478,2.0,pass
+against sim/plant.py,52 Hz,"I, % of rating, after the first second",0.0584760112743024,1.0,pass
+against sim/plant.py,52 Hz,"rpm, % of rating, after the first second",0.00018486001670617983,1.0,pass
+against sim/plant.py,52 Hz,"head, % of rating, after the first second",0.0032626500543386783,1.0,pass
+against sim/plant.py,52 Hz,"Q, % of rating, after the first second",0.0038966212316419537,1.0,pass
+against sim/plant.py,52 Hz,"starting peak, %",0.054449664723138565,2.0,pass
+against sim/plant.py,52 Hz,"peak after an event, %",0.05856110932125713,2.0,pass
+20 to 10 us steps,52 Hz,"I, % of rating, after the first second",0.003819657404681856,1.0,pass
+20 to 10 us steps,52 Hz,"rpm, % of rating, after the first second",6.462017913220515e-05,1.0,pass
+20 to 10 us steps,52 Hz,"head, % of rating, after the first second",0.00011448455809670577,1.0,pass
+20 to 10 us steps,52 Hz,"Q, % of rating, after the first second",9.220881112999753e-05,1.0,pass
+20 to 10 us steps,52 Hz,"starting peak, %",0.00019989170627297318,2.0,pass
+20 to 10 us steps,52 Hz,"peak after an event, %",0.004081896376595438,2.0,pass
+energy,52 Hz,"unaccounted, % of input",0.0051400698021298145,1.0,pass
+water,52 Hz,"energy unaccounted, % of work",2.4448806897004095e-07,1.0,pass
+water,52 Hz,"sump volume, % of water pumped",3.567443014364552e-07,1.0,pass
+against stand-alone OpenModelica,start against 15 m static head,"I, % of rating, after the first second",0.007181074346663841,1.0,pass
+against stand-alone OpenModelica,start against 15 m static head,"rpm, % of rating, after the first second",0.00010453200908661278,1.0,pass
+against stand-alone OpenModelica,start against 15 m static head,"head, % of rating, after the first second",0.00016019961914537362,1.0,pass
+against stand-alone OpenModelica,start against 15 m static head,"Q, % of rating, after the first second",0.00021965764151824865,1.0,pass
+against stand-alone OpenModelica,start against 15 m static head,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,start against 15 m static head,"peak after an event, %",0.008094693345806186,2.0,pass
+against sim/plant.py,start against 15 m static head,"I, % of rating, after the first second",0.05447038054203473,1.0,pass
+against sim/plant.py,start against 15 m static head,"rpm, % of rating, after the first second",0.00023088341515239305,1.0,pass
+against sim/plant.py,start against 15 m static head,"head, % of rating, after the first second",0.0046090948926860165,1.0,pass
+against sim/plant.py,start against 15 m static head,"Q, % of rating, after the first second",0.008263600999953269,1.0,pass
+against sim/plant.py,start against 15 m static head,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,start against 15 m static head,"peak after an event, %",0.05409634297097666,2.0,pass
+20 to 10 us steps,start against 15 m static head,"I, % of rating, after the first second",0.005335337543213071,1.0,pass
+20 to 10 us steps,start against 15 m static head,"rpm, % of rating, after the first second",7.496221184643721e-05,1.0,pass
+20 to 10 us steps,start against 15 m static head,"head, % of rating, after the first second",0.00011356854481903156,1.0,pass
+20 to 10 us steps,start against 15 m static head,"Q, % of rating, after the first second",0.00016985223326552537,1.0,pass
+20 to 10 us steps,start against 15 m static head,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,start against 15 m static head,"peak after an event, %",0.0060919124321800276,2.0,pass
+energy,start against 15 m static head,"unaccounted, % of input",0.005476976254119698,1.0,pass
+water,start against 15 m static head,"energy unaccounted, % of work",2.2430446199164463e-07,1.0,pass
+water,start against 15 m static head,"sump volume, % of water pumped",4.517882120054043e-07,1.0,pass
+against stand-alone OpenModelica,dry start,"I, % of rating, after the first second",0.00742012002639533,1.0,pass
+against stand-alone OpenModelica,dry start,"rpm, % of rating, after the first second",7.1645652904658944e-06,1.0,pass
+against stand-alone OpenModelica,dry start,"head, % of rating, after the first second",1.1217494306297497e-235,1.0,pass
+against stand-alone OpenModelica,dry start,"Q, % of rating, after the first second",0.0,1.0,pass
+against stand-alone OpenModelica,dry start,"starting peak, %",0.0001496873715417122,2.0,pass
+against stand-alone OpenModelica,dry start,"peak after an event, %",0.011549034649016155,2.0,pass
+against sim/plant.py,dry start,"I, % of rating, after the first second",0.0400617312802591,1.0,pass
+against sim/plant.py,dry start,"rpm, % of rating, after the first second",1.8554257763000728e-05,1.0,pass
+against sim/plant.py,dry start,"head, % of rating, after the first second",1.1217494306297497e-235,1.0,pass
+against sim/plant.py,dry start,"Q, % of rating, after the first second",0.0,1.0,pass
+against sim/plant.py,dry start,"starting peak, %",0.03592904080811337,2.0,pass
+against sim/plant.py,dry start,"peak after an event, %",0.05986265727140887,2.0,pass
+20 to 10 us steps,dry start,"I, % of rating, after the first second",0.005027736402001587,1.0,pass
+20 to 10 us steps,dry start,"rpm, % of rating, after the first second",8.725188528277894e-06,1.0,pass
+20 to 10 us steps,dry start,"head, % of rating, after the first second",4.2588536268237893e-234,1.0,pass
+20 to 10 us steps,dry start,"Q, % of rating, after the first second",0.0,1.0,pass
+20 to 10 us steps,dry start,"starting peak, %",9.480816617613088e-05,2.0,pass
+20 to 10 us steps,dry start,"peak after an event, %",0.007926719347915183,2.0,pass
+energy,dry start,"unaccounted, % of input",0.01159843062911689,1.0,pass
+against stand-alone OpenModelica,dip to 70%,"I, % of rating, after the first second",0.007377517738738524,1.0,pass
+against stand-alone OpenModelica,dip to 70%,"rpm, % of rating, after the first second",0.00031972884060702076,1.0,pass
+against stand-alone OpenModelica,dip to 70%,"head, % of rating, after the first second",0.0006387555320088723,1.0,pass
+against stand-alone OpenModelica,dip to 70%,"Q, % of rating, after the first second",0.0003400228945338313,1.0,pass
+against stand-alone OpenModelica,dip to 70%,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,dip to 70%,"peak after an event, %",0.0031352998804399517,2.0,pass
+against sim/plant.py,dip to 70%,"I, % of rating, after the first second",0.05750441808639391,1.0,pass
+against sim/plant.py,dip to 70%,"rpm, % of rating, after the first second",0.001752652793568594,1.0,pass
+against sim/plant.py,dip to 70%,"head, % of rating, after the first second",0.007707027199799654,1.0,pass
+against sim/plant.py,dip to 70%,"Q, % of rating, after the first second",0.004588618674574718,1.0,pass
+against sim/plant.py,dip to 70%,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,dip to 70%,"peak after an event, %",0.06904378004403375,2.0,pass
+20 to 10 us steps,dip to 70%,"I, % of rating, after the first second",0.005408001698830815,1.0,pass
+20 to 10 us steps,dip to 70%,"rpm, % of rating, after the first second",0.00021839370207277984,1.0,pass
+20 to 10 us steps,dip to 70%,"head, % of rating, after the first second",0.0004343268050917004,1.0,pass
+20 to 10 us steps,dip to 70%,"Q, % of rating, after the first second",0.00023343896517265725,1.0,pass
+20 to 10 us steps,dip to 70%,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,dip to 70%,"peak after an event, %",0.002597693054271308,2.0,pass
+energy,dip to 70%,"unaccounted, % of input",0.005584187020117379,1.0,pass
+water,dip to 70%,"energy unaccounted, % of work",2.4492433210532986e-07,1.0,pass
+water,dip to 70%,"sump volume, % of water pumped",4.494116079378521e-07,1.0,pass
+against stand-alone OpenModelica,"dip to 30%, contactor re-closes","I, % of rating, after the first second",0.007397927110418737,1.0,pass
+against stand-alone OpenModelica,"dip to 30%, contactor re-closes","rpm, % of rating, after the first second",0.0001058945820283231,1.0,pass
+against stand-alone OpenModelica,"dip to 30%, contactor re-closes","head, % of rating, after the first second",0.00020407137506595063,1.0,pass
+against stand-alone OpenModelica,"dip to 30%, contactor re-closes","Q, % of rating, after the first second",0.00015513306281415376,1.0,pass
+against stand-alone OpenModelica,"dip to 30%, contactor re-closes","starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,"dip to 30%, contactor re-closes","peak after an event, %",0.0031961982391896086,2.0,pass
+against sim/plant.py,"dip to 30%, contactor re-closes","I, % of rating, after the first second",0.09308430318085635,1.0,pass
+against sim/plant.py,"dip to 30%, contactor re-closes","rpm, % of rating, after the first second",0.0740557955768885,1.0,pass
+against sim/plant.py,"dip to 30%, contactor re-closes","head, % of rating, after the first second",0.0963768502750284,1.0,pass
+against sim/plant.py,"dip to 30%, contactor re-closes","Q, % of rating, after the first second",0.09254259159624212,1.0,pass
+against sim/plant.py,"dip to 30%, contactor re-closes","starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,"dip to 30%, contactor re-closes","peak after an event, %",0.15152131388023218,2.0,pass
+20 to 10 us steps,"dip to 30%, contactor re-closes","I, % of rating, after the first second",0.005451149446790398,1.0,pass
+20 to 10 us steps,"dip to 30%, contactor re-closes","rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,"dip to 30%, contactor re-closes","head, % of rating, after the first second",0.00017707397290678273,1.0,pass
+20 to 10 us steps,"dip to 30%, contactor re-closes","Q, % of rating, after the first second",0.0001094223973723274,1.0,pass
+20 to 10 us steps,"dip to 30%, contactor re-closes","starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,"dip to 30%, contactor re-closes","peak after an event, %",0.0013106354444673825,2.0,pass
+energy,"dip to 30%, contactor re-closes","unaccounted, % of input",0.004071934593253279,1.0,pass
+water,"dip to 30%, contactor re-closes","energy unaccounted, % of work",2.5638849320746523e-07,1.0,pass
+water,"dip to 30%, contactor re-closes","sump volume, % of water pumped",3.0293823540122806e-07,1.0,pass
+against stand-alone OpenModelica,outlet valve 30% closed,"I, % of rating, after the first second",0.007504267239048931,1.0,pass
+against stand-alone OpenModelica,outlet valve 30% closed,"rpm, % of rating, after the first second",0.00012740718665523235,1.0,pass
+against stand-alone OpenModelica,outlet valve 30% closed,"head, % of rating, after the first second",0.0011679794656060949,1.0,pass
+against stand-alone OpenModelica,outlet valve 30% closed,"Q, % of rating, after the first second",0.001765866145187071,1.0,pass
+against stand-alone OpenModelica,outlet valve 30% closed,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,outlet valve 30% closed,"peak after an event, %",0.00807190672835358,2.0,pass
+against sim/plant.py,outlet valve 30% closed,"I, % of rating, after the first second",0.05391251647320836,1.0,pass
+against sim/plant.py,outlet valve 30% closed,"rpm, % of rating, after the first second",0.00018110029663901138,1.0,pass
+against sim/plant.py,outlet valve 30% closed,"head, % of rating, after the first second",0.0024881455685346054,1.0,pass
+against sim/plant.py,outlet valve 30% closed,"Q, % of rating, after the first second",0.004186273421604862,1.0,pass
+against sim/plant.py,outlet valve 30% closed,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,outlet valve 30% closed,"peak after an event, %",0.05438571484197484,2.0,pass
+20 to 10 us steps,outlet valve 30% closed,"I, % of rating, after the first second",0.005378365837483083,1.0,pass
+20 to 10 us steps,outlet valve 30% closed,"rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,outlet valve 30% closed,"head, % of rating, after the first second",0.0001769692213287044,1.0,pass
+20 to 10 us steps,outlet valve 30% closed,"Q, % of rating, after the first second",0.0001067679026505175,1.0,pass
+20 to 10 us steps,outlet valve 30% closed,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,outlet valve 30% closed,"peak after an event, %",0.006066649292819152,2.0,pass
+energy,outlet valve 30% closed,"unaccounted, % of input",0.005484970532853534,1.0,pass
+water,outlet valve 30% closed,"energy unaccounted, % of work",0.00035302769932529424,1.0,pass
+water,outlet valve 30% closed,"sump volume, % of water pumped",4.133985083301475e-07,1.0,pass
+against stand-alone OpenModelica,outlet valve 60% closed,"I, % of rating, after the first second",0.008669723163506098,1.0,pass
+against stand-alone OpenModelica,outlet valve 60% closed,"rpm, % of rating, after the first second",0.00019576076314918063,1.0,pass
+against stand-alone OpenModelica,outlet valve 60% closed,"head, % of rating, after the first second",0.0042898522017083,1.0,pass
+against stand-alone OpenModelica,outlet valve 60% closed,"Q, % of rating, after the first second",0.007879518715564396,1.0,pass
+against stand-alone OpenModelica,outlet valve 60% closed,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,outlet valve 60% closed,"peak after an event, %",0.008048601175072116,2.0,pass
+against sim/plant.py,outlet valve 60% closed,"I, % of rating, after the first second",0.05391251647320836,1.0,pass
+against sim/plant.py,outlet valve 60% closed,"rpm, % of rating, after the first second",0.00018110029663901138,1.0,pass
+against sim/plant.py,outlet valve 60% closed,"head, % of rating, after the first second",0.0088537960033932,1.0,pass
+against sim/plant.py,outlet valve 60% closed,"Q, % of rating, after the first second",0.01751875139920382,1.0,pass
+against sim/plant.py,outlet valve 60% closed,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,outlet valve 60% closed,"peak after an event, %",0.05453267027255673,2.0,pass
+20 to 10 us steps,outlet valve 60% closed,"I, % of rating, after the first second",0.005537459409649681,1.0,pass
+20 to 10 us steps,outlet valve 60% closed,"rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,outlet valve 60% closed,"head, % of rating, after the first second",0.0003079009377984221,1.0,pass
+20 to 10 us steps,outlet valve 60% closed,"Q, % of rating, after the first second",0.0002381595592927018,1.0,pass
+20 to 10 us steps,outlet valve 60% closed,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,outlet valve 60% closed,"peak after an event, %",0.0060593930545944285,2.0,pass
+energy,outlet valve 60% closed,"unaccounted, % of input",0.005644986186964986,1.0,pass
+water,outlet valve 60% closed,"energy unaccounted, % of work",0.001752844660589031,1.0,pass
+water,outlet valve 60% closed,"sump volume, % of water pumped",2.672485296008454e-07,1.0,pass
+against stand-alone OpenModelica,outlet shut,"I, % of rating, after the first second",0.01909001188125953,1.0,pass
+against stand-alone OpenModelica,outlet shut,"rpm, % of rating, after the first second",0.0008959747860428941,1.0,pass
+against stand-alone OpenModelica,outlet shut,"head, % of rating, after the first second",0.01459104258454147,1.0,pass
+against stand-alone OpenModelica,outlet shut,"Q, % of rating, after the first second",0.05194900354616531,1.0,pass
+against stand-alone OpenModelica,outlet shut,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,outlet shut,"peak after an event, %",0.008056006853484707,2.0,pass
+against sim/plant.py,outlet shut,"I, % of rating, after the first second",0.05391251647320836,1.0,pass
+against sim/plant.py,outlet shut,"rpm, % of rating, after the first second",0.002159090471838587,1.0,pass
+against sim/plant.py,outlet shut,"head, % of rating, after the first second",0.03377634052114331,1.0,pass
+against sim/plant.py,outlet shut,"Q, % of rating, after the first second",0.12212668827439188,1.0,pass
+against sim/plant.py,outlet shut,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,outlet shut,"peak after an event, %",0.05444182024869918,2.0,pass
+20 to 10 us steps,outlet shut,"I, % of rating, after the first second",0.005402726525099874,1.0,pass
+20 to 10 us steps,outlet shut,"rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,outlet shut,"head, % of rating, after the first second",0.0005050424752681693,1.0,pass
+20 to 10 us steps,outlet shut,"Q, % of rating, after the first second",0.0013845813770672066,1.0,pass
+20 to 10 us steps,outlet shut,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,outlet shut,"peak after an event, %",0.0060564596381894355,2.0,pass
+energy,outlet shut,"unaccounted, % of input",0.007292290378604998,1.0,pass
+water,outlet shut,"energy unaccounted, % of work",0.2444011449053828,1.0,pass
+water,outlet shut,"sump volume, % of water pumped",0.00013731818732397362,1.0,pass
+against stand-alone OpenModelica,suction 80% closed,"I, % of rating, after the first second",0.020359253829138384,1.0,pass
+against stand-alone OpenModelica,suction 80% closed,"rpm, % of rating, after the first second",0.0004326679026987755,1.0,pass
+against stand-alone OpenModelica,suction 80% closed,"head, % of rating, after the first second",0.06806650432030636,1.0,pass
+against stand-alone OpenModelica,suction 80% closed,"Q, % of rating, after the first second",0.02385505124207536,1.0,pass
+against stand-alone OpenModelica,suction 80% closed,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,suction 80% closed,"peak after an event, %",0.00807016750191592,2.0,pass
+against sim/plant.py,suction 80% closed,"I, % of rating, after the first second",0.05657827948237362,1.0,pass
+against sim/plant.py,suction 80% closed,"rpm, % of rating, after the first second",0.002014854121327893,1.0,pass
+against sim/plant.py,suction 80% closed,"head, % of rating, after the first second",0.18276949901598272,1.0,pass
+against sim/plant.py,suction 80% closed,"Q, % of rating, after the first second",0.05198702483465922,1.0,pass
+against sim/plant.py,suction 80% closed,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,suction 80% closed,"peak after an event, %",0.05448517052370326,2.0,pass
+20 to 10 us steps,suction 80% closed,"I, % of rating, after the first second",0.006296181841597075,1.0,pass
+20 to 10 us steps,suction 80% closed,"rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,suction 80% closed,"head, % of rating, after the first second",0.003056113081115086,1.0,pass
+20 to 10 us steps,suction 80% closed,"Q, % of rating, after the first second",0.001110485714330404,1.0,pass
+20 to 10 us steps,suction 80% closed,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,suction 80% closed,"peak after an event, %",0.006066867460908679,2.0,pass
+energy,suction 80% closed,"unaccounted, % of input",0.00837331448169433,1.0,pass
+water,suction 80% closed,"energy unaccounted, % of work",0.0017499290981801475,1.0,pass
+water,suction 80% closed,"sump volume, % of water pumped",2.1390991713068832e-07,1.0,pass
+against stand-alone OpenModelica,suction shut,"I, % of rating, after the first second",0.023427113442534175,1.0,pass
+against stand-alone OpenModelica,suction shut,"rpm, % of rating, after the first second",0.0011191864906510906,1.0,pass
+against stand-alone OpenModelica,suction shut,"head, % of rating, after the first second",0.11049628579407766,1.0,pass
+against stand-alone OpenModelica,suction shut,"Q, % of rating, after the first second",0.0526697440423618,1.0,pass
+against stand-alone OpenModelica,suction shut,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,suction shut,"peak after an event, %",0.008044859977332593,2.0,pass
+against sim/plant.py,suction shut,"I, % of rating, after the first second",0.05391251647320836,1.0,pass
+against sim/plant.py,suction shut,"rpm, % of rating, after the first second",0.0007898052654127241,1.0,pass
+against sim/plant.py,suction shut,"head, % of rating, after the first second",0.3821025520161214,1.0,pass
+against sim/plant.py,suction shut,"Q, % of rating, after the first second",0.12469438117564853,1.0,pass
+against sim/plant.py,suction shut,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,suction shut,"peak after an event, %",0.05427518329310098,2.0,pass
+20 to 10 us steps,suction shut,"I, % of rating, after the first second",0.0062402066959447,1.0,pass
+20 to 10 us steps,suction shut,"rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,suction shut,"head, % of rating, after the first second",0.0005119020449981804,1.0,pass
+20 to 10 us steps,suction shut,"Q, % of rating, after the first second",0.001261049655497004,1.0,pass
+20 to 10 us steps,suction shut,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,suction shut,"peak after an event, %",0.006062041931068286,2.0,pass
+energy,suction shut,"unaccounted, % of input",0.009844349703750916,1.0,pass
+water,suction shut,"energy unaccounted, % of work",0.490608418175697,1.0,pass
+water,suction shut,"sump volume, % of water pumped",0.00023656077214665122,1.0,pass
+against stand-alone OpenModelica,water lost,"I, % of rating, after the first second",0.00831532614408363,1.0,pass
+against stand-alone OpenModelica,water lost,"rpm, % of rating, after the first second",0.00013807457080788324,1.0,pass
+against stand-alone OpenModelica,water lost,"head, % of rating, after the first second",0.003373977567143527,1.0,pass
+against stand-alone OpenModelica,water lost,"Q, % of rating, after the first second",0.0016432549032667036,1.0,pass
+against stand-alone OpenModelica,water lost,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,water lost,"peak after an event, %",0.007690567961021379,2.0,pass
+against sim/plant.py,water lost,"I, % of rating, after the first second",0.05391251647320836,1.0,pass
+against sim/plant.py,water lost,"rpm, % of rating, after the first second",0.0013723621549270946,1.0,pass
+against sim/plant.py,water lost,"head, % of rating, after the first second",0.06200099153933536,1.0,pass
+against sim/plant.py,water lost,"Q, % of rating, after the first second",0.05868028038426587,1.0,pass
+against sim/plant.py,water lost,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,water lost,"peak after an event, %",0.032058390969035254,2.0,pass
+20 to 10 us steps,water lost,"I, % of rating, after the first second",0.005679112397166335,1.0,pass
+20 to 10 us steps,water lost,"rpm, % of rating, after the first second",8.918376232909865e-05,1.0,pass
+20 to 10 us steps,water lost,"head, % of rating, after the first second",0.001622402299297221,1.0,pass
+20 to 10 us steps,water lost,"Q, % of rating, after the first second",0.0007769374548729502,1.0,pass
+20 to 10 us steps,water lost,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,water lost,"peak after an event, %",0.005684379178483499,2.0,pass
+energy,water lost,"unaccounted, % of input",0.008259252737641231,1.0,pass
+water,water lost,"energy unaccounted, % of work",7.983009574219375e-06,1.0,pass
+water,water lost,"sump volume, % of water pumped",3.406026528617153e-07,1.0,pass
+against stand-alone OpenModelica,water lost and back,"I, % of rating, after the first second",0.00831532614408363,1.0,pass
+against stand-alone OpenModelica,water lost and back,"rpm, % of rating, after the first second",0.00013807457080788324,1.0,pass
+against stand-alone OpenModelica,water lost and back,"head, % of rating, after the first second",0.003373977567143527,1.0,pass
+against stand-alone OpenModelica,water lost and back,"Q, % of rating, after the first second",0.0020671020782477476,1.0,pass
+against stand-alone OpenModelica,water lost and back,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,water lost and back,"peak after an event, %",0.008037368244603552,2.0,pass
+against sim/plant.py,water lost and back,"I, % of rating, after the first second",0.0628561380942798,1.0,pass
+against sim/plant.py,water lost and back,"rpm, % of rating, after the first second",0.0013723621549270946,1.0,pass
+against sim/plant.py,water lost and back,"head, % of rating, after the first second",0.06200099153933536,1.0,pass
+against sim/plant.py,water lost and back,"Q, % of rating, after the first second",0.05868028038426587,1.0,pass
+against sim/plant.py,water lost and back,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,water lost and back,"peak after an event, %",0.05414937587334538,2.0,pass
+20 to 10 us steps,water lost and back,"I, % of rating, after the first second",0.005679112397166335,1.0,pass
+20 to 10 us steps,water lost and back,"rpm, % of rating, after the first second",8.918376232909865e-05,1.0,pass
+20 to 10 us steps,water lost and back,"head, % of rating, after the first second",0.001622402299297221,1.0,pass
+20 to 10 us steps,water lost and back,"Q, % of rating, after the first second",0.0011890522314293623,1.0,pass
+20 to 10 us steps,water lost and back,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,water lost and back,"peak after an event, %",0.006051365136702086,2.0,pass
+energy,water lost and back,"unaccounted, % of input",0.006108945626040743,1.0,pass
+water,water lost and back,"energy unaccounted, % of work",9.930033933705062e-07,1.0,pass
+water,water lost and back,"sump volume, % of water pumped",5.984653706212891e-07,1.0,pass
+against stand-alone OpenModelica,phase lost,"I, % of rating, after the first second",0.007148016890100334,1.0,pass
+against stand-alone OpenModelica,phase lost,"rpm, % of rating, after the first second",0.00028326562479096223,1.0,pass
+against stand-alone OpenModelica,phase lost,"head, % of rating, after the first second",0.0005496121181636227,1.0,pass
+against stand-alone OpenModelica,phase lost,"Q, % of rating, after the first second",0.0004182702611501554,1.0,pass
+against stand-alone OpenModelica,phase lost,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,phase lost,"peak after an event, %",0.002829688439194779,2.0,pass
+against sim/plant.py,phase lost,"I, % of rating, after the first second",0.9426064586309088,1.0,pass
+against sim/plant.py,phase lost,"rpm, % of rating, after the first second",0.02928906614351945,1.0,pass
+against sim/plant.py,phase lost,"head, % of rating, after the first second",0.05701959214461283,1.0,pass
+against sim/plant.py,phase lost,"Q, % of rating, after the first second",0.04342564547823713,1.0,pass
+against sim/plant.py,phase lost,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,phase lost,"peak after an event, %",0.9481744273974428,2.0,pass
+20 to 10 us steps,phase lost,"I, % of rating, after the first second",0.005326733915380224,1.0,pass
+20 to 10 us steps,phase lost,"rpm, % of rating, after the first second",0.00021161058833152717,1.0,pass
+20 to 10 us steps,phase lost,"head, % of rating, after the first second",0.00041559544074232235,1.0,pass
+20 to 10 us steps,phase lost,"Q, % of rating, after the first second",0.0003130844437085519,1.0,pass
+20 to 10 us steps,phase lost,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,phase lost,"peak after an event, %",0.0020980482854390664,2.0,pass
+energy,phase lost,"unaccounted, % of input",0.005468101436024054,1.0,pass
+water,phase lost,"energy unaccounted, % of work",2.768608435273093e-06,1.0,pass
+water,phase lost,"sump volume, % of water pumped",4.1832942285876725e-07,1.0,pass
+against stand-alone OpenModelica,phase lost and back,"I, % of rating, after the first second",0.009217157338504043,1.0,pass
+against stand-alone OpenModelica,phase lost and back,"rpm, % of rating, after the first second",0.00028326562479096223,1.0,pass
+against stand-alone OpenModelica,phase lost and back,"head, % of rating, after the first second",0.0005496121181636227,1.0,pass
+against stand-alone OpenModelica,phase lost and back,"Q, % of rating, after the first second",0.00036940299014531774,1.0,pass
+against stand-alone OpenModelica,phase lost and back,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,phase lost and back,"peak after an event, %",0.014930283736334505,2.0,pass
+against sim/plant.py,phase lost and back,"I, % of rating, after the first second",0.9426064586309088,1.0,pass
+against sim/plant.py,phase lost and back,"rpm, % of rating, after the first second",0.029031655681482617,1.0,pass
+against sim/plant.py,phase lost and back,"head, % of rating, after the first second",0.05701959214461283,1.0,pass
+against sim/plant.py,phase lost and back,"Q, % of rating, after the first second",0.03798482102735079,1.0,pass
+against sim/plant.py,phase lost and back,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,phase lost and back,"peak after an event, %",0.9400995188055008,2.0,pass
+20 to 10 us steps,phase lost and back,"I, % of rating, after the first second",0.006081253188255126,1.0,pass
+20 to 10 us steps,phase lost and back,"rpm, % of rating, after the first second",0.00021161058833152717,1.0,pass
+20 to 10 us steps,phase lost and back,"head, % of rating, after the first second",0.00041559544074232235,1.0,pass
+20 to 10 us steps,phase lost and back,"Q, % of rating, after the first second",0.00027832879245200576,1.0,pass
+20 to 10 us steps,phase lost and back,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,phase lost and back,"peak after an event, %",0.00655702744599294,2.0,pass
+energy,phase lost and back,"unaccounted, % of input",0.005500117442621167,1.0,pass
+water,phase lost and back,"energy unaccounted, % of work",8.742921747910194e-07,1.0,pass
+water,phase lost and back,"sump volume, % of water pumped",4.4811401511418275e-07,1.0,pass
+against stand-alone OpenModelica,phase missing at start,"I, % of rating, after the first second",0.0007457551682038883,1.0,pass
+against stand-alone OpenModelica,phase missing at start,"rpm, % of rating, after the first second",2.988070440534616e-08,1.0,pass
+against stand-alone OpenModelica,phase missing at start,"head, % of rating, after the first second",0.0,1.0,pass
+against stand-alone OpenModelica,phase missing at start,"Q, % of rating, after the first second",0.0,1.0,pass
+against stand-alone OpenModelica,phase missing at start,"starting peak, %",3.314180755317183e-05,2.0,pass
+against stand-alone OpenModelica,phase missing at start,"peak after an event, %",0.00022662845324220737,2.0,pass
+against sim/plant.py,phase missing at start,"I, % of rating, after the first second",0.14110446651261613,1.0,pass
+against sim/plant.py,phase missing at start,"rpm, % of rating, after the first second",0.0003024823245929978,1.0,pass
+against sim/plant.py,phase missing at start,"head, % of rating, after the first second",0.0,1.0,pass
+against sim/plant.py,phase missing at start,"Q, % of rating, after the first second",0.0,1.0,pass
+against sim/plant.py,phase missing at start,"starting peak, %",0.03479736147963949,2.0,pass
+against sim/plant.py,phase missing at start,"peak after an event, %",0.06837469499630204,2.0,pass
+20 to 10 us steps,phase missing at start,"I, % of rating, after the first second",0.00039681015034364936,1.0,pass
+20 to 10 us steps,phase missing at start,"rpm, % of rating, after the first second",6.193788643489716e-10,1.0,pass
+20 to 10 us steps,phase missing at start,"head, % of rating, after the first second",0.0,1.0,pass
+20 to 10 us steps,phase missing at start,"Q, % of rating, after the first second",0.0,1.0,pass
+20 to 10 us steps,phase missing at start,"starting peak, %",3.358905607110364e-05,2.0,pass
+20 to 10 us steps,phase missing at start,"peak after an event, %",0.00011063439343790892,2.0,pass
+energy,phase missing at start,"unaccounted, % of input",0.009290596985448799,1.0,pass
+against stand-alone OpenModelica,unbalance 3%,"I, % of rating, after the first second",0.007197139138935803,1.0,pass
+against stand-alone OpenModelica,unbalance 3%,"rpm, % of rating, after the first second",0.00010549889318632456,1.0,pass
+against stand-alone OpenModelica,unbalance 3%,"head, % of rating, after the first second",0.0001838264774818299,1.0,pass
+against stand-alone OpenModelica,unbalance 3%,"Q, % of rating, after the first second",0.00015399899450585508,1.0,pass
+against stand-alone OpenModelica,unbalance 3%,"starting peak, %",0.0001686163138787709,2.0,pass
+against stand-alone OpenModelica,unbalance 3%,"peak after an event, %",0.007057391475716316,2.0,pass
+against sim/plant.py,unbalance 3%,"I, % of rating, after the first second",0.054212454051710254,1.0,pass
+against sim/plant.py,unbalance 3%,"rpm, % of rating, after the first second",0.00018299117477752212,1.0,pass
+against sim/plant.py,unbalance 3%,"head, % of rating, after the first second",0.0024882268250649986,1.0,pass
+against sim/plant.py,unbalance 3%,"Q, % of rating, after the first second",0.004177966752384539,1.0,pass
+against sim/plant.py,unbalance 3%,"starting peak, %",0.05594777301201887,2.0,pass
+against sim/plant.py,unbalance 3%,"peak after an event, %",0.03257326490585238,2.0,pass
+20 to 10 us steps,unbalance 3%,"I, % of rating, after the first second",0.005186488893906645,1.0,pass
+20 to 10 us steps,unbalance 3%,"rpm, % of rating, after the first second",7.473756568288081e-05,1.0,pass
+20 to 10 us steps,unbalance 3%,"head, % of rating, after the first second",0.00013017105274570895,1.0,pass
+20 to 10 us steps,unbalance 3%,"Q, % of rating, after the first second",0.00010859161822433332,1.0,pass
+20 to 10 us steps,unbalance 3%,"starting peak, %",0.00010837339345563129,2.0,pass
+20 to 10 us steps,unbalance 3%,"peak after an event, %",0.005082202482602702,2.0,pass
+energy,unbalance 3%,"unaccounted, % of input",0.005463299163929106,1.0,pass
+water,unbalance 3%,"energy unaccounted, % of work",2.505271219094473e-07,1.0,pass
+water,unbalance 3%,"sump volume, % of water pumped",4.58556979434329e-07,1.0,pass
+against stand-alone OpenModelica,harmonics,"I, % of rating, after the first second",0.005443042608650835,1.0,pass
+against stand-alone OpenModelica,harmonics,"rpm, % of rating, after the first second",9.181675969902526e-05,1.0,pass
+against stand-alone OpenModelica,harmonics,"head, % of rating, after the first second",0.00022084026392121814,1.0,pass
+against stand-alone OpenModelica,harmonics,"Q, % of rating, after the first second",0.00012700765518047774,1.0,pass
+against stand-alone OpenModelica,harmonics,"starting peak, %",0.0002564442367337079,2.0,pass
+against stand-alone OpenModelica,harmonics,"peak after an event, %",0.003921926006493798,2.0,pass
+against sim/plant.py,harmonics,"I, % of rating, after the first second",0.06289565710117664,1.0,pass
+against sim/plant.py,harmonics,"rpm, % of rating, after the first second",0.00016573977737952475,1.0,pass
+against sim/plant.py,harmonics,"head, % of rating, after the first second",0.0024584166098549076,1.0,pass
+against sim/plant.py,harmonics,"Q, % of rating, after the first second",0.004204410349283687,1.0,pass
+against sim/plant.py,harmonics,"starting peak, %",0.052588651085188676,2.0,pass
+against sim/plant.py,harmonics,"peak after an event, %",0.1808044399451645,2.0,pass
+20 to 10 us steps,harmonics,"I, % of rating, after the first second",0.00374282763278589,1.0,pass
+20 to 10 us steps,harmonics,"rpm, % of rating, after the first second",5.7928142064940464e-05,1.0,pass
+20 to 10 us steps,harmonics,"head, % of rating, after the first second",0.000105679186560792,1.0,pass
+20 to 10 us steps,harmonics,"Q, % of rating, after the first second",8.234421009471286e-05,1.0,pass
+20 to 10 us steps,harmonics,"starting peak, %",0.00031853291478432875,2.0,pass
+20 to 10 us steps,harmonics,"peak after an event, %",0.002760470555608561,2.0,pass
+energy,harmonics,"unaccounted, % of input",0.005585450408845565,1.0,pass
+water,harmonics,"energy unaccounted, % of work",1.1775175249768676e-06,1.0,pass
+water,harmonics,"sump volume, % of water pumped",3.517655070543566e-07,1.0,pass
+against stand-alone OpenModelica,jammed,"I, % of rating, after the first second",0.23346756130283153,1.0,pass
+against stand-alone OpenModelica,jammed,"rpm, % of rating, after the first second",0.03643774030757836,1.0,pass
+against stand-alone OpenModelica,jammed,"head, % of rating, after the first second",0.037285479798399024,1.0,pass
+against stand-alone OpenModelica,jammed,"Q, % of rating, after the first second",0.023315275341559527,1.0,pass
+against stand-alone OpenModelica,jammed,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,jammed,"peak after an event, %",0.006836854641573642,2.0,pass
+against sim/plant.py,jammed,"I, % of rating, after the first second",0.26468734083842815,1.0,pass
+against sim/plant.py,jammed,"rpm, % of rating, after the first second",0.0228712615078656,1.0,pass
+against sim/plant.py,jammed,"head, % of rating, after the first second",0.05945598541960351,1.0,pass
+against sim/plant.py,jammed,"Q, % of rating, after the first second",0.06773442558051102,1.0,pass
+against sim/plant.py,jammed,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,jammed,"peak after an event, %",0.05282214952993812,2.0,pass
+20 to 10 us steps,jammed,"I, % of rating, after the first second",0.009126124333116254,1.0,pass
+20 to 10 us steps,jammed,"rpm, % of rating, after the first second",0.0014676138039268654,1.0,pass
+20 to 10 us steps,jammed,"head, % of rating, after the first second",0.0015871811157950333,1.0,pass
+20 to 10 us steps,jammed,"Q, % of rating, after the first second",0.0009491445947086655,1.0,pass
+20 to 10 us steps,jammed,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,jammed,"peak after an event, %",0.0004682666920977046,2.0,pass
+energy,jammed,"unaccounted, % of input",0.00465542324141292,1.0,pass
+water,jammed,"energy unaccounted, % of work",9.420897639762228e-06,1.0,pass
+water,jammed,"sump volume, % of water pumped",1.9437660419307167e-07,1.0,pass
+against stand-alone OpenModelica,worn 20%,"I, % of rating, after the first second",0.007049180442738317,1.0,pass
+against stand-alone OpenModelica,worn 20%,"rpm, % of rating, after the first second",0.00010723338563962145,1.0,pass
+against stand-alone OpenModelica,worn 20%,"head, % of rating, after the first second",0.00016291233330889554,1.0,pass
+against stand-alone OpenModelica,worn 20%,"Q, % of rating, after the first second",0.00014858005865410936,1.0,pass
+against stand-alone OpenModelica,worn 20%,"starting peak, %",0.00014986004967006486,2.0,pass
+against stand-alone OpenModelica,worn 20%,"peak after an event, %",0.007541965030060084,2.0,pass
+against sim/plant.py,worn 20%,"I, % of rating, after the first second",0.054500980683213046,1.0,pass
+against sim/plant.py,worn 20%,"rpm, % of rating, after the first second",0.00017367833887529458,1.0,pass
+against sim/plant.py,worn 20%,"head, % of rating, after the first second",0.0027124991322153846,1.0,pass
+against sim/plant.py,worn 20%,"Q, % of rating, after the first second",0.0031418682480837865,1.0,pass
+against sim/plant.py,worn 20%,"starting peak, %",0.03592989458603588,2.0,pass
+against sim/plant.py,worn 20%,"peak after an event, %",0.06088293291913892,2.0,pass
+20 to 10 us steps,worn 20%,"I, % of rating, after the first second",0.005246821142672699,1.0,pass
+20 to 10 us steps,worn 20%,"rpm, % of rating, after the first second",8.020290699968082e-05,1.0,pass
+20 to 10 us steps,worn 20%,"head, % of rating, after the first second",0.00012180741759948432,1.0,pass
+20 to 10 us steps,worn 20%,"Q, % of rating, after the first second",0.00011888910804221571,1.0,pass
+20 to 10 us steps,worn 20%,"starting peak, %",7.204577826728482e-05,2.0,pass
+20 to 10 us steps,worn 20%,"peak after an event, %",0.0055940867991754305,2.0,pass
+energy,worn 20%,"unaccounted, % of input",0.005276122260160707,1.0,pass
+water,worn 20%,"energy unaccounted, % of work",2.728199978095791e-07,1.0,pass
+water,worn 20%,"sump volume, % of water pumped",4.563703734866053e-07,1.0,pass
+against stand-alone OpenModelica,switched off,"I, % of rating, after the first second",0.007148016890100334,1.0,pass
+against stand-alone OpenModelica,switched off,"rpm, % of rating, after the first second",0.0001058945820283231,1.0,pass
+against stand-alone OpenModelica,switched off,"head, % of rating, after the first second",0.00018896391681266778,1.0,pass
+against stand-alone OpenModelica,switched off,"Q, % of rating, after the first second",0.00015513306281415376,1.0,pass
+against stand-alone OpenModelica,switched off,"starting peak, %",0.00014972568893143655,2.0,pass
+against stand-alone OpenModelica,switched off,"peak after an event, %",0.008052734863530146,2.0,pass
+against sim/plant.py,switched off,"I, % of rating, after the first second",0.05391251647320836,1.0,pass
+against sim/plant.py,switched off,"rpm, % of rating, after the first second",0.22150563003139,1.0,pass
+against sim/plant.py,switched off,"head, % of rating, after the first second",0.31614239871060335,1.0,pass
+against sim/plant.py,switched off,"Q, % of rating, after the first second",0.22479822567201305,1.0,pass
+against sim/plant.py,switched off,"starting peak, %",0.03592947565820235,2.0,pass
+against sim/plant.py,switched off,"peak after an event, %",0.05557008245681801,2.0,pass
+20 to 10 us steps,switched off,"I, % of rating, after the first second",0.005326733915380224,1.0,pass
+20 to 10 us steps,switched off,"rpm, % of rating, after the first second",7.656330632832171e-05,1.0,pass
+20 to 10 us steps,switched off,"head, % of rating, after the first second",0.0001390789271056292,1.0,pass
+20 to 10 us steps,switched off,"Q, % of rating, after the first second",0.0001067679026505175,1.0,pass
+20 to 10 us steps,switched off,"starting peak, %",7.17219150231024e-05,2.0,pass
+20 to 10 us steps,switched off,"peak after an event, %",0.006081609880514328,2.0,pass
+energy,switched off,"unaccounted, % of input",0.0025619493475306484,1.0,pass
+water,switched off,"energy unaccounted, % of work",2.1233285826931455e-06,1.0,pass
+water,switched off,"sump volume, % of water pumped",3.205222189276251e-06,1.0,pass

@@ -1,0 +1,494 @@
+check,case,quantity,reference,value,detail,change_pct,limit_pct,verdict
+step,start and run,I,4.61535,4.61493,100 to 50 us,0.00913,1.0,pass
+step,start and run,rpm,2906.61068,2906.61082,100 to 50 us,0.0,1.0,pass
+step,start and run,head,25.0965,25.09651,100 to 50 us,1e-05,1.0,pass
+step,start and run,Q,300.97657,300.9766,100 to 50 us,1e-05,1.0,pass
+step,start and run,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,start and run,event_peak,6.52648,6.52609,100 to 50 us,0.00605,2.0,pass
+step,"start and run, 115% voltage",I,5.18876,5.18829,100 to 50 us,0.00915,1.0,pass
+step,"start and run, 115% voltage",rpm,2928.48237,2928.48249,100 to 50 us,0.0,1.0,pass
+step,"start and run, 115% voltage",head,25.41914,25.41914,100 to 50 us,1e-05,1.0,pass
+step,"start and run, 115% voltage",Q,304.1735,304.17352,100 to 50 us,1e-05,1.0,pass
+step,"start and run, 115% voltage",start_peak,45.46668,45.46436,100 to 50 us,0.00511,2.0,pass
+step,"start and run, 115% voltage",event_peak,7.33745,7.33701,100 to 50 us,0.00607,2.0,pass
+step,52 Hz,I,4.8495,4.84902,100 to 50 us,0.00987,1.0,pass
+step,52 Hz,rpm,3009.67807,3009.67826,100 to 50 us,1e-05,1.0,pass
+step,52 Hz,head,26.63871,26.63871,100 to 50 us,1e-05,1.0,pass
+step,52 Hz,Q,315.97186,315.97189,100 to 50 us,1e-05,1.0,pass
+step,52 Hz,start_peak,39.36354,39.36145,100 to 50 us,0.00531,2.0,pass
+step,52 Hz,event_peak,6.85762,6.85717,100 to 50 us,0.00654,2.0,pass
+step,dry start,I,3.25503,3.25473,100 to 50 us,0.00917,1.0,pass
+step,dry start,rpm,2971.83716,2971.83721,100 to 50 us,0.0,1.0,pass
+step,dry start,head,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,dry start,Q,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,dry start,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,dry start,event_peak,4.60266,4.60238,100 to 50 us,0.00609,2.0,pass
+step,"dip to 30%, contactor re-closes",I,4.6151,4.61468,100 to 50 us,0.00913,1.0,pass
+step,"dip to 30%, contactor re-closes",rpm,2906.50466,2906.50481,100 to 50 us,1e-05,1.0,pass
+step,"dip to 30%, contactor re-closes",head,25.09485,25.09486,100 to 50 us,1e-05,1.0,pass
+step,"dip to 30%, contactor re-closes",Q,300.96259,300.96261,100 to 50 us,1e-05,1.0,pass
+step,"dip to 30%, contactor re-closes",start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,"dip to 30%, contactor re-closes",event_peak,39.70032,39.69637,100 to 50 us,0.00995,2.0,pass
+step,outlet valve 60% closed,I,4.38703,4.38663,100 to 50 us,0.00913,1.0,pass
+step,outlet valve 60% closed,rpm,2915.31604,2915.31616,100 to 50 us,0.0,1.0,pass
+step,outlet valve 60% closed,head,27.92378,27.92378,100 to 50 us,1e-05,1.0,pass
+step,outlet valve 60% closed,Q,232.65909,232.65911,100 to 50 us,1e-05,1.0,pass
+step,outlet valve 60% closed,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,outlet valve 60% closed,event_peak,6.52528,6.52489,100 to 50 us,0.00606,2.0,pass
+step,suction 80% closed,I,3.80261,3.80226,100 to 50 us,0.00913,1.0,pass
+step,suction 80% closed,rpm,2939.70906,2939.70915,100 to 50 us,0.0,1.0,pass
+step,suction 80% closed,head,21.42166,21.42166,100 to 50 us,1e-05,1.0,pass
+step,suction 80% closed,Q,167.61192,167.61192,100 to 50 us,0.0,1.0,pass
+step,suction 80% closed,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,suction 80% closed,event_peak,6.52533,6.52494,100 to 50 us,0.00607,2.0,pass
+step,water lost,I,3.25498,3.25468,100 to 50 us,0.00917,1.0,pass
+step,water lost,rpm,2971.82227,2971.82233,100 to 50 us,0.0,1.0,pass
+step,water lost,head,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,water lost,Q,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,water lost,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,water lost,event_peak,6.52508,6.52469,100 to 50 us,0.00603,2.0,pass
+step,phase lost,I,5.60659,5.60608,100 to 50 us,0.00919,1.0,pass
+step,phase lost,rpm,2857.60215,2857.60246,100 to 50 us,1e-05,1.0,pass
+step,phase lost,head,24.35711,24.35712,100 to 50 us,2e-05,1.0,pass
+step,phase lost,Q,293.52453,293.52458,100 to 50 us,2e-05,1.0,pass
+step,phase lost,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,phase lost,event_peak,11.95589,11.95529,100 to 50 us,0.00502,2.0,pass
+step,phase missing at start,I,13.86921,13.86796,100 to 50 us,0.00903,1.0,pass
+step,phase missing at start,rpm,-0.00035,-0.00035,100 to 50 us,0.0,1.0,pass
+step,phase missing at start,head,3e-05,3e-05,100 to 50 us,0.0,1.0,pass
+step,phase missing at start,Q,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,phase missing at start,start_peak,35.04754,35.04585,100 to 50 us,0.00483,2.0,pass
+step,phase missing at start,event_peak,29.61134,29.60954,100 to 50 us,0.00608,2.0,pass
+step,harmonics,I,4.63311,4.63259,100 to 50 us,0.01124,1.0,pass
+step,harmonics,rpm,2906.60521,2906.60536,100 to 50 us,1e-05,1.0,pass
+step,harmonics,head,25.09642,25.09643,100 to 50 us,1e-05,1.0,pass
+step,harmonics,Q,300.97579,300.97582,100 to 50 us,1e-05,1.0,pass
+step,harmonics,start_peak,39.03696,39.03529,100 to 50 us,0.00429,2.0,pass
+step,harmonics,event_peak,6.69411,6.69251,100 to 50 us,0.02404,2.0,pass
+step,worn 20%,I,4.71164,4.71121,100 to 50 us,0.00913,1.0,pass
+step,worn 20%,rpm,2903.00745,2903.0076,100 to 50 us,1e-05,1.0,pass
+step,worn 20%,head,22.82156,22.82156,100 to 50 us,1e-05,1.0,pass
+step,worn 20%,Q,277.38245,277.38248,100 to 50 us,1e-05,1.0,pass
+step,worn 20%,start_peak,39.43383,39.43182,100 to 50 us,0.00508,2.0,pass
+step,worn 20%,event_peak,6.66239,6.66199,100 to 50 us,0.00605,2.0,pass
+step,"start and run, 80% voltage",I,4.85993,4.85949,100 to 50 us,0.00914,1.0,pass
+step,"start and run, 80% voltage",rpm,2850.48581,2850.48603,100 to 50 us,1e-05,1.0,pass
+step,"start and run, 80% voltage",head,24.25004,24.25004,100 to 50 us,1e-05,1.0,pass
+step,"start and run, 80% voltage",Q,292.42484,292.42488,100 to 50 us,1e-05,1.0,pass
+step,"start and run, 80% voltage",start_peak,31.51611,31.51451,100 to 50 us,0.00506,2.0,pass
+step,"start and run, 80% voltage",event_peak,6.87215,6.87173,100 to 50 us,0.00606,2.0,pass
+step,45 Hz,I,4.56951,4.56917,100 to 50 us,0.00742,1.0,pass
+step,45 Hz,rpm,2639.71636,2639.71643,100 to 50 us,0.0,1.0,pass
+step,45 Hz,head,21.21184,21.21184,100 to 50 us,0.0,1.0,pass
+step,45 Hz,Q,259.39385,259.39386,100 to 50 us,0.0,1.0,pass
+step,45 Hz,start_peak,42.49626,42.49455,100 to 50 us,0.00403,2.0,pass
+step,45 Hz,event_peak,6.46188,6.46156,100 to 50 us,0.00492,2.0,pass
+step,start against 15 m static head,I,4.61603,4.6156,100 to 50 us,0.00913,1.0,pass
+step,start against 15 m static head,rpm,2906.58843,2906.58857,100 to 50 us,0.0,1.0,pass
+step,start against 15 m static head,head,25.08067,25.08067,100 to 50 us,1e-05,1.0,pass
+step,start against 15 m static head,Q,301.23118,301.2312,100 to 50 us,1e-05,1.0,pass
+step,start against 15 m static head,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,start against 15 m static head,event_peak,6.52732,6.52692,100 to 50 us,0.00604,2.0,pass
+step,dip to 70%,I,4.61532,4.6149,100 to 50 us,0.00913,1.0,pass
+step,dip to 70%,rpm,2906.59659,2906.59673,100 to 50 us,0.0,1.0,pass
+step,dip to 70%,head,25.09628,25.09629,100 to 50 us,1e-05,1.0,pass
+step,dip to 70%,Q,300.97472,300.97475,100 to 50 us,1e-05,1.0,pass
+step,dip to 70%,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,dip to 70%,event_peak,18.64897,18.64809,100 to 50 us,0.00473,2.0,pass
+step,outlet valve 30% closed,I,4.55752,4.5571,100 to 50 us,0.00913,1.0,pass
+step,outlet valve 30% closed,rpm,2908.78905,2908.78919,100 to 50 us,0.0,1.0,pass
+step,outlet valve 30% closed,head,25.89345,25.89345,100 to 50 us,1e-05,1.0,pass
+step,outlet valve 30% closed,Q,282.42311,282.42313,100 to 50 us,1e-05,1.0,pass
+step,outlet valve 30% closed,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,outlet valve 30% closed,event_peak,6.52533,6.52493,100 to 50 us,0.00607,2.0,pass
+step,outlet shut,I,3.47761,3.47729,100 to 50 us,0.00915,1.0,pass
+step,outlet shut,rpm,2956.31022,2956.31029,100 to 50 us,0.0,1.0,pass
+step,outlet shut,head,32.21127,32.21127,100 to 50 us,0.0,1.0,pass
+step,outlet shut,Q,0.84207,0.84207,100 to 50 us,0.0,1.0,pass
+step,outlet shut,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,outlet shut,event_peak,6.52526,6.52486,100 to 50 us,0.00607,2.0,pass
+step,suction shut,I,3.36115,3.36084,100 to 50 us,0.00916,1.0,pass
+step,suction shut,rpm,2963.63631,2963.63637,100 to 50 us,0.0,1.0,pass
+step,suction shut,head,17.14837,17.14838,100 to 50 us,5e-05,1.0,pass
+step,suction shut,Q,0.84586,0.84586,100 to 50 us,0.0,1.0,pass
+step,suction shut,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,suction shut,event_peak,6.52532,6.52493,100 to 50 us,0.00606,2.0,pass
+step,water lost and back,I,4.61531,4.61489,100 to 50 us,0.00913,1.0,pass
+step,water lost and back,rpm,2906.64755,2906.64769,100 to 50 us,0.0,1.0,pass
+step,water lost and back,head,25.09961,25.09962,100 to 50 us,3e-05,1.0,pass
+step,water lost and back,Q,300.93934,300.93929,100 to 50 us,2e-05,1.0,pass
+step,water lost and back,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,water lost and back,event_peak,6.52608,6.52569,100 to 50 us,0.00605,2.0,pass
+step,phase lost and back,I,4.61524,4.61482,100 to 50 us,0.00913,1.0,pass
+step,phase lost and back,rpm,2906.56576,2906.56591,100 to 50 us,1e-05,1.0,pass
+step,phase lost and back,head,25.09584,25.09584,100 to 50 us,1e-05,1.0,pass
+step,phase lost and back,Q,300.9701,300.97012,100 to 50 us,1e-05,1.0,pass
+step,phase lost and back,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,phase lost and back,event_peak,13.61234,13.61166,100 to 50 us,0.005,2.0,pass
+step,unbalance 3%,I,4.65248,4.65205,100 to 50 us,0.00913,1.0,pass
+step,unbalance 3%,rpm,2906.52895,2906.52909,100 to 50 us,0.0,1.0,pass
+step,unbalance 3%,head,25.09531,25.09531,100 to 50 us,1e-05,1.0,pass
+step,unbalance 3%,Q,300.96478,300.9648,100 to 50 us,1e-05,1.0,pass
+step,unbalance 3%,start_peak,38.742,38.74001,100 to 50 us,0.00512,2.0,pass
+step,unbalance 3%,event_peak,7.57058,7.57012,100 to 50 us,0.00601,2.0,pass
+step,jammed,I,23.93629,23.93415,100 to 50 us,0.00894,1.0,pass
+step,jammed,rpm,5.3065,5.30648,100 to 50 us,1e-05,1.0,pass
+step,jammed,head,0.0001,0.0001,100 to 50 us,0.0,1.0,pass
+step,jammed,Q,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,jammed,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,jammed,event_peak,34.37447,34.37221,100 to 50 us,0.00658,2.0,pass
+step,switched off,I,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,switched off,rpm,514.94642,514.91463,100 to 50 us,0.00617,1.0,pass
+step,switched off,head,0.9777,0.9776,100 to 50 us,0.00429,1.0,pass
+step,switched off,Q,0.0,0.0,100 to 50 us,0.0,1.0,pass
+step,switched off,start_peak,39.43382,39.43182,100 to 50 us,0.00508,2.0,pass
+step,switched off,event_peak,6.52518,6.52478,100 to 50 us,0.00607,2.0,pass
+"step, for information",start and run,I,4.61493,4.61325,200 to 100 us,0.03658,1.0,pass
+"step, for information",start and run,rpm,2906.61082,2906.61164,200 to 100 us,3e-05,1.0,pass
+"step, for information",start and run,head,25.09651,25.09652,200 to 100 us,5e-05,1.0,pass
+"step, for information",start and run,Q,300.9766,300.97672,200 to 100 us,4e-05,1.0,pass
+"step, for information",start and run,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",start and run,event_peak,6.52609,6.5245,200 to 100 us,0.02425,2.0,pass
+"step, for information","start and run, 80% voltage",I,4.85949,4.85771,200 to 100 us,0.03661,1.0,pass
+"step, for information","start and run, 80% voltage",rpm,2850.48603,2850.48712,200 to 100 us,4e-05,1.0,pass
+"step, for information","start and run, 80% voltage",head,24.25004,24.25006,200 to 100 us,7e-05,1.0,pass
+"step, for information","start and run, 80% voltage",Q,292.42488,292.42505,200 to 100 us,6e-05,1.0,pass
+"step, for information","start and run, 80% voltage",start_peak,31.51451,31.50814,200 to 100 us,0.02021,2.0,pass
+"step, for information","start and run, 80% voltage",event_peak,6.87173,6.87006,200 to 100 us,0.02428,2.0,pass
+"step, for information","start and run, 115% voltage",I,5.18829,5.18639,200 to 100 us,0.03667,1.0,pass
+"step, for information","start and run, 115% voltage",rpm,2928.48249,2928.48327,200 to 100 us,3e-05,1.0,pass
+"step, for information","start and run, 115% voltage",head,25.41914,25.41915,200 to 100 us,4e-05,1.0,pass
+"step, for information","start and run, 115% voltage",Q,304.17352,304.17364,200 to 100 us,4e-05,1.0,pass
+"step, for information","start and run, 115% voltage",start_peak,45.46436,45.45505,200 to 100 us,0.02047,2.0,pass
+"step, for information","start and run, 115% voltage",event_peak,7.33701,7.33522,200 to 100 us,0.02434,2.0,pass
+"step, for information",45 Hz,I,4.56917,4.56782,200 to 100 us,0.02973,1.0,pass
+"step, for information",45 Hz,rpm,2639.71643,2639.71688,200 to 100 us,2e-05,1.0,pass
+"step, for information",45 Hz,head,21.21184,21.21184,200 to 100 us,3e-05,1.0,pass
+"step, for information",45 Hz,Q,259.39386,259.39394,200 to 100 us,3e-05,1.0,pass
+"step, for information",45 Hz,start_peak,42.49455,42.48768,200 to 100 us,0.01616,2.0,pass
+"step, for information",45 Hz,event_peak,6.46156,6.46029,200 to 100 us,0.01975,2.0,pass
+"step, for information",52 Hz,I,4.84902,4.8471,200 to 100 us,0.03954,1.0,pass
+"step, for information",52 Hz,rpm,3009.67826,3009.67933,200 to 100 us,4e-05,1.0,pass
+"step, for information",52 Hz,head,26.63871,26.63873,200 to 100 us,6e-05,1.0,pass
+"step, for information",52 Hz,Q,315.97189,315.97205,200 to 100 us,5e-05,1.0,pass
+"step, for information",52 Hz,start_peak,39.36145,39.35309,200 to 100 us,0.02125,2.0,pass
+"step, for information",52 Hz,event_peak,6.85717,6.85537,200 to 100 us,0.02621,2.0,pass
+"step, for information",start against 15 m static head,I,4.6156,4.61392,200 to 100 us,0.03658,1.0,pass
+"step, for information",start against 15 m static head,rpm,2906.58857,2906.58939,200 to 100 us,3e-05,1.0,pass
+"step, for information",start against 15 m static head,head,25.08067,25.08068,200 to 100 us,4e-05,1.0,pass
+"step, for information",start against 15 m static head,Q,301.2312,301.23136,200 to 100 us,5e-05,1.0,pass
+"step, for information",start against 15 m static head,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",start against 15 m static head,event_peak,6.52692,6.52534,200 to 100 us,0.02425,2.0,pass
+"step, for information",dry start,I,3.25473,3.25353,200 to 100 us,0.03682,1.0,pass
+"step, for information",dry start,rpm,2971.83721,2971.83771,200 to 100 us,2e-05,1.0,pass
+"step, for information",dry start,head,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",dry start,Q,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",dry start,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",dry start,event_peak,4.60238,4.60126,200 to 100 us,0.02449,2.0,pass
+"step, for information",dip to 70%,I,4.6149,4.61321,200 to 100 us,0.03658,1.0,pass
+"step, for information",dip to 70%,rpm,2906.59673,2906.59756,200 to 100 us,3e-05,1.0,pass
+"step, for information",dip to 70%,head,25.09629,25.0963,200 to 100 us,5e-05,1.0,pass
+"step, for information",dip to 70%,Q,300.97475,300.97487,200 to 100 us,4e-05,1.0,pass
+"step, for information",dip to 70%,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",dip to 70%,event_peak,18.64809,18.64455,200 to 100 us,0.01895,2.0,pass
+"step, for information","dip to 30%, contactor re-closes",I,4.61468,4.61299,200 to 100 us,0.03657,1.0,pass
+"step, for information","dip to 30%, contactor re-closes",rpm,2906.50481,2906.50572,200 to 100 us,3e-05,1.0,pass
+"step, for information","dip to 30%, contactor re-closes",head,25.09486,25.09487,200 to 100 us,5e-05,1.0,pass
+"step, for information","dip to 30%, contactor re-closes",Q,300.96261,300.96274,200 to 100 us,4e-05,1.0,pass
+"step, for information","dip to 30%, contactor re-closes",start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information","dip to 30%, contactor re-closes",event_peak,39.69637,39.68461,200 to 100 us,0.0296,2.0,pass
+"step, for information",outlet valve 30% closed,I,4.5571,4.55544,200 to 100 us,0.03658,1.0,pass
+"step, for information",outlet valve 30% closed,rpm,2908.78919,2908.79,200 to 100 us,3e-05,1.0,pass
+"step, for information",outlet valve 30% closed,head,25.89345,25.89347,200 to 100 us,5e-05,1.0,pass
+"step, for information",outlet valve 30% closed,Q,282.42313,282.42325,200 to 100 us,4e-05,1.0,pass
+"step, for information",outlet valve 30% closed,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",outlet valve 30% closed,event_peak,6.52493,6.52335,200 to 100 us,0.02429,2.0,pass
+"step, for information",outlet valve 60% closed,I,4.38663,4.38503,200 to 100 us,0.03658,1.0,pass
+"step, for information",outlet valve 60% closed,rpm,2915.31616,2915.31693,200 to 100 us,3e-05,1.0,pass
+"step, for information",outlet valve 60% closed,head,27.92378,27.9238,200 to 100 us,5e-05,1.0,pass
+"step, for information",outlet valve 60% closed,Q,232.65911,232.6592,200 to 100 us,4e-05,1.0,pass
+"step, for information",outlet valve 60% closed,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",outlet valve 60% closed,event_peak,6.52489,6.5233,200 to 100 us,0.02428,2.0,pass
+"step, for information",outlet shut,I,3.47729,3.47602,200 to 100 us,0.0367,1.0,pass
+"step, for information",outlet shut,rpm,2956.31029,2956.31086,200 to 100 us,2e-05,1.0,pass
+"step, for information",outlet shut,head,32.21127,32.21128,200 to 100 us,4e-05,1.0,pass
+"step, for information",outlet shut,Q,0.84207,0.84207,200 to 100 us,0.0,1.0,pass
+"step, for information",outlet shut,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",outlet shut,event_peak,6.52486,6.52328,200 to 100 us,0.0243,2.0,pass
+"step, for information",suction 80% closed,I,3.80226,3.80087,200 to 100 us,0.03663,1.0,pass
+"step, for information",suction 80% closed,rpm,2939.70915,2939.70982,200 to 100 us,2e-05,1.0,pass
+"step, for information",suction 80% closed,head,21.42166,21.42166,200 to 100 us,2e-05,1.0,pass
+"step, for information",suction 80% closed,Q,167.61192,167.61192,200 to 100 us,0.0,1.0,pass
+"step, for information",suction 80% closed,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",suction 80% closed,event_peak,6.52494,6.52335,200 to 100 us,0.02429,2.0,pass
+"step, for information",suction shut,I,3.36084,3.35961,200 to 100 us,0.03675,1.0,pass
+"step, for information",suction shut,rpm,2963.63637,2963.63691,200 to 100 us,2e-05,1.0,pass
+"step, for information",suction shut,head,17.14838,17.1484,200 to 100 us,0.0001,1.0,pass
+"step, for information",suction shut,Q,0.84586,0.84586,200 to 100 us,0.0,1.0,pass
+"step, for information",suction shut,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",suction shut,event_peak,6.52493,6.52334,200 to 100 us,0.02429,2.0,pass
+"step, for information",water lost,I,3.25468,3.25348,200 to 100 us,0.03682,1.0,pass
+"step, for information",water lost,rpm,2971.82233,2971.82284,200 to 100 us,2e-05,1.0,pass
+"step, for information",water lost,head,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",water lost,Q,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",water lost,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",water lost,event_peak,6.52469,6.52311,200 to 100 us,0.02422,2.0,pass
+"step, for information",water lost and back,I,4.61489,4.6132,200 to 100 us,0.03659,1.0,pass
+"step, for information",water lost and back,rpm,2906.64769,2906.64851,200 to 100 us,3e-05,1.0,pass
+"step, for information",water lost and back,head,25.09962,25.09964,200 to 100 us,8e-05,1.0,pass
+"step, for information",water lost and back,Q,300.93929,300.93927,200 to 100 us,1e-05,1.0,pass
+"step, for information",water lost and back,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",water lost and back,event_peak,6.52569,6.5241,200 to 100 us,0.02425,2.0,pass
+"step, for information",phase lost,I,5.60608,5.60401,200 to 100 us,0.0368,1.0,pass
+"step, for information",phase lost,rpm,2857.60246,2857.60391,200 to 100 us,5e-05,1.0,pass
+"step, for information",phase lost,head,24.35712,24.35714,200 to 100 us,9e-05,1.0,pass
+"step, for information",phase lost,Q,293.52458,293.52481,200 to 100 us,8e-05,1.0,pass
+"step, for information",phase lost,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",phase lost,event_peak,11.95529,11.95267,200 to 100 us,0.02191,2.0,pass
+"step, for information",phase lost and back,I,4.61482,4.61314,200 to 100 us,0.03658,1.0,pass
+"step, for information",phase lost and back,rpm,2906.56591,2906.56677,200 to 100 us,3e-05,1.0,pass
+"step, for information",phase lost and back,head,25.09584,25.09585,200 to 100 us,5e-05,1.0,pass
+"step, for information",phase lost and back,Q,300.97012,300.97025,200 to 100 us,4e-05,1.0,pass
+"step, for information",phase lost and back,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",phase lost and back,event_peak,13.61166,13.60898,200 to 100 us,0.0197,2.0,pass
+"step, for information",phase missing at start,I,13.86796,13.86295,200 to 100 us,0.03614,1.0,pass
+"step, for information",phase missing at start,rpm,-0.00035,-0.00035,200 to 100 us,0.0,1.0,pass
+"step, for information",phase missing at start,head,3e-05,3e-05,200 to 100 us,0.0,1.0,pass
+"step, for information",phase missing at start,Q,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",phase missing at start,start_peak,35.04585,35.03906,200 to 100 us,0.01936,2.0,pass
+"step, for information",phase missing at start,event_peak,29.60954,29.60234,200 to 100 us,0.02433,2.0,pass
+"step, for information",unbalance 3%,I,4.65205,4.65035,200 to 100 us,0.03658,1.0,pass
+"step, for information",unbalance 3%,rpm,2906.52909,2906.52992,200 to 100 us,3e-05,1.0,pass
+"step, for information",unbalance 3%,head,25.09531,25.09533,200 to 100 us,5e-05,1.0,pass
+"step, for information",unbalance 3%,Q,300.9648,300.96492,200 to 100 us,4e-05,1.0,pass
+"step, for information",unbalance 3%,start_peak,38.74001,38.73208,200 to 100 us,0.02048,2.0,pass
+"step, for information",unbalance 3%,event_peak,7.57012,7.5683,200 to 100 us,0.02413,2.0,pass
+"step, for information",harmonics,I,4.63259,4.63051,200 to 100 us,0.04494,1.0,pass
+"step, for information",harmonics,rpm,2906.60536,2906.60624,200 to 100 us,3e-05,1.0,pass
+"step, for information",harmonics,head,25.09643,25.09644,200 to 100 us,5e-05,1.0,pass
+"step, for information",harmonics,Q,300.97582,300.97595,200 to 100 us,4e-05,1.0,pass
+"step, for information",harmonics,start_peak,39.03529,39.0286,200 to 100 us,0.01714,2.0,pass
+"step, for information",harmonics,event_peak,6.69251,6.68606,200 to 100 us,0.0963,2.0,pass
+"step, for information",jammed,I,23.93415,23.92557,200 to 100 us,0.03584,1.0,pass
+"step, for information",jammed,rpm,5.30648,5.30637,200 to 100 us,4e-05,1.0,pass
+"step, for information",jammed,head,0.0001,0.0001,200 to 100 us,0.0,1.0,pass
+"step, for information",jammed,Q,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",jammed,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",jammed,event_peak,34.37221,34.36345,200 to 100 us,0.02549,2.0,pass
+"step, for information",worn 20%,I,4.71121,4.70949,200 to 100 us,0.03658,1.0,pass
+"step, for information",worn 20%,rpm,2903.0076,2903.00845,200 to 100 us,3e-05,1.0,pass
+"step, for information",worn 20%,head,22.82156,22.82157,200 to 100 us,5e-05,1.0,pass
+"step, for information",worn 20%,Q,277.38248,277.3826,200 to 100 us,4e-05,1.0,pass
+"step, for information",worn 20%,start_peak,39.43182,39.42381,200 to 100 us,0.02033,2.0,pass
+"step, for information",worn 20%,event_peak,6.66199,6.66038,200 to 100 us,0.02425,2.0,pass
+"step, for information",switched off,I,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",switched off,rpm,514.91463,514.85125,200 to 100 us,0.01231,1.0,pass
+"step, for information",switched off,head,0.9776,0.97738,200 to 100 us,0.00854,1.0,pass
+"step, for information",switched off,Q,0.0,0.0,200 to 100 us,0.0,1.0,pass
+"step, for information",switched off,start_peak,39.43182,39.4238,200 to 100 us,0.02033,2.0,pass
+"step, for information",switched off,event_peak,6.52478,6.5232,200 to 100 us,0.02431,2.0,pass
+iterations,start and run,I,4.61493,4.61493,2 to 6,0.0,1.0,pass
+iterations,start and run,rpm,2906.61082,2906.61082,2 to 6,0.0,1.0,pass
+iterations,start and run,head,25.09651,25.09651,2 to 6,0.0,1.0,pass
+iterations,start and run,Q,300.9766,300.9766,2 to 6,0.0,1.0,pass
+iterations,start and run,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,start and run,event_peak,6.52609,6.52609,2 to 6,0.0,2.0,pass
+iterations,"start and run, 115% voltage",I,5.18829,5.18829,2 to 6,0.0,1.0,pass
+iterations,"start and run, 115% voltage",rpm,2928.48249,2928.48249,2 to 6,0.0,1.0,pass
+iterations,"start and run, 115% voltage",head,25.41914,25.41914,2 to 6,0.0,1.0,pass
+iterations,"start and run, 115% voltage",Q,304.17352,304.17352,2 to 6,0.0,1.0,pass
+iterations,"start and run, 115% voltage",start_peak,45.46436,45.46436,2 to 6,0.0,2.0,pass
+iterations,"start and run, 115% voltage",event_peak,7.33701,7.33701,2 to 6,0.0,2.0,pass
+iterations,52 Hz,I,4.84902,4.84902,2 to 6,0.0,1.0,pass
+iterations,52 Hz,rpm,3009.67826,3009.67826,2 to 6,0.0,1.0,pass
+iterations,52 Hz,head,26.63871,26.63871,2 to 6,0.0,1.0,pass
+iterations,52 Hz,Q,315.97189,315.97189,2 to 6,0.0,1.0,pass
+iterations,52 Hz,start_peak,39.36145,39.36145,2 to 6,0.0,2.0,pass
+iterations,52 Hz,event_peak,6.85717,6.85717,2 to 6,0.0,2.0,pass
+iterations,dry start,I,3.25473,3.25473,2 to 6,0.0,1.0,pass
+iterations,dry start,rpm,2971.83721,2971.83721,2 to 6,0.0,1.0,pass
+iterations,dry start,head,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,dry start,Q,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,dry start,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,dry start,event_peak,4.60238,4.60238,2 to 6,0.0,2.0,pass
+iterations,"dip to 30%, contactor re-closes",I,4.61468,4.61468,2 to 6,0.0,1.0,pass
+iterations,"dip to 30%, contactor re-closes",rpm,2906.50481,2906.50481,2 to 6,0.0,1.0,pass
+iterations,"dip to 30%, contactor re-closes",head,25.09486,25.09486,2 to 6,0.0,1.0,pass
+iterations,"dip to 30%, contactor re-closes",Q,300.96261,300.96261,2 to 6,0.0,1.0,pass
+iterations,"dip to 30%, contactor re-closes",start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,"dip to 30%, contactor re-closes",event_peak,39.69637,39.69637,2 to 6,0.0,2.0,pass
+iterations,outlet valve 60% closed,I,4.38663,4.38663,2 to 6,0.0,1.0,pass
+iterations,outlet valve 60% closed,rpm,2915.31616,2915.31616,2 to 6,0.0,1.0,pass
+iterations,outlet valve 60% closed,head,27.92378,27.92378,2 to 6,0.0,1.0,pass
+iterations,outlet valve 60% closed,Q,232.65911,232.65911,2 to 6,0.0,1.0,pass
+iterations,outlet valve 60% closed,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,outlet valve 60% closed,event_peak,6.52489,6.52489,2 to 6,0.0,2.0,pass
+iterations,suction 80% closed,I,3.80226,3.80226,2 to 6,0.0,1.0,pass
+iterations,suction 80% closed,rpm,2939.70915,2939.70915,2 to 6,0.0,1.0,pass
+iterations,suction 80% closed,head,21.42166,21.42166,2 to 6,0.0,1.0,pass
+iterations,suction 80% closed,Q,167.61192,167.61192,2 to 6,0.0,1.0,pass
+iterations,suction 80% closed,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,suction 80% closed,event_peak,6.52494,6.52494,2 to 6,0.0,2.0,pass
+iterations,water lost,I,3.25468,3.25468,2 to 6,0.0,1.0,pass
+iterations,water lost,rpm,2971.82233,2971.82233,2 to 6,0.0,1.0,pass
+iterations,water lost,head,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,water lost,Q,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,water lost,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,water lost,event_peak,6.52469,6.52469,2 to 6,0.0,2.0,pass
+iterations,phase lost,I,5.60608,5.60608,2 to 6,0.0,1.0,pass
+iterations,phase lost,rpm,2857.60246,2857.60246,2 to 6,0.0,1.0,pass
+iterations,phase lost,head,24.35712,24.35712,2 to 6,0.0,1.0,pass
+iterations,phase lost,Q,293.52458,293.52458,2 to 6,0.0,1.0,pass
+iterations,phase lost,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,phase lost,event_peak,11.95529,11.95529,2 to 6,0.0,2.0,pass
+iterations,phase missing at start,I,13.86796,13.86796,2 to 6,0.0,1.0,pass
+iterations,phase missing at start,rpm,-0.00035,-0.00035,2 to 6,0.0,1.0,pass
+iterations,phase missing at start,head,3e-05,3e-05,2 to 6,0.0,1.0,pass
+iterations,phase missing at start,Q,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,phase missing at start,start_peak,35.04585,35.04585,2 to 6,0.0,2.0,pass
+iterations,phase missing at start,event_peak,29.60954,29.60954,2 to 6,0.0,2.0,pass
+iterations,harmonics,I,4.63259,4.63259,2 to 6,0.0,1.0,pass
+iterations,harmonics,rpm,2906.60536,2906.60536,2 to 6,0.0,1.0,pass
+iterations,harmonics,head,25.09643,25.09643,2 to 6,0.0,1.0,pass
+iterations,harmonics,Q,300.97582,300.97582,2 to 6,0.0,1.0,pass
+iterations,harmonics,start_peak,39.03529,39.03529,2 to 6,0.0,2.0,pass
+iterations,harmonics,event_peak,6.69251,6.69251,2 to 6,0.0,2.0,pass
+iterations,worn 20%,I,4.71121,4.71121,2 to 6,0.0,1.0,pass
+iterations,worn 20%,rpm,2903.0076,2903.0076,2 to 6,0.0,1.0,pass
+iterations,worn 20%,head,22.82156,22.82156,2 to 6,0.0,1.0,pass
+iterations,worn 20%,Q,277.38248,277.38248,2 to 6,0.0,1.0,pass
+iterations,worn 20%,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,worn 20%,event_peak,6.66199,6.66199,2 to 6,0.0,2.0,pass
+iterations,"start and run, 80% voltage",I,4.85949,4.85949,2 to 6,0.0,1.0,pass
+iterations,"start and run, 80% voltage",rpm,2850.48603,2850.48603,2 to 6,0.0,1.0,pass
+iterations,"start and run, 80% voltage",head,24.25004,24.25004,2 to 6,0.0,1.0,pass
+iterations,"start and run, 80% voltage",Q,292.42488,292.42488,2 to 6,0.0,1.0,pass
+iterations,"start and run, 80% voltage",start_peak,31.51451,31.51451,2 to 6,0.0,2.0,pass
+iterations,"start and run, 80% voltage",event_peak,6.87173,6.87173,2 to 6,0.0,2.0,pass
+iterations,45 Hz,I,4.56917,4.56917,2 to 6,0.0,1.0,pass
+iterations,45 Hz,rpm,2639.71643,2639.71643,2 to 6,0.0,1.0,pass
+iterations,45 Hz,head,21.21184,21.21184,2 to 6,0.0,1.0,pass
+iterations,45 Hz,Q,259.39386,259.39386,2 to 6,0.0,1.0,pass
+iterations,45 Hz,start_peak,42.49455,42.49455,2 to 6,0.0,2.0,pass
+iterations,45 Hz,event_peak,6.46156,6.46156,2 to 6,0.0,2.0,pass
+iterations,start against 15 m static head,I,4.6156,4.6156,2 to 6,0.0,1.0,pass
+iterations,start against 15 m static head,rpm,2906.58857,2906.58857,2 to 6,0.0,1.0,pass
+iterations,start against 15 m static head,head,25.08067,25.08067,2 to 6,0.0,1.0,pass
+iterations,start against 15 m static head,Q,301.2312,301.2312,2 to 6,0.0,1.0,pass
+iterations,start against 15 m static head,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,start against 15 m static head,event_peak,6.52692,6.52692,2 to 6,0.0,2.0,pass
+iterations,dip to 70%,I,4.6149,4.6149,2 to 6,0.0,1.0,pass
+iterations,dip to 70%,rpm,2906.59673,2906.59673,2 to 6,0.0,1.0,pass
+iterations,dip to 70%,head,25.09629,25.09629,2 to 6,0.0,1.0,pass
+iterations,dip to 70%,Q,300.97475,300.97475,2 to 6,0.0,1.0,pass
+iterations,dip to 70%,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,dip to 70%,event_peak,18.64809,18.64809,2 to 6,0.0,2.0,pass
+iterations,outlet valve 30% closed,I,4.5571,4.5571,2 to 6,0.0,1.0,pass
+iterations,outlet valve 30% closed,rpm,2908.78919,2908.78919,2 to 6,0.0,1.0,pass
+iterations,outlet valve 30% closed,head,25.89345,25.89345,2 to 6,0.0,1.0,pass
+iterations,outlet valve 30% closed,Q,282.42313,282.42313,2 to 6,0.0,1.0,pass
+iterations,outlet valve 30% closed,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,outlet valve 30% closed,event_peak,6.52493,6.52493,2 to 6,0.0,2.0,pass
+iterations,outlet shut,I,3.47729,3.47729,2 to 6,0.0,1.0,pass
+iterations,outlet shut,rpm,2956.31029,2956.31029,2 to 6,0.0,1.0,pass
+iterations,outlet shut,head,32.21127,32.21127,2 to 6,0.0,1.0,pass
+iterations,outlet shut,Q,0.84207,0.84207,2 to 6,0.0,1.0,pass
+iterations,outlet shut,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,outlet shut,event_peak,6.52486,6.52486,2 to 6,0.0,2.0,pass
+iterations,suction shut,I,3.36084,3.36084,2 to 6,0.0,1.0,pass
+iterations,suction shut,rpm,2963.63637,2963.63637,2 to 6,0.0,1.0,pass
+iterations,suction shut,head,17.14838,17.14838,2 to 6,0.0,1.0,pass
+iterations,suction shut,Q,0.84586,0.84586,2 to 6,0.0,1.0,pass
+iterations,suction shut,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,suction shut,event_peak,6.52493,6.52493,2 to 6,0.0,2.0,pass
+iterations,water lost and back,I,4.61489,4.61489,2 to 6,0.0,1.0,pass
+iterations,water lost and back,rpm,2906.64769,2906.64769,2 to 6,0.0,1.0,pass
+iterations,water lost and back,head,25.09962,25.09962,2 to 6,0.0,1.0,pass
+iterations,water lost and back,Q,300.93929,300.93929,2 to 6,0.0,1.0,pass
+iterations,water lost and back,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,water lost and back,event_peak,6.52569,6.52569,2 to 6,0.0,2.0,pass
+iterations,phase lost and back,I,4.61482,4.61482,2 to 6,0.0,1.0,pass
+iterations,phase lost and back,rpm,2906.56591,2906.56591,2 to 6,0.0,1.0,pass
+iterations,phase lost and back,head,25.09584,25.09584,2 to 6,0.0,1.0,pass
+iterations,phase lost and back,Q,300.97012,300.97012,2 to 6,0.0,1.0,pass
+iterations,phase lost and back,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,phase lost and back,event_peak,13.61166,13.61166,2 to 6,0.0,2.0,pass
+iterations,unbalance 3%,I,4.65205,4.65205,2 to 6,0.0,1.0,pass
+iterations,unbalance 3%,rpm,2906.52909,2906.52909,2 to 6,0.0,1.0,pass
+iterations,unbalance 3%,head,25.09531,25.09531,2 to 6,0.0,1.0,pass
+iterations,unbalance 3%,Q,300.9648,300.9648,2 to 6,0.0,1.0,pass
+iterations,unbalance 3%,start_peak,38.74001,38.74001,2 to 6,0.0,2.0,pass
+iterations,unbalance 3%,event_peak,7.57012,7.57012,2 to 6,0.0,2.0,pass
+iterations,jammed,I,23.93415,23.93415,2 to 6,0.0,1.0,pass
+iterations,jammed,rpm,5.30648,5.30648,2 to 6,0.0,1.0,pass
+iterations,jammed,head,0.0001,0.0001,2 to 6,0.0,1.0,pass
+iterations,jammed,Q,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,jammed,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,jammed,event_peak,34.37221,34.37221,2 to 6,0.0,2.0,pass
+iterations,switched off,I,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,switched off,rpm,514.91463,514.91463,2 to 6,0.0,1.0,pass
+iterations,switched off,head,0.9776,0.9776,2 to 6,0.0,1.0,pass
+iterations,switched off,Q,0.0,0.0,2 to 6,0.0,1.0,pass
+iterations,switched off,start_peak,39.43182,39.43182,2 to 6,0.0,2.0,pass
+iterations,switched off,event_peak,6.52478,6.52478,2 to 6,0.0,2.0,pass
+trip time,60 runs,fixed current,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+trip time,60 runs,adjusted current,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+trip time,60 runs,fixed power factor,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+trip time,60 runs,adjusted power factor,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+trip time,60 runs,fixed power,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+trip time,60 runs,adjusted power,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+"trip time, for information",60 runs,fixed current,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+"trip time, for information",60 runs,adjusted current,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+"trip time, for information",60 runs,fixed power factor,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+"trip time, for information",60 runs,adjusted power factor,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+"trip time, for information",60 runs,fixed power,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+"trip time, for information",60 runs,adjusted power,0.0,0.0,largest shift in s; 0 runs change order,0.0,99.9,pass
+"frozen model, 500 to 125 us","40 runs, first second",I,,,"largest 0.2 s window, % of rating",0.32597,1.0,pass
+"frozen model, 500 to 125 us","40 runs, after the first second",I,,,"largest 0.2 s window, % of rating",0.09643,1.0,pass
+"frozen model, 500 to 125 us","40 runs, first second",P,,,"largest 0.2 s window, % of rating",0.42769,1.0,pass
+"frozen model, 500 to 125 us","40 runs, after the first second",P,,,"largest 0.2 s window, % of rating",0.19468,1.0,pass
+separate solution,no load,rpm,2998.42732,2998.42778,,2e-05,0.1,pass
+separate solution,no load,I,3.14433,3.14246,,0.05942,1.0,pass
+separate solution,no load,P,185.73668,185.14645,,0.26829,1.0,pass
+separate solution,rated load,rpm,2900.0,2900.0225,,0.00078,0.1,pass
+separate solution,rated load,I,4.9,4.88959,,0.21242,1.0,pass
+separate solution,rated load,P,2571.17554,2569.32423,,0.072,1.0,pass
+separate solution,"rated load, 80% voltage",rpm,2840.56804,2840.6246,,0.00199,0.1,pass
+separate solution,"rated load, 80% voltage",I,5.22162,5.21127,,0.19822,1.0,pass
+separate solution,"rated load, 80% voltage",P,2481.92907,2480.354,,0.06346,1.0,pass
+separate solution,locked,I,25.54105,25.5151,,0.10162,1.0,pass
+separate solution,locked,P,8748.92632,8770.82305,,0.25028,1.0,pass
+separate solution,"valve 0% closed, 45 Hz",Q,259.59404,259.59404,,0.0,1.0,pass
+separate solution,"valve 0% closed, 45 Hz",head,21.23151,21.23151,,0.0,1.0,pass
+separate solution,"valve 0% closed, 50 Hz",Q,301.36106,301.36106,,0.0,1.0,pass
+separate solution,"valve 0% closed, 50 Hz",head,25.13641,25.13641,,0.0,1.0,pass
+separate solution,"valve 0% closed, 52 Hz",Q,316.47667,316.47667,,0.0,1.0,pass
+separate solution,"valve 0% closed, 52 Hz",head,26.69291,26.69291,,0.0,1.0,pass
+separate solution,"valve 30% closed, 45 Hz",Q,243.7034,243.7034,,0.0,1.0,pass
+separate solution,"valve 30% closed, 45 Hz",head,21.83544,21.83544,,0.0,1.0,pass
+separate solution,"valve 30% closed, 50 Hz",Q,282.77845,282.77845,,0.0,1.0,pass
+separate solution,"valve 30% closed, 50 Hz",head,25.93507,25.93507,,0.0,1.0,pass
+separate solution,"valve 30% closed, 52 Hz",Q,297.47304,297.47304,,0.0,1.0,pass
+separate solution,"valve 30% closed, 52 Hz",head,27.63423,27.63423,,0.0,1.0,pass
+separate solution,"valve 60% closed, 45 Hz",Q,200.68416,200.68416,,0.0,1.0,pass
+separate solution,"valve 60% closed, 45 Hz",head,23.33745,23.33745,,0.0,1.0,pass
+separate solution,"valve 60% closed, 50 Hz",Q,232.91058,232.91058,,0.0,1.0,pass
+separate solution,"valve 60% closed, 50 Hz",head,27.96491,27.96491,,0.0,1.0,pass
+separate solution,"valve 60% closed, 52 Hz",Q,245.05589,245.05589,,0.0,1.0,pass
+separate solution,"valve 60% closed, 52 Hz",head,29.88735,29.88735,,0.0,1.0,pass
+separate solution,"valve 90% closed, 45 Hz",Q,69.54897,69.54897,,0.0,1.0,pass
+separate solution,"valve 90% closed, 45 Hz",head,25.81073,25.81073,,0.0,1.0,pass
+separate solution,"valve 90% closed, 50 Hz",Q,81.13032,81.13032,,0.0,1.0,pass
+separate solution,"valve 90% closed, 50 Hz",head,31.51478,31.51478,,0.0,1.0,pass
+separate solution,"valve 90% closed, 52 Hz",Q,85.5312,85.5312,,0.0,1.0,pass
+separate solution,"valve 90% closed, 52 Hz",head,33.91221,33.91221,,0.0,1.0,pass
+separate solution,"valve 100% closed, 45 Hz",Q,0.72126,0.72126,,0.0,1.0,pass
+separate solution,"valve 100% closed, 45 Hz",head,26.30006,26.30006,,0.0,1.0,pass
+separate solution,"valve 100% closed, 50 Hz",Q,0.84228,0.84228,,0.0,1.0,pass
+separate solution,"valve 100% closed, 50 Hz",head,32.22883,32.22883,,0.0,1.0,pass
+separate solution,"valve 100% closed, 52 Hz",Q,0.88853,0.88853,,0.0,1.0,pass
+separate solution,"valve 100% closed, 52 Hz",head,34.73717,34.73717,,0.0,1.0,pass
+separate solution,static 5 m,Q,301.12938,301.12938,,0.0,1.0,pass
+separate solution,static 5 m,head,25.15087,25.15087,,0.0,1.0,pass
+separate solution,static 15 m,Q,301.71249,301.71247,,0.0,1.0,pass
+separate solution,static 15 m,head,25.11449,25.11449,,0.0,1.0,pass

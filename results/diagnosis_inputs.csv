@@ -1,0 +1,5 @@
+inputs,macro_f1,answers
+all,0.701,0.501
+without voltage compensation,0.698,0.503
+without the motor check,0.705,0.484
+without slope and spread,0.699,0.486

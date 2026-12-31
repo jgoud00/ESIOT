@@ -1,0 +1,49 @@
+{
+ "about": "Supervisor rules and the simulated sensors. The underload limit itself is not repeated here: it is the frozen one in results/limits.csv. One tick is one 200 ms window.",
+ "rules": {
+  "start_s": {"value": 2.0, "unit": "s with contacts closed", "status": "from the frozen protocol", "source": "No method may use the first 2 s. Applies to overcurrent, voltage unbalance and underload"},
+  "confirm_s": {"value": 1.0, "unit": "s", "status": "from the frozen protocol", "source": "Five windows in a row below the limit"},
+  "under_v": {"value": 0.75, "unit": "of rated voltage", "status": "assumed", "source": "Just below the lowest supply studied, 0.80 with 3 % swing"},
+  "over_v": {"value": 1.2, "unit": "of rated voltage", "status": "assumed", "source": "Just above the highest supply studied, 1.15 with 3 % swing"},
+  "supply_s": {"value": 2.0, "unit": "s", "status": "assumed", "source": "Longer than the longest dip studied, 1 s"},
+  "unbalance": {"value": 0.05, "unit": "largest line voltage deviation from the mean, share of the mean", "status": "assumed", "source": "EN 50160 allows 2 %, and 3 % in some areas"},
+  "unbalance_s": {"value": 1.0, "unit": "s", "status": "assumed", "source": "Same as the underload confirmation"},
+  "dead_line": {"value": 0.1, "unit": "of rated current", "status": "assumed", "source": "A line below this while another is above `live_line` has lost its phase"},
+  "live_line": {"value": 0.3, "unit": "of rated current", "status": "assumed", "source": "A dry pump still draws about half of normal current"},
+  "over_i": {"value": 2.0, "unit": "of rated current, highest line", "status": "assumed", "source": "A jam draws 4.8 times rated current. Smaller overloads are left to a thermal overload relay, which is not modelled"},
+  "sag_grace_s": {"value": 1.0, "unit": "s after the last window with a sag", "status": "assumed", "source": "The motor speeds up again within about 0.5 s in the model"},
+  "advised_limit": {"value": 0.7, "unit": "of healthy power", "status": "assumed", "source": "R4 only. The weaker underload evidence that still has to be present when the classifier says dry run"},
+  "advised_confidence": {"value": 0.9, "unit": "0 to 1", "status": "assumed", "source": "R4 only. No classifier exists before Phase 8"},
+  "cooldown_s": {"value": 5.0, "unit": "s", "status": "assumed", "source": "Short so that a simulated run includes the retries. A real pump would wait minutes"},
+  "retries": {"value": 2, "unit": "restarts", "status": "from the proposal", "source": "05_solution_proposal.md, R3"},
+  "healthy_s": {"value": 10.0, "unit": "s running without suspicion", "status": "assumed", "source": "Afterwards the retry count returns to zero"},
+  "contact_s": {"value": 0.4, "unit": "s", "status": "assumed", "source": "Longest wait for the contacts to open after a command. Later than this counts as welded"},
+  "close_s": {"value": 2.0, "unit": "s", "status": "assumed", "source": "Longest time the contacts may stay open while commanded closed"},
+  "restart_s": {"value": 0.4, "unit": "s with contacts closed", "status": "chosen on development pumps", "source": "Phase 5b. Replaces start_s when a sag opened the contactor for at most coast_s, because the motor is still turning"},
+  "coast_s": {"value": 1.2, "unit": "s", "status": "chosen on development pumps", "source": "Phase 5b. The longest dip studied is 1 s, plus one window"},
+  "low_flow": {"value": 100, "unit": "L/min", "status": "from the frozen protocol", "source": "Phase 5b. Lowest flow in normal use, set with the valve at commissioning"},
+  "below_low_flow": {"value": 0.9, "unit": "share", "status": "chosen on development pumps", "source": "Phase 5b. The limit of a pump is this share of its own power at low_flow"}
+ },
+ "checks": {
+  "missing": {"value": 0.05, "unit": "share of a window", "status": "assumed", "source": "More missing samples than this make a channel invalid"},
+  "frozen": {"value": 10, "unit": "equal samples in a row", "status": "assumed", "source": "2 ms. At the peak of a sine wave no more than 4 samples fall in one step of the converter"},
+  "clipped": {"value": 5, "unit": "samples at the end of the range", "status": "assumed", "source": "The range covers the starting peak of 45 A"},
+  "jumps": {"value": 5, "unit": "steps over a quarter of the range", "status": "assumed", "source": "The motor's leakage limits a real current step to about 8 A per sample"},
+  "sum": {"value": 0.1, "unit": "RMS of the three-channel sum, share of the larger of rated and measured", "status": "assumed", "source": "Three line currents, and three line voltages, always add to zero in a three-wire supply"},
+  "wiring_s": {"value": 0.4, "unit": "s", "status": "assumed", "source": "A phase that seems to return power for this long means swapped channels"},
+  "small_sum": {"value": 0.03, "unit": "as sum", "status": "chosen on development pumps", "source": "Phase 5b. A smaller mismatch counts too if it lasts slow_s"},
+  "misfit": {"value": 0.15, "unit": "share", "status": "chosen on development pumps", "source": "Phase 5b. Difference between measured reactive power and what this motor draws at that voltage and power"},
+  "slow_s": {"value": 1.0, "unit": "s", "status": "assumed", "source": "Phase 5b. Same as the underload confirmation"}
+ },
+ "sensors": {
+  "range_V": {"value": 800, "unit": "V, line to line", "status": "assumed", "source": "Peak at 1.2 of rated voltage is 679 V"},
+  "range_A": {"value": 80, "unit": "A", "status": "assumed", "source": "Covers the starting peak"},
+  "bits": {"value": 12, "unit": "bits", "status": "from the proposal", "source": "06_simulation_plan.md §3.4"},
+  "noise": {"value": 0.005, "unit": "RMS, share of rated RMS", "status": "assumed", "source": "46 dB, inside the 40-60 dB range of 06_simulation_plan.md §3.4"},
+  "bandwidth": {"value": 1000, "unit": "Hz, first order", "status": "assumed", "source": "Passes the 7th harmonic. The gain at 50 Hz is corrected"},
+  "jitter": {"value": 5e-6, "unit": "s RMS", "status": "assumed", "source": "2.5 % of one sample"},
+  "drift": {"value": 1e-5, "unit": "gain change per s", "status": "assumed", "source": "Too small to matter in 30 s. Long-term drift is drawn per run as in the frozen protocol"},
+  "offset": {"value": 0.002, "unit": "SD, share of the range", "status": "assumed", "source": "Zero error of each channel"},
+  "window_noise": {"value": 0.005, "unit": "SD of the gain from window to window", "status": "from the frozen protocol", "source": "Kept so the two studies are comparable"}
+ }
+}

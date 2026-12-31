@@ -1,0 +1,13 @@
+{
+ "about": "Two bodies: winding, then iron and frame. Every heat value is assumed because none is published for this pump. MISSING: measured winding or frame temperature, cooling curve, thermal time constant, stall time, and any heat data for the shaft seal. Seal heating and seal damage are not modelled, so no damage claim can be made.",
+ "parameters": {
+  "ambient": {"value": 45, "low": 10, "high": 50, "unit": "C", "status": "assumed", "source": "Hot day, as in sim/thermal.py"},
+  "tw0": {"value": 20, "low": 10, "high": 130, "unit": "C, winding at the start", "status": "assumed", "source": "20 C is the reference for the resistances"},
+  "tf0": {"value": 20, "low": 10, "high": 130, "unit": "C, iron and frame at the start", "status": "assumed", "source": "As above"},
+  "cw": {"value": 866, "low": 577, "high": 1155, "unit": "J/K, winding", "status": "assumed", "source": "1.5-3 kg of copper at 385 J/kg K"},
+  "cf": {"value": 7000, "low": 5000, "high": 9000, "unit": "J/K, iron and frame", "status": "assumed", "source": "10-18 kg at 500 J/kg K"},
+  "rise": {"value": 65, "low": 50, "high": 80, "unit": "K, winding rise at rated load", "status": "assumed", "source": "Class B rise is 80 K (IEC 60034-1)"},
+  "share": {"value": 0.35, "low": 0.2, "high": 0.5, "unit": "part of that rise between winding and frame", "status": "assumed", "source": "As in sim/thermal.py"},
+  "still": {"value": 3, "low": 2, "high": 4, "unit": "times worse cooling with the fan stopped", "status": "assumed", "source": "As in sim/thermal.py"}
+ }
+}

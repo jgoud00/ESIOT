@@ -24,7 +24,7 @@ Do not write "first", "novel method" or "no one has done this".
 ## What this changes
 
 1. **The expected result is not a surprise.** Makers already prefer power. The useful output is *how much* better it is, and *where* current fails.
-2. **Power factor is the missing competitor.** It uses the same two sensors and has the oldest voltage-compensation patent found. Reviewers are likely to ask for it. Recommendation: add it as a fourth signal before Phase 2 limits are fixed. Not yet adopted.
+2. **Power factor is the missing competitor.** It uses the same two sensors and has the oldest voltage-compensation patent found. Reviewers are likely to ask for it. It was added before the Phase 2 limits were fixed.
 3. **Dry-run load can be checked against real pumps.** Siemens (PDF page 11, table 3.1) measured a KSB 40-25-160 pump on a **2.2 kW** motor, the same motor rating as ours: 1095 W at best flow, 830 W at minimum flow, 796 W with no flow but full of water, and **314 W dry** (29% of best flow). It is one dry reading on a different, lightly loaded pump with a trimmed impeller. The household pump above drew 40% when dry. Use both as sanity checks, not calibration.
 4. **Test high voltage carefully.** Both the small test and the Thai study point to saturation as the hard case.
 

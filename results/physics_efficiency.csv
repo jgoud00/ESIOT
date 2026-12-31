@@ -1,0 +1,13 @@
+group,method,pumps,false_trip_pct,missed_dry_pct,early_stop_pct
+below IE3 85.9 %,fixed current,188,71.809,2.061,63.404
+meets IE3 85.9 %,fixed current,212,70.991,2.123,57.736
+below IE3 85.9 %,adjusted current,188,22.872,2.527,19.681
+meets IE3 85.9 %,adjusted current,212,21.604,2.417,14.717
+below IE3 85.9 %,fixed power factor,188,36.596,2.128,26.702
+meets IE3 85.9 %,fixed power factor,212,41.132,1.71,29.34
+below IE3 85.9 %,adjusted power factor,188,0.585,2.46,0.319
+meets IE3 85.9 %,adjusted power factor,212,0.613,1.474,0.755
+below IE3 85.9 %,fixed power,188,0.0,2.859,0.0
+meets IE3 85.9 %,fixed power,212,0.0,1.474,0.0
+below IE3 85.9 %,adjusted power,188,0.0,2.46,0.0
+meets IE3 85.9 %,adjusted power,212,0.0,1.356,0.0

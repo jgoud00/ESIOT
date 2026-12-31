@@ -1,0 +1,9 @@
+{
+ "about": "Phase 8 data. Whole pumps go to one split, so no pump, seed or window is shared. Runs whose supply is ever set below `low_voltage` are removed from training and validation and form a separate test of unseen conditions.",
+ "seed": 900,
+ "pumps": {"train": 60, "validation": 20, "test": 20},
+ "low_voltage": 0.87,
+ "seconds": 13,
+ "runs_per_pump": {"healthy": 4, "healthy normal load": 1, "dry": 2, "dry start": 1, "outlet restricted": 2, "outlet shut": 1, "suction restricted": 2, "jam": 2, "supply level": 1, "supply unbalance": 1, "phase lost": 1},
+ "fault_size": {"outlet restricted": [0.5, 0.9], "suction restricted": [0.6, 0.95], "jam": [0.3, 3.0], "supply unbalance": [0.055, 0.1], "low supply": [0.6, 0.74], "high supply": [1.21, 1.3]}
+}

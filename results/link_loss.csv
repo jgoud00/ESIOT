@@ -1,0 +1,31 @@
+fault,link,same_decisions,same_contact_motion,same_water_pumped,states_shown_wrong,events,events_received,slowest_alert_s,frames_refused,waiting_events,events_dropped
+healthy,good link,True,True,True,0,2,2,0.0,0,0,0
+healthy,all frames lost,True,True,True,0,2,0,,0,2,0
+healthy,30% lost,True,True,True,0,2,2,0.4,0,0,0
+healthy,30% damaged,True,True,True,0,2,2,0.4,49,0,0
+healthy,"delayed, repeated, reordered, replayed",True,True,True,0,2,2,0.0,103,0,0
+healthy,off from 5 s to 20 s,True,True,True,0,2,2,0.0,0,0,0
+"dip, then water lost",good link,True,True,True,0,13,13,0.0,0,0,0
+"dip, then water lost",all frames lost,True,True,True,0,13,0,,0,13,0
+"dip, then water lost",30% lost,True,True,True,0,13,13,0.6,7,0,0
+"dip, then water lost",30% damaged,True,True,True,0,13,13,0.4,47,0,0
+"dip, then water lost","delayed, repeated, reordered, replayed",True,True,True,0,13,13,0.0,139,0,0
+"dip, then water lost",off from 5 s to 20 s,True,True,True,0,13,13,11.8,0,0,0
+water lost for good,good link,True,True,True,0,15,15,0.0,0,0,0
+water lost for good,all frames lost,True,True,True,0,15,0,,0,15,0
+water lost for good,30% lost,True,True,True,0,15,15,0.6,4,0,0
+water lost for good,30% damaged,True,True,True,0,15,15,0.4,51,0,0
+water lost for good,"delayed, repeated, reordered, replayed",True,True,True,0,15,15,0.4,162,0,0
+water lost for good,off from 5 s to 20 s,True,True,True,0,15,15,13.2,0,0,0
+jammed while running,good link,True,True,True,0,4,4,0.0,0,0,0
+jammed while running,all frames lost,True,True,True,0,4,0,,0,4,0
+jammed while running,30% lost,True,True,True,0,4,4,0.2,2,0,0
+jammed while running,30% damaged,True,True,True,0,4,4,0.0,51,0,0
+jammed while running,"delayed, repeated, reordered, replayed",True,True,True,0,4,4,0.2,116,0,0
+jammed while running,off from 5 s to 20 s,True,True,True,0,4,4,14.0,0,0,0
+phase lost,good link,True,True,True,0,4,4,0.0,0,0,0
+phase lost,all frames lost,True,True,True,0,4,0,,0,4,0
+phase lost,30% lost,True,True,True,0,4,4,0.0,1,0,0
+phase lost,30% damaged,True,True,True,0,4,4,0.2,44,0,0
+phase lost,"delayed, repeated, reordered, replayed",True,True,True,0,4,4,0.2,112,0,0
+phase lost,off from 5 s to 20 s,True,True,True,0,4,4,13.8,0,0,0

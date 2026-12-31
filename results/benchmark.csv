@@ -1,0 +1,31 @@
+arm,seed,healthy_runs,false_stop_pct,dry_runs,caught_pct,early_pct,late_p50,late_p95,stopped_by_advice
+B0 fixed current,all,800,66.88,800,56.25,57.83,-0.38,1.97,0
+B0 fixed current,2001,160,68.75,160,56.88,55.83,0.02,1.94,0
+B0 fixed current,2002,160,64.38,160,60.0,53.33,-0.41,1.51,0
+B0 fixed current,2003,160,60.0,160,53.12,62.5,-0.41,1.64,0
+B0 fixed current,2004,160,73.75,160,53.75,60.83,-0.17,2.84,0
+B0 fixed current,2005,160,67.5,160,57.5,56.67,-0.51,1.45,0
+B3 adjusted current,all,800,22.5,800,84.5,17.5,0.05,2.26,0
+B3 adjusted current,2001,160,25.0,160,85.62,15.0,0.02,2.0,0
+B3 adjusted current,2002,160,23.12,160,90.62,11.67,-0.05,1.93,0
+B3 adjusted current,2003,160,17.5,160,81.88,20.83,0.04,3.24,0
+B3 adjusted current,2004,160,26.25,160,84.38,15.83,0.01,1.71,0
+B3 adjusted current,2005,160,20.62,160,80.0,24.17,0.16,2.37,0
+B4 adjusted current + advice,all,800,22.5,800,84.5,17.5,0.05,2.26,0
+B4 adjusted current + advice,2001,160,25.0,160,85.62,15.0,0.02,2.0,0
+B4 adjusted current + advice,2002,160,23.12,160,90.62,11.67,-0.05,1.93,0
+B4 adjusted current + advice,2003,160,17.5,160,81.88,20.83,0.04,3.24,0
+B4 adjusted current + advice,2004,160,26.25,160,84.38,15.83,0.01,1.71,0
+B4 adjusted current + advice,2005,160,20.62,160,80.0,24.17,0.16,2.37,0
+BP fixed power,all,800,0.0,800,97.12,0.0,0.49,2.47,0
+BP fixed power,2001,160,0.0,160,98.12,0.0,0.59,2.16,0
+BP fixed power,2002,160,0.0,160,98.12,0.0,0.4,2.09,0
+BP fixed power,2003,160,0.0,160,93.75,0.0,0.46,1.68,0
+BP fixed power,2004,160,0.0,160,98.12,0.0,0.49,3.01,0
+BP fixed power,2005,160,0.0,160,97.5,0.0,0.5,2.7,0
+BP+ each pump's own power limit,all,800,0.0,800,100.0,0.0,0.22,1.2,0
+BP+ each pump's own power limit,2001,160,0.0,160,100.0,0.0,0.28,1.08,0
+BP+ each pump's own power limit,2002,160,0.0,160,100.0,0.0,0.08,0.96,0
+BP+ each pump's own power limit,2003,160,0.0,160,100.0,0.0,0.19,0.96,0
+BP+ each pump's own power limit,2004,160,0.0,160,100.0,0.0,0.23,1.23,0
+BP+ each pump's own power limit,2005,160,0.0,160,100.0,0.0,0.28,1.15,0

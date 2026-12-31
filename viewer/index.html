@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pump Guardian replay</title>
+<style>
+  :root { --ink: #1c242c; --soft: #5b6772; --line: #d5dbe1; --page: #f6f7f9; --card: #fff; --blue: #1f6fc9; --orange: #d4571b; --green: #12805a; --red: #b3261e; --amber: #8a5a00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, "Segoe UI", sans-serif; color: var(--ink); background: var(--page); font-variant-numeric: tabular-nums; }
+  header { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; padding: 12px 18px; background: var(--card); border-bottom: 1px solid var(--line); }
+  h1 { font-size: 18px; margin: 0; }
+  header strong { color: var(--red); font-size: 13px; }
+  main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 12px; padding: 12px 18px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; min-width: 0; }
+  h2 { font-size: 13px; margin: 0 0 6px; color: var(--soft); font-weight: 600; }
+  #scene { width: 100%; height: 430px; display: block; touch-action: none; cursor: grab; border-radius: 4px; }
+  #facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 14px; margin: 10px 0 0; }
+  #facts div { min-width: 0; } dt { font-size: 12px; color: var(--soft); } dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+  .ok { color: var(--green); } .watch { color: var(--amber); } .stop { color: var(--red); }
+  #plots { width: 100%; height: 560px; display: block; cursor: crosshair; }
+  #controls { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  label { font-size: 13px; color: var(--soft); display: inline-flex; gap: 6px; align-items: center; }
+  select, button { font: inherit; color: var(--ink); background: #fff; border: 1px solid #aab4bd; border-radius: 5px; padding: 6px 10px; min-height: 36px; }
+  button { cursor: pointer; min-width: 76px; font-weight: 600; } button:hover { background: #eef2f6; }
+  :focus-visible { outline: 3px solid #7db0ee; outline-offset: 1px; }
+  #time { flex: 1 1 260px; min-height: 28px; accent-color: var(--blue); }
+  output { min-width: 92px; font-weight: 600; }
+  #messages { list-style: none; margin: 0; padding: 0; max-height: 190px; overflow: auto; } #messages li { padding: 6px 0; border-top: 1px solid var(--line); } #messages li:first-child { border: 0; }
+  #messages b { font-weight: 600; } #messages span { color: var(--soft); font-size: 13px; }
+  #notes { grid-column: 1 / -1; color: var(--soft); font-size: 13px; } #notes p { margin: 0 0 4px; }
+  @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); padding: 10px; } #scene { height: 300px; } #facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<header><h1>Pump Guardian replay</h1><strong>Simulation only. No real pump was tested.</strong></header>
+<main>
+  <section id="controls">
+    <label>Run <select id="run"></select></label>
+    <label>Compare with <select id="other"></select></label>
+    <button id="play">Play</button>
+    <label>Speed <select id="speed"><option value="0.05">1/20</option><option value="0.25">1/4</option><option value="1" selected>Real time</option><option value="4">4 times</option></select></label>
+    <input id="time" type="range" min="0" step="0.02" value="0" aria-label="Time in the run">
+    <output id="clock"></output>
+  </section>
+  <section>
+    <h2>The pump. Drag to turn, scroll to zoom</h2>
+    <canvas id="scene" role="img" aria-label="Model of the pump, sump, motor and switch"></canvas>
+    <dl id="facts"></dl>
+    <h2 style="margin-top:14px">What the farmer is told</h2>
+    <ul id="messages" aria-live="polite"></ul>
+  </section>
+  <section><h2 id="legend"></h2><canvas id="plots" role="img" aria-label="Curves of the run. Click to jump to a time"></canvas></section>
+  <section id="notes">
+    <p>All curves, states, switch movements and messages are recorded values of one simulated run. Nothing is calculated here.</p>
+    <p>For illustration only: sizes are not to scale, the shaft is drawn 40 times slower than recorded so that you can see it turn, and the drops only show the direction and amount of flow.</p>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="replay.js"></script>
+<script src="scene.js"></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id), css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const STATES = { IDLE: ["Off", ""], STARTING: ["Starting", "watch"], RUNNING: ["Running", "ok"], CONFIRMING: ["Checking a suspicion", "watch"], TRIP: ["Stopping", "stop"], RETRY: ["Waiting to try again", "watch"], LOCKOUT: ["Locked off", "stop"], SENSOR_FAULT: ["Off, sensor fault", "stop"] };
+const FAULTS = { HEALTHY: "Nothing wrong", DRY_RUN: "Dry run", OUTLET_RESTRICTED: "Abnormal load, inspect", SUCTION_RESTRICTED: "Abnormal load, inspect", JAM: "Jam", SUPPLY_FAULT: "Supply fault", UNKNOWN: "Unknown" };
+const ROWS = [["V", "Voltage per phase", "V", 0], ["I_peak", "Highest current in each cycle", "A", 0], ["P", "Power", "W", 0], ["rpm", "Speed", "rpm", 0], ["Q", "Water flow", "L/min", 0], ["delivery_m", "Pressure after the pump", "m of water", 1], ["winding_C", "Winding temperature", "°C", 1]];
+let one, two = null, scene = null, before = 0;
+
+try { scene = new Scene($("scene"), Uint8Array.from(atob(DATA.glb), c => c.charCodeAt(0))); } catch (e) { $("scene").replaceWith(Object.assign(document.createElement("p"), { textContent: e.message })); }
+for (const r of Object.values(DATA.runs)) { $("run").add(new Option(r.title, r.run_id)); $("other").add(new Option(r.title, r.run_id)); }
+$("other").add(new Option("Nothing", ""), 0);
+
+function choose() {
+  const t = one ? one.t : 0;
+  one = new Replay(DATA.runs[$("run").value]);
+  two = $("other").value ? new Replay(DATA.runs[$("other").value]) : null;
+  one.speed = +$("speed").value;
+  one.seek(t);
+  $("time").max = one.end;
+  $("legend").innerHTML = "";
+  $("legend").append(Object.assign(document.createElement("span"), { textContent: "Solid: " + one.run.title, style: "color:" + css("--blue") }));
+  if (two) $("legend").append(document.createElement("br"), Object.assign(document.createElement("span"), { textContent: "Dashed: " + two.run.title, style: "color:" + css("--orange") }));
+  show();
+}
+function plots() {
+  const c = $("plots"), k = Math.min(devicePixelRatio, 2), w = c.clientWidth, h = c.clientHeight, g = c.getContext("2d");
+  if (c.width !== Math.round(w * k) || c.height !== Math.round(h * k)) { c.width = Math.round(w * k); c.height = Math.round(h * k); }
+  g.setTransform(k, 0, 0, k, 0, 0);
+  g.clearRect(0, 0, w, h);
+  const left = 46, right = w - 8, high = (h - 22) / ROWS.length, x = t => left + (right - left) * t / one.end;
+  g.font = "12px system-ui, 'Segoe UI', sans-serif";
+  ROWS.forEach(([name, label, unit, digits], n) => {
+    const top = n * high + 18, low = (n + 1) * high - 8, all = [one, two].filter(Boolean).flatMap(r => r.run.channels[name]);
+    let a = all.reduce((p, q) => Math.min(p, q)), b = all.reduce((p, q) => Math.max(p, q));
+    if (name !== "winding_C" && name !== "delivery_m") a = Math.min(a, 0);
+    if (b - a < 1) b = a + 1;
+    const y = v => low - (low - top) * (v - a) / (b - a);
+    g.strokeStyle = css("--line"); g.lineWidth = 1; g.beginPath(); g.moveTo(left, low + .5); g.lineTo(right, low + .5); g.stroke();
+    g.fillStyle = css("--soft"); g.textAlign = "right"; g.fillText(b.toFixed(digits), left - 5, top + 5); g.fillText(a.toFixed(digits), left - 5, low + 3);
+    g.textAlign = "left"; g.fillText(label, left + 2, top - 5);
+    g.textAlign = "right"; g.fillStyle = css("--ink"); g.fillText(one.value(name).toFixed(digits) + " " + unit, right, top - 5);
+    [[two, "--orange", [5, 3]], [one, "--blue", []]].forEach(([r, colour, dash]) => {  // every stored value is drawn, so no peak is lost
+      if (!r) return;
+      g.strokeStyle = css(colour); g.lineWidth = 1.5; g.setLineDash(dash); g.beginPath();
+      r.run.channels[name].forEach((v, k) => g.lineTo(x((k + 1) * r.run.step), y(v)));
+      g.stroke(); g.setLineDash([]);
+    });
+  });
+  for (const e of one.run.events.filter(e => e.rule || e.state === "LOCKOUT")) { g.strokeStyle = css("--red"); g.globalAlpha = .45; g.beginPath(); g.moveTo(x(e.t), 6); g.lineTo(x(e.t), h - 20); g.stroke(); g.globalAlpha = 1; }
+  g.strokeStyle = css("--ink"); g.lineWidth = 1; g.beginPath(); g.moveTo(x(one.t), 0); g.lineTo(x(one.t), h - 18); g.stroke();
+  g.fillStyle = css("--soft"); g.textAlign = "center";
+  for (let t = 0; t <= one.end; t += 5) g.fillText(t + " s", x(t), h - 4);
+}
+function show() {
+  const s = one.state(), rule = one.rule(), advice = one.advice(), ratio = one.ratio(), [text, look] = STATES[s.state], closed = one.closed();
+  if (scene) scene.draw({ level: one.value("level"), angle: one.total("angle") / 40, litres: one.total("litres"), closed, prime: one.value("prime"), outlet_closed: one.value("outlet_closed"), flow: one.value("Q") });
+  const facts = [["Supervisor", text, look], ["Last rule", rule ? rule.rule + ", " + rule.reason : "None", rule ? "stop" : ""], ["Switch", closed ? "Closed" : "Open", ""], ["Adviser", advice ? FAULTS[advice.name] + (advice.name === "UNKNOWN" ? "" : " (" + Math.round(100 * advice.confidence) + "%)") : "No answer yet", ""],
+    ["Power / healthy", ratio === null ? "–" : ratio.toFixed(2), ratio !== null && closed && ratio <= one.run.limit ? "stop" : ""], ["Trips below", one.run.limit.toFixed(2), ""], ["Water in the pump", Math.round(100 * one.value("prime")) + "%", ""], ["Water level", (one.value("level") > 0 ? "+" : "") + (100 * one.value("level")).toFixed(1) + " cm from start", ""]];
+  const box = $("facts");
+  if (!box.children.length) facts.forEach(() => { const d = document.createElement("div"); d.append(document.createElement("dt"), document.createElement("dd")); box.append(d); });
+  facts.forEach(([a, b, k], n) => { const [dt, dd] = box.children[n].children; if (dt.textContent !== a) dt.textContent = a; if (dd.textContent !== b) dd.textContent = b; dd.className = k; });
+  const told = one.messages(), list = $("messages"), key = one.run.run_id + told.length;
+  if (list.dataset.key !== key) {
+    list.dataset.key = key;
+    list.replaceChildren(...(told.length ? told.slice().reverse() : [{ message: "No message yet.", none: true }]).map(m => {
+      const li = document.createElement("li");
+      if (!m.none) li.append(Object.assign(document.createElement("span"), { textContent: m.received_s.toFixed(1) + " s " }), Object.assign(document.createElement("b"), { textContent: { urgent: "Urgent: ", warning: "Warning: ", info: "" }[m.severity], className: m.severity === "urgent" ? "stop" : "watch" }));
+      li.append(m.message);
+      return li;
+    }));
+  }
+  plots();
+  $("time").value = one.t;
+  $("clock").textContent = one.t.toFixed(2) + " s";
+  $("play").textContent = one.playing ? "Pause" : one.t >= one.end ? "Replay" : "Play";
+}
+function frame(now) {
+  if (one.playing) { one.advance((now - before) / 1000); show(); } else if (scene && scene.changed) show();
+  if (scene) scene.changed = false;
+  before = now;
+  requestAnimationFrame(frame);
+}
+$("run").onchange = $("other").onchange = choose;
+$("speed").onchange = () => { one.speed = +$("speed").value; };
+$("play").onclick = () => { if (one.t >= one.end) one.seek(0); one.playing = !one.playing; show(); };
+$("time").oninput = () => { one.seek(+$("time").value); show(); };
+$("plots").onclick = e => { const c = $("plots"), r = c.getBoundingClientRect(); one.seek((e.clientX - r.left - 46) / (c.clientWidth - 54) * one.end); show(); };
+addEventListener("resize", show);
+const wanted = new URLSearchParams(location.hash.slice(1));  // for example #run=b_dip_water_lost&other=a_dip_recovery&t=9
+$("run").value = DATA.runs[wanted.get("run")] ? wanted.get("run") : "b_dip_water_lost";
+$("other").value = DATA.runs[wanted.get("other")] ? wanted.get("other") : wanted.has("run") ? "" : "a_dip_recovery";
+choose();
+if (wanted.has("t")) { one.seek(+wanted.get("t") || 0); show(); }
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

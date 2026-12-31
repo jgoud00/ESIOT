@@ -1,11 +1,13 @@
 """Time-based motor + pump + pipe model and the dry-run experiment. SIMULATION ONLY.
 
     python sim/dynamic.py check      model checks (TU Graz part needs the local archive)
-    python sim/dynamic.py calibrate  choose limits on calibration pumps -> results/limits.csv
-    python sim/dynamic.py test       score the frozen limits on new pumps -> results/
+    python sim/dynamic.py calibrate  choose limits on calibration pumps
+    python sim/dynamic.py test       score the frozen limits on new pumps
     python sim/dynamic.py stress     same test with three times the sensor error
+    python sim/dynamic.py hot        same test with a hotter motor
 
-Rules and test cases: 15_test_protocol.md
+The frozen tables in results/ are only read. Every command writes to results/rerun/ for comparison.
+Rules and test cases: 15_test_protocol.md. First-trip analysis: sim/first_trip.py
 """
 import io
 import sys
@@ -19,7 +21,8 @@ from scipy.optimize import brentq
 
 from small_test import CURVE, I_RATED, N_RATED, P_RATED, ROOT, V_RATED, Motor, head, shaft_power
 
-OUT = ROOT / "results"
+OUT = ROOT / "results"  # frozen, read only
+RERUN = OUT / "rerun"
 W_RATED = N_RATED * 2 * np.pi / 60
 WS = 2 * np.pi * 50
 DT, WINDOW, T_END = 5e-4, .2, 14.0  # s
@@ -193,12 +196,13 @@ def held(x):
     return np.lib.stride_tricks.sliding_window_view(x, CONFIRM, axis=0).max(-1)
 
 
-def experiment(name, worse=1):
+def experiment(name, worse=1, heat=1):
     seed, n = SETS[name]
     rng = np.random.default_rng(seed)
     pumps = make_pumps(rng, n)
     refs = [reference(m) for m in pumps]
     d = make_runs(pumps, rng)
+    d["warm"] = 1 + heat * (d.warm - 1)
     parts = [d.iloc[i:i + 400] for i in range(0, len(d), 400)]
     with ProcessPoolExecutor(12) as pool:
         sims = list(pool.map(run_batch, [(pumps, part) for part in parts]))
@@ -216,7 +220,10 @@ def experiment(name, worse=1):
     d["sat"] = [pumps[i].sat for i in d.pump]
     for m, x in traces.items():
         d[m] = np.where(ok, x, np.inf).min(0)
-    d["speed_at_arm"] = np.concatenate([s["rpm"][round(BLANK / WINDOW)] for s in sims])
+    armed = round(BLANK / WINDOW)
+    d["sim_v_max_pu"] = np.concatenate([s["V"][armed:].max(0) for s in sims]) / V_RATED  # highest 0.2 s window
+    d["sim_flow_mean"] = np.concatenate([s["Q"][armed:].mean(0) for s in sims])
+    d["speed_at_arm"] = np.concatenate([s["rpm"][armed] for s in sims])
     return d, traces, ends, ok
 
 
@@ -227,7 +234,7 @@ def is_dry(d):
 def calibrate():
     d, *_ = experiment("calibrate")
     limits = d.loc[is_dry(d), METHODS].quantile(RECALL)
-    limits.rename("limit").rename_axis("method").to_csv(OUT / "limits.csv")
+    limits.rename("limit").rename_axis("method").to_csv(RERUN / "limits.csv")
     print(limits.round(4).to_string())
     print("Calibration false trips %:\n", ((d.loc[d.case == "healthy", METHODS] <= limits).mean() * 100).round(1).to_string())
     print("runs", len(d), "| slowest speed at 2 s:", round(d.speed_at_arm.min()))
@@ -266,8 +273,8 @@ def test():
     limits = pd.read_csv(OUT / "limits.csv", index_col="method").limit
     d, traces, ends, ok = experiment("test")
     table = score(d, traces, ends, ok, limits)
-    table.round(4).to_csv(OUT / "dynamic_test.csv", index=False)
-    d.round(4).to_csv(OUT / "dynamic_runs.csv", index=False)
+    table.round(4).to_csv(RERUN / "dynamic_test.csv", index=False)
+    d.drop(columns=["sim_v_max_pu", "sim_flow_mean"]).round(4).to_csv(RERUN / "dynamic_runs.csv", index=False)
     h = d[d.case == "healthy"]
     rows = []
     for name, new, old in (("H1", "adjusted current", "fixed current"), ("H6", "fixed power", "adjusted current"),
@@ -278,7 +285,7 @@ def test():
         lo, hi = bootstrap(g, lambda s: 1 - s[:, 0] / np.maximum(s[:, 1], 1), tail=2.5 / 3)
         rows.append([name, new, old, g.bad.sum(), g.bad2.sum(), len(g), 1 - g.bad.sum() / max(g.bad2.sum(), 1), lo, hi])
     result = pd.DataFrame(rows, columns="id new old false_trips_new false_trips_old healthy_runs reduction lo hi".split())
-    result.round(4).to_csv(OUT / "hypotheses.csv", index=False)
+    result.round(4).to_csv(RERUN / "hypotheses.csv", index=False)
     print(result.round(3).to_string(index=False))
     print(table.round(2).T.to_string())
 
@@ -287,7 +294,15 @@ def stress():
     """Secondary: the same test runs and frozen limits with three times the sensor error."""
     limits = pd.read_csv(OUT / "limits.csv", index_col="method").limit
     table = score(*experiment("test", worse=3), limits)
-    table.round(4).to_csv(OUT / "dynamic_stress.csv", index=False)
+    table.round(4).to_csv(RERUN / "dynamic_stress.csv", index=False)
+    print(table[["method", "false_trip_pct", "missed_dry_pct"]].round(2).to_string(index=False))
+
+
+def hot():
+    """Secondary: the same test runs and frozen limits with resistance up to 1.5 times cold, as sim/thermal.py found."""
+    limits = pd.read_csv(OUT / "limits.csv", index_col="method").limit
+    table = score(*experiment("test", heat=2), limits)
+    table.round(4).to_csv(RERUN / "dynamic_hot.csv", index=False)
     print(table[["method", "false_trip_pct", "missed_dry_pct"]].round(2).to_string(index=False))
 
 
@@ -379,9 +394,11 @@ def graz():
     print("5. TU Graz 3.7 kW motor, no load, 50 Hz (its own test supplied the parameters, so this checks equations only)")
     print(t.round(2).to_string(index=False))
     near = t[t.V_phase.between(.8 * V_RATED, 1.15 * V_RATED)]
-    print("   at 0.80-1.15 of rated voltage, largest error: current %.1f%%, power %.1f%%; measured current rises %.0f%%" % (
+    print("   at %.2f-%.2f of rated voltage, largest error: current %.1f%%, power %.1f%%; measured current rises %.0f%%" % (
+        near.V_phase.min() / V_RATED, near.V_phase.max() / V_RATED,
         100 * (near.I_model / near.I_measured - 1).abs().max(), 100 * (near.P_model / near.P_measured - 1).abs().max(),
         100 * (near.I_measured.max() / near.I_measured.min() - 1)))
+    return t
 
 
 def check():
@@ -391,4 +408,5 @@ def check():
 
 
 if __name__ == "__main__":
-    {"check": check, "calibrate": calibrate, "test": test, "stress": stress}[sys.argv[1]]()
+    RERUN.mkdir(exist_ok=True)
+    {"check": check, "calibrate": calibrate, "test": test, "stress": stress, "hot": hot}[sys.argv[1]]()

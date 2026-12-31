@@ -1,0 +1,13 @@
+id,endpoint,new,old,count_new,count_old,runs,diff_points,lo,hi,relative_reduction
+H1,false trips,adjusted current,fixed current,888,2855,4000,-49.175,-51.3,-47.025,0.6889667250437828
+H6,false trips,fixed power,adjusted current,0,888,4000,-22.2,-23.85,-20.59145833333332,1.0
+H7,false trips,fixed power,adjusted power factor,0,24,4000,-0.6,-0.9,-0.35,1.0
+H1,early stops before water loss,adjusted current,fixed current,341,1208,2000,-43.35,-46.2,-40.58291666666664,0.7177152317880795
+H6,early stops before water loss,fixed power,adjusted current,0,341,2000,-17.05,-19.0,-15.15,1.0
+H7,early stops before water loss,fixed power,adjusted power factor,0,11,2000,-0.55,-1.0,-0.2,1.0
+H1,"missed dry runs, first trip",adjusted current,fixed current,69,32,3200,1.15625,0.65625,1.71875,-1.15625
+H6,"missed dry runs, first trip",fixed power,adjusted current,68,69,3200,-0.03125,-0.96875,0.9481770833333485,0.01449275362318836
+H7,"missed dry runs, first trip",fixed power,adjusted power factor,68,62,3200,0.1875,-0.59375,1.0,-0.09677419354838701
+H1,early or missed dry runs,adjusted current,fixed current,410,1240,3200,-25.9375,-27.729427083333334,-24.17682291666665,0.6693548387096775
+H6,early or missed dry runs,fixed power,adjusted current,68,410,3200,-10.6875,-12.125,-9.1875,0.8341463414634146
+H7,early or missed dry runs,fixed power,adjusted power factor,68,73,3200,-0.15625,-0.96875,0.6875,0.06849315068493156

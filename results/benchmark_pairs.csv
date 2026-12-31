@@ -1,0 +1,13 @@
+arm,against,endpoint,difference_points,low,high
+B4 adjusted current + advice,B0 fixed current,false_stop,-44.38,-47.75,-41.12
+B4 adjusted current + advice,B0 fixed current,early,-40.33,-44.33,-36.5
+B4 adjusted current + advice,B0 fixed current,caught,28.25,25.25,31.25
+B4 adjusted current + advice,B3 adjusted current,false_stop,0.0,0.0,0.0
+B4 adjusted current + advice,B3 adjusted current,early,0.0,0.0,0.0
+B4 adjusted current + advice,B3 adjusted current,caught,0.0,0.0,0.0
+BP fixed power,B3 adjusted current,false_stop,-22.5,-25.38,-19.75
+BP fixed power,B3 adjusted current,early,-17.5,-20.83,-14.17
+BP fixed power,B3 adjusted current,caught,12.62,9.75,15.5
+BP+ each pump's own power limit,BP fixed power,false_stop,0.0,0.0,0.0
+BP+ each pump's own power limit,BP fixed power,early,0.0,0.0,0.0
+BP+ each pump's own power limit,BP fixed power,caught,2.88,1.62,4.25

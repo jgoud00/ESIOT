@@ -1,0 +1,6 @@
+check,quantity,change,limit,verdict
+switched load,"current, largest difference, % of peak, 200 us steps",2.476821905823624,1.0,fail
+switched load,"current, largest difference, % of peak, 20 us steps",9.40980970413327e-05,1.0,pass
+switched load,"time the current stops, steps apart",0.0,1.5,pass
+switched load,"same result twice in one process, A",0.0,1e-12,pass
+switched load,"same result in a new process, A",0.0,1e-12,pass

@@ -4,9 +4,6 @@ SIMULATION ONLY, steady running. Run: python sim/small_test.py
 """
 from pathlib import Path
 
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from scipy.optimize import brentq, fsolve
@@ -147,6 +144,9 @@ def check(d, motors):
 
 
 def plot(d):
+    import matplotlib  # here, so the simulator also runs where it is not installed
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
     fig, ax = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
     for a, col, label in ((ax[0], "I", "Line current (A)"), (ax[1], "P", "Input power (W)")):
         for cond, load, colour in (("healthy", "normal", "#1f6fb4"), ("healthy", "low", "#3a9a5b"), ("dry", "none", "#c8452d")):

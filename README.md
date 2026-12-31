@@ -1,11 +1,19 @@
 # Pump Guardian
 
-**Which electrical signal best detects a dry run when supply voltage is unstable: fixed current, voltage-adjusted current or active power?** This simulation study compares the three on the same virtual pump.
+**Which electrical signal best detects a dry run when supply voltage is unstable: current, power factor or active power?** This simulation study compares them on the same virtual pumps, with and without adjusting for voltage.
 
-**Current status · 31 December 2026** — A steady-state [small test](sim/small_test.py) is complete: active power separated dry from healthy pumps best, then voltage-adjusted current, then fixed current ([results](results/small_test.csv)). This is exploratory and depends on assumed motor values. The literature review, pump selection and measurement audits through Step 2C are complete. The next task is Step 3, testing OpenModelica and Python compatibility. The time-based simulator, AI, protection logic and viewer have not been built. No Level 4 or Level 5 result is claimed.
+**Status, 31 December 2026: complete as a simulation project. No real pump was tested, and none will be.**
+
+- **Main result:** active power had no false trips in 4,000 healthy runs, against 22% for voltage-adjusted current and 71% for fixed current. All methods caught over 95% of dry runs ([frozen test](16_results.md), [first-trip analysis](docs/scoring_amendment.md)).
+- **Protection:** a [supervisor](19_protection.md) that switches the simulated pump. Its [improved version](21_improvements.md) stopped 95% of dry pumps within 1.08 s, missed none of 144 and never stopped a healthy one in 240 runs, all at 100 L/min or more. A site with lower flows must [set its limit there](21_improvements.md).
+- **What failed:** the original idea, voltage-adjusted current with AI advice, caught only 84.5% of dry runs ([benchmark](24_benchmark.md)). Also naming a restricted outlet ([diagnosis](22_diagnosis.md)), finding all currents 30% too high often enough, and noticing a voltage sensor that is 10% wrong ([details](21_improvements.md)).
+- **Biggest unknown:** the power a dry pump draws is assumed. A real pump that draws more than its limit when dry would be missed.
+
+The model meets the project's own Level 4 definition. **Level 5, a check against real measurements, is not reached** and was [closed without data](docs/measurement_status.md). A farm study with this same pump offers data on request, not yet asked for. The [paper draft](paper/dry_run_paper.docx) still needs its authors.
 
 ## Start here
 
+- [3D replay](viewer/index.html) — open in a browser and watch a dip, a dry run and a lost connection. No network needed.
 - [Complete offline handbook](deliverables/Pump_Guardian_Handbook.html) — open in a browser to read the project record, evidence, detailed plan and handoff in one file.
 - [Project record and roadmap](13_project_record_and_roadmap.md) — what is done, why it matters, open questions and work through final evaluation.
 - [Developer handoff](HANDOFF.md) — the first compatibility tests, audit commands and what to record.
@@ -34,6 +42,20 @@ On a separate Dutch bench, the healthy reference measured 21.39 A. Severe inlet 
 | [12 Step 2C](12_step_2c_results.md) | Voltage tests, restriction measurements and remaining gaps |
 | [13 Project record](13_project_record_and_roadmap.md) | Integrated status and future execution plan |
 | [14 Novelty check](14_novelty_check.md) | What already exists and what the paper can claim |
+| [15 Test protocol](15_test_protocol.md) | Rules, limits and cases fixed before the test |
+| [16 Results](16_results.md) | Test results, failures, model checks and how to rerun |
+| [17 Physical model](17_physical_model.md) | Coupled three-phase model, fault cases, which assumptions matter, heating |
+| [18 Numerical checks](18_numerical_checks.md) | Step size, energy and water balance, with limits fixed beforehand |
+| [19 Protection](19_protection.md) | Sensors, rules and states of the supervisor, and what happens when it really switches the pump |
+| [20 Exported model](20_exported_model.md) | The same pump solved by OpenModelica, compared with the Python model |
+| [21 Improved protection](21_improvements.md) | What was wrong with the supervisor, the fixes and two rounds of tests |
+| [22 Diagnosis](22_diagnosis.md) | Naming the fault, and where that fails |
+| [23 Messages](23_messages.md) | Alerts over an unreliable link |
+| [24 Wider benchmark](24_benchmark.md) | Five methods, five seeds, each switching its own pump |
+| [25 Replay](25_replay.md) | What the 3D view shows and how it was checked |
+| [Measurement status](docs/measurement_status.md) | Why Phases 6 and 7 have no data |
+| [Rebuild guide](docs/rebuild.md) and [release checklist](docs/release_checklist.md) | How to run everything again, and what is left before publishing |
+| [Scoring amendment](docs/scoring_amendment.md) | First-trip analysis added after the test |
 
 ## Folder guide
 
@@ -42,6 +64,8 @@ On a separate Dutch bench, the healthy reference measured 21.39 A. Severe inlet 
 - `research/corpus/` holds the literature records, screening decisions, reference IDs and archived DOI results.
 - `research/level5/` holds external measurements, source metadata and derived tables. Read [the data guide](research/level5/README.md) before fitting or sharing anything.
 - `report_src/` holds the editable sources of the five citation-rendered reports. `scripts/` holds the research pipeline, data audits and documentation tools.
-- `deliverables/` holds the offline handbook. The planned plant, simulator, viewer and results directories are future work.
+- `configs/` holds every model value with its range and source.
+- `sim/` holds the simulation, `results/` its tables and `tests/` the scoring tests. `archive/` holds an untouched copy of the frozen study.
+- `deliverables/` holds the offline handbook and development plan. `plant/` holds the OpenModelica model. `viewer/` holds the 3D replay and `runs/` its recorded runs.
 
-The four-week schedule and Python-only physics model in earlier documents are historical. The current plan uses one coupled OpenModelica plant, Python and FMPy for orchestration, scikit-learn for diagnosis, virtual CAN for alerts and Blender with Three.js for offline replay. The ten-week outline is an estimate. Independent validation depends on obtaining matching measurements.
+The four-week schedule and Python-only physics model in earlier documents are historical. The studies run on the Python model, and the OpenModelica model checks it. The virtual CAN link needs no extra package, and the viewer uses the browser's own WebGL instead of Three.js.

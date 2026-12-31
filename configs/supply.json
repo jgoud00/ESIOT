@@ -1,0 +1,17 @@
+{
+ "about": "Three-wire supply, cable and contactor. The voltage and power tap is in the starter panel: after the source impedance, before the contactor and cable.",
+ "parameters": {
+  "r_source": {"value": 0.2, "low": 0.02, "high": 0.6, "unit": "ohm per phase", "status": "assumed", "source": "Depends on the transformer and rural line. No site data"},
+  "x_source": {"value": 0.15, "low": 0.02, "high": 0.5, "unit": "ohm per phase at 50 Hz", "status": "assumed", "source": "Depends on the transformer and rural line. No site data"},
+  "r_cable": {"value": 0.44, "low": 0.15, "high": 1.5, "unit": "ohm per phase", "status": "derived", "source": "2.5 mm2 copper at 7.41 ohm/km (IEC 60228 class 2), 20-200 m, 60 m typical. Cable length is assumed"},
+  "x_cable": {"value": 0.006, "low": 0.002, "high": 0.02, "unit": "ohm per phase at 50 Hz", "status": "assumed", "source": "About 0.1 ohm/km for a small multicore cable, same lengths"},
+  "unbalance": {"value": 0, "low": 0, "high": 0.03, "unit": "negative-sequence voltage, share of positive", "status": "standard limit", "source": "EN 50160 allows 2 %, and 3 % in some areas. Zero keeps the balanced reference case"},
+  "unbalance_angle": {"value": 0, "low": 0, "high": 6.2832, "unit": "rad", "status": "assumed", "source": "Angle of the negative-sequence voltage"},
+  "h5": {"value": 0, "low": 0, "high": 0.06, "unit": "5th harmonic voltage, share of fundamental", "status": "standard limit", "source": "EN 50160 limit 6 %. Zero keeps the reference case"},
+  "h7": {"value": 0, "low": 0, "high": 0.05, "unit": "7th harmonic voltage, share of fundamental", "status": "standard limit", "source": "EN 50160 limit 5 %. Zero keeps the reference case"},
+  "t_close": {"value": 0.02, "low": 0.01, "high": 0.03, "unit": "s, coil energised to contacts closed", "status": "assumed", "source": "Typical of small contactors. No model has been chosen"},
+  "t_open": {"value": 0.01, "low": 0.005, "high": 0.02, "unit": "s, coil released to contacts apart", "status": "assumed", "source": "Typical of small contactors. Each pole then breaks at its next current zero"},
+  "dropout": {"value": 0.5, "low": 0.2, "high": 0.75, "unit": "coil voltage, share of rated, below which it releases", "status": "standard range", "source": "IEC 60947-4-1 allows release anywhere from 20 % to 75 %"},
+  "pickup": {"value": 0.7, "low": 0.6, "high": 0.85, "unit": "coil voltage, share of rated, needed to close", "status": "assumed", "source": "IEC 60947-4-1 requires closing by 85 %. Real contactors usually close lower"}
+ }
+}

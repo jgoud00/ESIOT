@@ -1,0 +1,17 @@
+{
+ "about": "Open sump, suction pipe, pump, check valve, delivery valve and pipe. Friction not covered here is solved so that the healthy pump gives the flow set for the run at 2900 rpm.",
+ "parameters": {
+  "lift": {"value": 1.5, "low": -1, "high": 3, "unit": "m, pump above water level at the start (negative is flooded)", "status": "assumed", "source": "The series allows up to 7 m, which is not used as a default"},
+  "static": {"value": 10, "low": 5, "high": 15, "unit": "m, total rise from water level to outlet", "status": "assumed", "source": "Range of 15_test_protocol.md. "},
+  "suction_loss": {"value": 0.9, "low": 0.3, "high": 1.5, "unit": "m at 300 L/min", "status": "assumed", "source": "About 5 m of DN50 pipe with a foot valve"},
+  "valve_loss": {"value": 0.2, "low": 0.05, "high": 0.4, "unit": "fully open delivery valve, share of the friction outside the suction pipe", "status": "assumed", "source": "No valve has been chosen"},
+  "pipe_m": {"value": 30, "low": 10, "high": 50, "unit": "m of 50 mm pipe, sets water inertia", "status": "assumed", "source": "Range of 15_test_protocol.md. "},
+  "sump_area": {"value": 2, "low": 0.5, "high": 1000, "unit": "m2", "status": "assumed", "source": "Water level changes by flow divided by this area. The large value holds the level still"},
+  "cover": {"value": 1, "low": 0.2, "high": 3, "unit": "m of water above the intake at the start", "status": "assumed", "source": "The pump draws air once the level falls this far"},
+  "inflow": {"value": 300, "low": 0, "high": 400, "unit": "L/min into the sump", "status": "assumed", "source": "Keeps the level nearly steady at normal flow"},
+  "p_atm": {"value": 10.33, "low": 8.4, "high": 10.33, "unit": "m of water", "status": "physical", "source": "Sea level to about 1700 m altitude"},
+  "p_vap": {"value": 0.32, "low": 0.13, "high": 0.75, "unit": "m of water", "status": "physical", "source": "Water at 25 C, range 10-40 C"},
+  "drain": {"value": 1.5, "low": 0.2, "high": 3, "unit": "s to lose prime fully", "status": "assumed", "source": "Range of 15_test_protocol.md. "},
+  "fill": {"value": 3, "low": 1, "high": 10, "unit": "s to prime fully again", "status": "assumed", "source": "Only used in recovery cases"}
+ }
+}

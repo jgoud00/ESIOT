@@ -1,0 +1,61 @@
+true,HEALTHY,DRY_RUN,OUTLET_RESTRICTED,SUCTION_RESTRICTED,JAM,SUPPLY_FAULT,UNKNOWN,set,model
+HEALTHY,4827,1,0,0,0,40,0,test,rules only
+DRY_RUN,0,1522,0,0,0,4,0,test,rules only
+OUTLET_RESTRICTED,587,598,0,0,0,11,0,test,rules only
+SUCTION_RESTRICTED,645,174,0,0,0,0,0,test,rules only
+JAM,252,0,0,0,441,6,0,test,rules only
+SUPPLY_FAULT,69,0,0,0,0,1695,0,test,rules only
+HEALTHY,1892,0,4,13,3,6,2950,test,logistic regression
+DRY_RUN,0,1388,0,0,0,0,138,test,logistic regression
+OUTLET_RESTRICTED,19,44,7,2,0,0,1124,test,logistic regression
+SUCTION_RESTRICTED,32,25,0,1,0,0,761,test,logistic regression
+JAM,0,0,0,0,679,0,20,test,logistic regression
+SUPPLY_FAULT,60,0,0,1,0,1310,393,test,logistic regression
+HEALTHY,1692,0,1,4,0,1,3170,test,linear support vector machine
+DRY_RUN,0,1401,0,0,0,0,125,test,linear support vector machine
+OUTLET_RESTRICTED,37,68,1,2,0,0,1088,test,linear support vector machine
+SUCTION_RESTRICTED,31,55,0,0,0,0,733,test,linear support vector machine
+JAM,0,0,0,0,670,0,29,test,linear support vector machine
+SUPPLY_FAULT,53,0,0,0,0,1236,475,test,linear support vector machine
+HEALTHY,2703,0,2,5,1,5,2152,test,small network (16)
+DRY_RUN,0,1385,0,0,0,0,141,test,small network (16)
+OUTLET_RESTRICTED,72,54,1,0,0,0,1069,test,small network (16)
+SUCTION_RESTRICTED,51,19,0,0,0,0,749,test,small network (16)
+JAM,0,0,0,0,699,0,0,test,small network (16)
+SUPPLY_FAULT,7,0,0,0,0,1729,28,test,small network (16)
+HEALTHY,2308,2,8,19,0,2,2529,test,"large network (64, 64)"
+DRY_RUN,0,1323,1,1,0,0,201,test,"large network (64, 64)"
+OUTLET_RESTRICTED,28,22,18,4,0,0,1124,test,"large network (64, 64)"
+SUCTION_RESTRICTED,6,3,2,1,0,2,805,test,"large network (64, 64)"
+JAM,0,0,0,0,699,0,0,test,"large network (64, 64)"
+SUPPLY_FAULT,8,0,1,0,0,1735,20,test,"large network (64, 64)"
+HEALTHY,2320,0,0,0,0,15,0,"test, low voltage never trained",rules only
+DRY_RUN,0,601,0,0,0,0,0,"test, low voltage never trained",rules only
+OUTLET_RESTRICTED,398,201,0,0,0,14,0,"test, low voltage never trained",rules only
+SUCTION_RESTRICTED,296,59,0,0,0,0,0,"test, low voltage never trained",rules only
+JAM,159,0,0,0,348,8,0,"test, low voltage never trained",rules only
+SUPPLY_FAULT,8,0,0,0,0,584,0,"test, low voltage never trained",rules only
+HEALTHY,616,0,1,3,0,0,1715,"test, low voltage never trained",logistic regression
+DRY_RUN,0,532,0,0,0,0,69,"test, low voltage never trained",logistic regression
+OUTLET_RESTRICTED,31,19,0,4,0,0,559,"test, low voltage never trained",logistic regression
+SUCTION_RESTRICTED,35,0,0,1,0,0,319,"test, low voltage never trained",logistic regression
+JAM,0,0,0,0,515,0,0,"test, low voltage never trained",logistic regression
+SUPPLY_FAULT,4,0,0,0,0,587,1,"test, low voltage never trained",logistic regression
+HEALTHY,503,0,1,0,0,0,1831,"test, low voltage never trained",linear support vector machine
+DRY_RUN,0,559,0,0,0,0,42,"test, low voltage never trained",linear support vector machine
+OUTLET_RESTRICTED,33,20,0,1,0,0,559,"test, low voltage never trained",linear support vector machine
+SUCTION_RESTRICTED,34,0,0,0,0,0,321,"test, low voltage never trained",linear support vector machine
+JAM,0,0,0,0,515,0,0,"test, low voltage never trained",linear support vector machine
+SUPPLY_FAULT,4,0,0,0,0,585,3,"test, low voltage never trained",linear support vector machine
+HEALTHY,1162,0,2,0,0,47,1124,"test, low voltage never trained",small network (16)
+DRY_RUN,0,559,0,0,0,0,42,"test, low voltage never trained",small network (16)
+OUTLET_RESTRICTED,40,3,0,1,0,2,567,"test, low voltage never trained",small network (16)
+SUCTION_RESTRICTED,50,0,0,0,0,0,305,"test, low voltage never trained",small network (16)
+JAM,0,0,0,0,515,0,0,"test, low voltage never trained",small network (16)
+SUPPLY_FAULT,2,0,0,0,0,589,1,"test, low voltage never trained",small network (16)
+HEALTHY,1156,0,1,13,0,42,1123,"test, low voltage never trained","large network (64, 64)"
+DRY_RUN,0,519,0,0,0,0,82,"test, low voltage never trained","large network (64, 64)"
+OUTLET_RESTRICTED,36,1,3,37,0,1,535,"test, low voltage never trained","large network (64, 64)"
+SUCTION_RESTRICTED,50,0,0,0,0,0,305,"test, low voltage never trained","large network (64, 64)"
+JAM,0,0,0,0,515,0,0,"test, low voltage never trained","large network (64, 64)"
+SUPPLY_FAULT,1,0,0,0,0,590,1,"test, low voltage never trained","large network (64, 64)"

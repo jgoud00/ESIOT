@@ -1,12 +1,28 @@
 # Pump Guardian | Development handoff
 
-**31 December 2026 · Research and data audit complete through Step 2C. Exploratory steady-state small test complete (`python sim/small_test.py`). Step 3 has not started.**
+**31 December 2026 · All 11 phases of the [development plan](deliverables/Pump_Guardian_Development_Plan.docx) are closed. The project is simulation only, by decision.**
 
-The research question changed after that test. See section 2.0 of the [scope](07_simulation_only_scope.md).
+The research question changed after the small test. See section 2.0 of the [scope](07_simulation_only_scope.md).
+
+| Phase | State | Where |
+|---|---|---|
+| 1 Benchmark and paper corrections | Complete | [Scoring amendment](docs/scoring_amendment.md) |
+| 2 Physical model | Complete, assumed values | [17](17_physical_model.md) |
+| 3 Numerical checks | Passed | [18](18_numerical_checks.md) |
+| 4 Supervisor | Complete. Missed its 1.5 s goal | [19](19_protection.md) |
+| 5 Exported model | Complete. Needs 20 µs steps | [20](20_exported_model.md) |
+| 5b Improved protection | 1.5 s goal met. One of the sensor limits failed | [21](21_improvements.md) |
+| 6 and 7 Measurements and validation | **Not done, no data. No Level 5 claim** | [Status](docs/measurement_status.md) |
+| 8 Fault naming | Better than rules, but a restricted outlet cannot be named | [22](22_diagnosis.md) |
+| 9 Messages | Passed | [23](23_messages.md) |
+| 10 3D replay | Passed | [25](25_replay.md) |
+| 11 Benchmark and release | Benchmark done, not published | [24](24_benchmark.md), [checklist](docs/release_checklist.md) |
+
+**What is left needs a person:** author names, a licence, and the decision to commit and publish. See the [release checklist](docs/release_checklist.md). To run everything again, use the [rebuild guide](docs/rebuild.md).
 
 Open the [project record](13_project_record_and_roadmap.md) for the complete technical history, evidence, future work and acceptance tests. Use [09](09_level_5_plan.md) to track engineering tasks. The [scope](07_simulation_only_scope.md) and [benchmark](06_simulation_plan.md) preserve the hypotheses and test definitions. The four-week Python-only proposal has been superseded for implementation.
 
-## Resume here
+## The original compatibility steps, now done
 
 **First deliverable** — a reproducible compatibility report demonstrating that Python can advance a Windows x64 OpenModelica FMU and that the same inputs produce comparable native and imported behaviour. Do this before investing in a dashboard, datasets of simulated runs or model training.
 
@@ -21,19 +37,19 @@ Open the [project record](13_project_record_and_roadmap.md) for the complete tec
 
 ### Compatibility worksheet
 
-Every row starts pending. Replace a status only with a dated command, input hash, observed result and log location. A blocked viewer need not stop electrical modelling.
+Evidence for the finished rows is in the [compatibility report](results/compatibility.md), dated 31 December 2026. Replace a status only with a dated command, input hash, observed result and log location. A blocked viewer need not stop electrical modelling.
 
 | Test | Evidence needed for a pass | State |
 |---|---|---|
-| Environment | Exact toolchain, interpreter, architecture, dependencies and clean rebuild | Pending |
-| FMI export | FMU, metadata check, solver and native source hash | Pending |
-| Switched load | Native and FMU overlays with explicit tolerances | Pending |
-| Coupled plant | Stable wet operation, supply dip and causal contactor response | Pending |
-| Repeatability | Second process, actual project path and same schedule | Pending |
-| Failure handling | Rejected malformed inputs and retained invalid-run logs | Pending |
-| Messaging | Local event round trip and timeout independent of the plant clock | Pending |
-| Offline view | Local geometry and trace displayed without network requests | Pending |
-| Compute budget | Runtime, RAM, storage and revised feasible run count | Pending |
+| Environment | Exact toolchain, interpreter, architecture, dependencies and clean rebuild | Pass |
+| FMI export | FMU, metadata check, solver and native source hash | Pass |
+| Switched load | Native and FMU overlays with explicit tolerances | Pass at 20 µs, **fail at 200 µs** |
+| Coupled plant | Stable wet operation, supply dip and causal contactor response | Pass |
+| Repeatability | Second process, actual project path and same schedule | Pass |
+| Failure handling | Rejected malformed inputs and retained invalid-run logs | Pass |
+| Messaging | Local event round trip and timeout independent of the plant clock | Pass ([23](23_messages.md)) |
+| Offline view | Local geometry and trace displayed without network requests | Pass ([25](25_replay.md)) |
+| Compute budget | Runtime, RAM, storage and revised feasible run count | Measured: large sets of runs stay on plant.py |
 
 ## Preserve these decisions
 

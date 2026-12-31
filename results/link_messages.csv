@@ -1,0 +1,111 @@
+fault,link,received_s,happened_s,severity,message
+healthy,good link,0.2,0.2,info,The pump is starting.
+healthy,all frames lost,2.0,,warning,No connection to the pump. Its protection keeps working on its own.
+healthy,30% lost,0.6,0.2,info,The pump is starting.
+healthy,30% damaged,0.6,0.2,info,The pump is starting.
+healthy,"delayed, repeated, reordered, replayed",0.2,0.2,info,The pump is starting.
+healthy,off from 5 s to 20 s,0.2,0.2,info,The pump is starting.
+healthy,off from 5 s to 20 s,7.0,,warning,No connection to the pump. Its protection keeps working on its own.
+healthy,off from 5 s to 20 s,20.2,,info,The connection to the pump is back.
+"dip, then water lost",good link,0.2,0.2,info,The pump is starting.
+"dip, then water lost",good link,9.2,9.2,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",good link,14.6,14.6,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost",good link,17.8,17.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",good link,23.2,23.2,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost",all frames lost,2.0,,warning,No connection to the pump. Its protection keeps working on its own.
+"dip, then water lost",30% lost,0.2,0.2,info,The pump is starting.
+"dip, then water lost",30% lost,9.2,9.2,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",30% lost,14.6,14.6,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost",30% lost,18.0,17.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",30% lost,23.2,23.2,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost",30% damaged,0.2,0.2,info,The pump is starting.
+"dip, then water lost",30% damaged,9.2,9.2,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",30% damaged,14.6,14.6,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost",30% damaged,18.0,17.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",30% damaged,23.2,23.2,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost","delayed, repeated, reordered, replayed",0.2,0.2,info,The pump is starting.
+"dip, then water lost","delayed, repeated, reordered, replayed",9.2,9.2,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost","delayed, repeated, reordered, replayed",14.6,14.6,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost","delayed, repeated, reordered, replayed",17.8,17.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost","delayed, repeated, reordered, replayed",23.2,23.2,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost",off from 5 s to 20 s,0.2,0.2,info,The pump is starting.
+"dip, then water lost",off from 5 s to 20 s,7.0,,warning,No connection to the pump. Its protection keeps working on its own.
+"dip, then water lost",off from 5 s to 20 s,20.2,,info,The connection to the pump is back.
+"dip, then water lost",off from 5 s to 20 s,20.2,9.2,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",off from 5 s to 20 s,20.2,14.6,info,The pump is starting again to see whether the problem is gone.
+"dip, then water lost",off from 5 s to 20 s,20.4,17.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+"dip, then water lost",off from 5 s to 20 s,23.2,23.2,info,The pump is starting again to see whether the problem is gone.
+water lost for good,good link,0.2,0.2,info,The pump is starting.
+water lost for good,good link,7.8,7.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,good link,13.2,13.2,info,The pump is starting again to see whether the problem is gone.
+water lost for good,good link,16.4,16.4,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,good link,21.8,21.8,info,The pump is starting again to see whether the problem is gone.
+water lost for good,good link,25.0,25.0,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,good link,25.4,25.4,urgent,The pump stays off until someone checks it and presses reset.
+water lost for good,all frames lost,2.0,,warning,No connection to the pump. Its protection keeps working on its own.
+water lost for good,30% lost,0.2,0.2,info,The pump is starting.
+water lost for good,30% lost,7.8,7.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,30% lost,13.2,13.2,info,The pump is starting again to see whether the problem is gone.
+water lost for good,30% lost,16.6,16.4,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,30% lost,21.8,21.8,info,The pump is starting again to see whether the problem is gone.
+water lost for good,30% lost,25.0,25.0,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,30% lost,25.4,25.4,urgent,The pump stays off until someone checks it and presses reset.
+water lost for good,30% damaged,0.2,0.2,info,The pump is starting.
+water lost for good,30% damaged,8.0,7.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,30% damaged,13.2,13.2,info,The pump is starting again to see whether the problem is gone.
+water lost for good,30% damaged,16.4,16.4,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,30% damaged,22.2,21.8,info,The pump is starting again to see whether the problem is gone.
+water lost for good,30% damaged,25.0,25.0,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,30% damaged,25.4,25.4,urgent,The pump stays off until someone checks it and presses reset.
+water lost for good,"delayed, repeated, reordered, replayed",0.2,0.2,info,The pump is starting.
+water lost for good,"delayed, repeated, reordered, replayed",7.8,7.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,"delayed, repeated, reordered, replayed",13.2,13.2,info,The pump is starting again to see whether the problem is gone.
+water lost for good,"delayed, repeated, reordered, replayed",16.4,16.4,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,"delayed, repeated, reordered, replayed",21.8,21.8,info,The pump is starting again to see whether the problem is gone.
+water lost for good,"delayed, repeated, reordered, replayed",25.0,25.0,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,"delayed, repeated, reordered, replayed",25.4,25.4,urgent,The pump stays off until someone checks it and presses reset.
+water lost for good,off from 5 s to 20 s,0.2,0.2,info,The pump is starting.
+water lost for good,off from 5 s to 20 s,7.0,,warning,No connection to the pump. Its protection keeps working on its own.
+water lost for good,off from 5 s to 20 s,20.2,,info,The connection to the pump is back.
+water lost for good,off from 5 s to 20 s,20.2,7.8,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,off from 5 s to 20 s,20.2,13.2,info,The pump is starting again to see whether the problem is gone.
+water lost for good,off from 5 s to 20 s,20.4,16.4,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,off from 5 s to 20 s,21.8,21.8,info,The pump is starting again to see whether the problem is gone.
+water lost for good,off from 5 s to 20 s,25.0,25.0,warning,The pump is probably running without water. It was stopped. Check the water level and the suction pipe.
+water lost for good,off from 5 s to 20 s,25.4,25.4,urgent,The pump stays off until someone checks it and presses reset.
+jammed while running,good link,0.2,0.2,info,The pump is starting.
+jammed while running,good link,6.2,6.2,urgent,The pump draws far too much current and may be jammed. It was stopped. Switch off the supply before you look inside.
+jammed while running,good link,6.6,6.6,urgent,The pump stays off until someone checks it and presses reset.
+jammed while running,all frames lost,2.0,,warning,No connection to the pump. Its protection keeps working on its own.
+jammed while running,30% lost,0.4,0.2,info,The pump is starting.
+jammed while running,30% lost,6.4,6.2,urgent,The pump draws far too much current and may be jammed. It was stopped. Switch off the supply before you look inside.
+jammed while running,30% lost,6.8,6.6,urgent,The pump stays off until someone checks it and presses reset.
+jammed while running,30% damaged,0.2,0.2,info,The pump is starting.
+jammed while running,30% damaged,6.2,6.2,urgent,The pump draws far too much current and may be jammed. It was stopped. Switch off the supply before you look inside.
+jammed while running,30% damaged,6.6,6.6,urgent,The pump stays off until someone checks it and presses reset.
+jammed while running,"delayed, repeated, reordered, replayed",0.2,0.2,info,The pump is starting.
+jammed while running,"delayed, repeated, reordered, replayed",6.2,6.2,urgent,The pump draws far too much current and may be jammed. It was stopped. Switch off the supply before you look inside.
+jammed while running,"delayed, repeated, reordered, replayed",6.8,6.6,urgent,The pump stays off until someone checks it and presses reset.
+jammed while running,off from 5 s to 20 s,0.2,0.2,info,The pump is starting.
+jammed while running,off from 5 s to 20 s,7.0,,warning,No connection to the pump. Its protection keeps working on its own.
+jammed while running,off from 5 s to 20 s,20.2,,info,The connection to the pump is back.
+jammed while running,off from 5 s to 20 s,20.2,6.2,urgent,The pump draws far too much current and may be jammed. It was stopped. Switch off the supply before you look inside.
+jammed while running,off from 5 s to 20 s,20.2,6.6,urgent,The pump stays off until someone checks it and presses reset.
+phase lost,good link,0.2,0.2,info,The pump is starting.
+phase lost,good link,6.4,6.4,urgent,One of the three supply wires is dead. The pump was stopped. Call an electrician.
+phase lost,good link,6.8,6.8,urgent,The pump stays off until someone checks it and presses reset.
+phase lost,all frames lost,2.0,,warning,No connection to the pump. Its protection keeps working on its own.
+phase lost,30% lost,0.2,0.2,info,The pump is starting.
+phase lost,30% lost,6.4,6.4,urgent,One of the three supply wires is dead. The pump was stopped. Call an electrician.
+phase lost,30% lost,6.8,6.8,urgent,The pump stays off until someone checks it and presses reset.
+phase lost,30% damaged,0.2,0.2,info,The pump is starting.
+phase lost,30% damaged,6.4,6.4,urgent,One of the three supply wires is dead. The pump was stopped. Call an electrician.
+phase lost,30% damaged,7.0,6.8,urgent,The pump stays off until someone checks it and presses reset.
+phase lost,"delayed, repeated, reordered, replayed",0.2,0.2,info,The pump is starting.
+phase lost,"delayed, repeated, reordered, replayed",6.4,6.4,urgent,One of the three supply wires is dead. The pump was stopped. Call an electrician.
+phase lost,"delayed, repeated, reordered, replayed",6.8,6.8,urgent,The pump stays off until someone checks it and presses reset.
+phase lost,off from 5 s to 20 s,0.2,0.2,info,The pump is starting.
+phase lost,off from 5 s to 20 s,7.0,,warning,No connection to the pump. Its protection keeps working on its own.
+phase lost,off from 5 s to 20 s,20.2,,info,The connection to the pump is back.
+phase lost,off from 5 s to 20 s,20.2,6.4,urgent,One of the three supply wires is dead. The pump was stopped. Call an electrician.
+phase lost,off from 5 s to 20 s,20.2,6.8,urgent,The pump stays off until someone checks it and presses reset.
