@@ -231,6 +231,6 @@ The current implementation schedule is in [09](09_level_5_plan.md). The later re
 - [x] `08_citation_verification_notes.md` — DOI status, missing abstracts, unverified Nguyen 2026, manual supplement details
 - [x] `README.md` — project index, start-here table, corpus glance, limitations
 - [x] `HANDOFF.md` — what's done/not done, next tasks, tools, Week-1 checklist
-- [ ] `sim/` — Python coordinator with OpenModelica plant and tests
-- [ ] `results/` — metrics, tables, figures, run manifest (after final evaluation)
-- [ ] Final post-experiment rendering via `scripts/render_report.py` (includes 08)
+- [x] `sim/` — Python coordinator with OpenModelica plant and tests
+- [x] `results/` — metrics, tables, figures, run manifest (after final evaluation)
+- [x] Final rendering. `scripts/build_handbook.py` does this instead of `render_report.py`

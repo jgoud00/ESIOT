@@ -20,6 +20,6 @@
 |---|---|
 | This folder, main Python | 140 passed |
 | This folder, exported-model Python | 7 passed |
-| A copy with only the files to be published | 118 passed, and the paper builds. The remaining tests need raw data or the exported model, which are not published |
+| A fresh download from GitHub, commit bd41649, 2 January 2027 | 140 passed, all files match the manifest, and the paper builds. The 7 tests of the exported model were not run there, because its build is not published |
 
 Versions: [requirements.txt](../requirements.txt) and [requirements-sim.lock](../requirements-sim.lock). Hashes of the exported models: [compatibility](compatibility.md).

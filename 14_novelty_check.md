@@ -33,6 +33,17 @@ Do not write "first", "novel method" or "no one has done this".
 - Searched: the project's 4,495 saved records (keyword filter), Crossref, Semantic Scholar, general web and Google Patents.
 - Terms: dry run/dry running/underload with active power, power factor, current, voltage variation, sensorless, submersible and irrigation pump, simulation.
 - OpenAlex refused every query and Semantic Scholar refused most (rate limits). IEEE Xplore, Scopus and Google Scholar were **not** searched directly.
-- **Must check:** a 2007 Texas A&M thesis, *Sensorless Fault Diagnosis of Centrifugal Pumps* ([PDF](https://core.ac.uk/download/79653716.pdf)). A search summary says it covers dry running and is insensitive to supply voltage. The site blocked automated reading, so this is unconfirmed.
-- Also unread: [an electro-pump study](https://doi.org/10.1049/smt2.12068) that tests dry running and unbalanced supply. It targets motor faults according to its abstract.
+- **Checked on 1 January 2027:** a search of OpenAlex, a public index that includes IEEE and Elsevier papers, with eight phrases. 400 hits gave nine on pumps with dry running and voltage or power. None compares the signals. IEEE Xplore and Scopus were still not searched directly.
+- **Unread:** Harihara's Texas A&M dissertation, [*Sensorless Fault Diagnosis of Centrifugal Pumps*](https://core.ac.uk/download/79653716.pdf). Its contents list a dry-running section and its abstract says the method is insensitive to supply variations. Both sites that hold it refuse automated reading. An [open chapter by the same authors](https://doi.org/10.5772/26439) was searched: the method compares the harmonics of the current with a model, and the chapter has no result for dry running and no comparison with power limits. So it is a different kind of method, but the dissertation itself should be read.
+- [Jorkesh and Poshtan, 2021](https://doi.org/10.1049/smt2.12068) is not a competitor: its abstract treats dry running as a disturbance while finding motor faults.
 - Patent findings come from page extracts, not a legal review.
+
+## Figures quoted in the paper, checked at the source
+
+| Source | Read | Result |
+|---|---|---|
+| Siemens white paper | Full text | Correct. The four pumps are in Part II. Voltage and current are only watched for hardware faults |
+| Rahmawan et al. | Full text | Correct: 42%, 60%, 12 test samples, all methods 100%, no voltage |
+| Patents US4703387 and US8678303 | Full text | Correct |
+| Sinthusonthishat | Conclusion, in Thai | Correct |
+| Tsvetkov, Kini et al., and the three controllers [1] to [3] | Abstract only | Agree with what the paper says |

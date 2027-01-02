@@ -236,8 +236,7 @@ para(f"Across 9,600 simulated runs, all methods detected over 95% of dry runs un
      "the results support using active power with a limit set for each pump. This has not been confirmed on real hardware.")
 
 doc.add_heading("Code and Data", 1)
-# Change this sentence once the results are really uploaded
-para("The model, frozen rules and results are available from the authors. The repository https://github.com/jgoud00/ESIOT holds an earlier version without them.", align=WD_ALIGN_PARAGRAPH.LEFT)
+para("The model, frozen rules and results are available at https://github.com/jgoud00/ESIOT.", align=WD_ALIGN_PARAGRAPH.LEFT)
 
 doc.add_heading("References", 1)
 for i, ref in enumerate([
@@ -249,7 +248,7 @@ for i, ref in enumerate([
     "A. K. Rahmawan, G. Winasis, and B. H. Kunaryo, “Classification of water pump dry-run and short cycling using a decision tree embedded on an IoT-based ESP32,” Bull. Eng. Sci. Technol. Ind., vol. 4, no. 4, 2026.",
     "D. Capano, “Wattmeter circuit for operating a grinder pump assembly to inhibit operating under run dry or blocked conditions,” U.S. Patent 8 678 303, Mar. 25, 2014.",
     "A. N. Tsvetkov, “Adaptive control algorithms for electric drives of irrigation pumping units in the context of agricultural digitalization: bench studies and on-farm verification,” Agrarian Sci., 2026, doi: 10.32634/0869-8155-2026-409-08-175-180.",
-    "P. G. Kini, R. C. Bansal, and R. S. Aithal, “Performance analysis of centrifugal pumps subjected to voltage variation and unbalance,” IEEE Trans. Ind. Electron., 2008, doi: 10.1109/tie.2007.911947.",
+    "P. G. Kini, R. C. Bansal, and R. S. Aithal, “Performance analysis of centrifugal pumps subjected to voltage variation and unbalance,” IEEE Trans. Ind. Electron., vol. 55, no. 2, pp. 562–569, 2008, doi: 10.1109/tie.2007.911947.",
     "S. Sinthusonthishat, “Load evaluation of three-phase induction motor in case of balanced and unbalanced voltage supplies,” Eng. Trans., vol. 22, no. 2, pp. 79–87, 2019.",
     "Pedrollo S.p.A., “F: Close-coupled centrifugal electric pumps, EN 733, 50 Hz,” data sheet.",
     "K. Heidarikani, P. K. Dhakal, A. Muetze, and R. Seebacher, “CREATOR case: Induction motor data,” TU Graz, 2024, doi: 10.3217/kh3v7-dhn98. Licensed CC BY-NC 4.0.",

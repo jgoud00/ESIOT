@@ -2,10 +2,10 @@
 
 **Which electrical signal best detects a dry run when supply voltage is unstable: current, power factor or active power?** This simulation study compares them on the same virtual pumps, with and without adjusting for voltage.
 
-**Status, 31 December 2026: complete as a simulation project. No real pump was tested, and none will be.**
+**Status, 2 January 2027: complete as a simulation project. No real pump was tested, and none will be.**
 
 - **Main result:** active power had no false trips in 4,000 healthy runs, against 22% for voltage-adjusted current and 71% for fixed current. All methods caught over 95% of dry runs ([frozen test](16_results.md), [first-trip analysis](docs/scoring_amendment.md)).
-- **Protection:** a [supervisor](19_protection.md) that switches the simulated pump. Its [improved version](21_improvements.md) stopped 95% of dry pumps within 1.08 s, missed none of 144 and never stopped a healthy one in 240 runs, all at 100 L/min or more. A site with lower flows must [set its limit there](21_improvements.md).
+- **Protection:** a [supervisor](19_protection.md) that switches the simulated pump. Its [improved version](21_improvements.md) stopped 95% of dry pumps within 1.08 s, missed none of 144 and never stopped a healthy one in 240 runs, all at 100 L/min or more. A site with lower flows must [set its limit there](26_final_checks.md): at 75 to 100 L/min that gave no false stop in 240 runs, against 30 with the usual setting.
 - **What failed:** the original idea, voltage-adjusted current with AI advice, caught only 84.5% of dry runs ([benchmark](24_benchmark.md)). Also naming a restricted outlet ([diagnosis](22_diagnosis.md)), finding all currents 30% too high often enough, and noticing a voltage sensor that is 10% wrong ([details](21_improvements.md)).
 - **Biggest unknown:** the power a dry pump draws is assumed. A real pump that draws more than its limit when dry would be missed.
 

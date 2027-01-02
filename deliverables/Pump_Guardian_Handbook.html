@@ -15,9 +15,9 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 @media print{main{display:block;padding:0}nav{position:static;max-height:none}article{break-before:page;padding:0;border:none}body{font-size:10pt;background:white}td,th{font-size:9pt;color:#132e3a;padding:5px}a{color:inherit}}
 </style></head>
 <body><main><nav><small>PUMP GUARDIAN</small><h2>Project handbook</h2>
-<a href="#part1">01 &nbsp; Project record and roadmap</a><a href="#part2">02 &nbsp; Development handoff</a><a href="#part3">03 &nbsp; Engineering checklist</a><a href="#part4">04 &nbsp; Reference pump</a><a href="#part5">05 &nbsp; Motor measurements</a><a href="#part6">06 &nbsp; Voltage and restriction tests</a><a href="#part7">07 &nbsp; External data guide</a><a href="#part8">08 &nbsp; Phases 6 and 7: no measurements</a><a href="#part9">09 &nbsp; Improved protection</a><a href="#part10">10 &nbsp; Naming the fault</a><a href="#part11">11 &nbsp; Messages to the farmer</a><a href="#part12">12 &nbsp; Wider benchmark</a><a href="#part13">13 &nbsp; 3D replay</a><a href="#part14">14 &nbsp; Release checklist</a><p>31 December 2026<br>Simulation research</p>
+<a href="#part1">01 &nbsp; Project record and roadmap</a><a href="#part2">02 &nbsp; Development handoff</a><a href="#part3">03 &nbsp; Engineering checklist</a><a href="#part4">04 &nbsp; Reference pump</a><a href="#part5">05 &nbsp; Motor measurements</a><a href="#part6">06 &nbsp; Voltage and restriction tests</a><a href="#part7">07 &nbsp; External data guide</a><a href="#part8">08 &nbsp; Phases 6 and 7: no measurements</a><a href="#part9">09 &nbsp; Improved protection</a><a href="#part10">10 &nbsp; Naming the fault</a><a href="#part11">11 &nbsp; Messages to the farmer</a><a href="#part12">12 &nbsp; Wider benchmark</a><a href="#part13">13 &nbsp; 3D replay</a><a href="#part14">14 &nbsp; Final checks</a><a href="#part15">15 &nbsp; Release checklist</a><p>31 December 2026<br>Simulation research</p>
 <p>Keep this file in deliverables to open local data and reports. External publications require internet access.</p></nav>
-<div><article id="part1"><small>CHAPTER 01 / 14</small><h1>Pump Guardian | Project record and implementation roadmap</h1>
+<div><article id="part1"><small>CHAPTER 01 / 15</small><h1>Pump Guardian | Project record and implementation roadmap</h1>
 <p><strong>31 December 2026 · Simulation only · All phases closed, release waits for authors and licence</strong></p>
 <p>The project asks whether a small agricultural pump can be protected using its electrical signals when supply voltage and water demand both change. The main question is now: <strong>which electrical signal best detects a dry run when supply voltage is unstable: current, power factor or active power, with or without voltage adjustment?</strong> The target is fewer false trips while detecting at least 95% of simulated dry runs. The <a href="../07_simulation_only_scope.md">scope</a> records why the question changed. The <a href="../16_results.md">time-based test</a> is complete in simulation, and a <a href="#part9">supervisor</a> with retry and lockout uses its result.</p>
 <h2>1. Where the project stands</h2>
@@ -137,8 +137,8 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 </tr>
 <tr>
 <td>Release</td>
-<td>Prepared, not published</td>
-<td><a href="#part14">Checklist</a>. No pump protection accuracy, safety certification, hardware timing or field performance claims.</td>
+<td>Code and results on GitHub, paper still a draft</td>
+<td><a href="#part15">Checklist</a>. No pump protection accuracy, safety certification, hardware timing or field performance claims.</td>
 </tr>
 </tbody>
 </table>
@@ -397,8 +397,8 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 <p>If matched recordings become available, reopen the evidence audit before changing the target machine. Require repeat runs, machine ID, supply configuration, synchronized voltage and current, RPM, inlet and outlet pressure, flow, uncertainty and a verified loss-of-prime event. Record the licence and ensure calibration and independent evaluation remain disjoint. Report any validation only within the demonstrated range.</p>
 <p>Possible later work includes hardware-in-the-loop comparison, embedded timing and memory measurements, physical CAN testing, real sensing and supervised field evaluation. These require a new scope and suitable facilities. No current artifact qualifies the design for operating equipment. A separate CFD investigation would only be useful if it supplies parameters that can be independently checked.</p>
 <h2>6. Maintenance</h2>
-<p>Update this record and <a href="#part2">the handoff</a> when a milestone has test evidence. Keep the <a href="#part3">active engineering checklist</a> aligned. For extensions to Step 2C add a new versioned evidence folder, preserve raw material and update hashes. A change to a source dataset must not silently rewrite a claimed result. All paths in section 4 are proposed until the corresponding files exist.</p></article><article id="part2"><small>CHAPTER 02 / 14</small><h1>Pump Guardian | Development handoff</h1>
-<p><strong>31 December 2026 · All 11 phases of the <a href="../deliverables/Pump_Guardian_Development_Plan.docx">development plan</a> are closed. The project is simulation only, by decision.</strong></p>
+<p>Update this record and <a href="#part2">the handoff</a> when a milestone has test evidence. Keep the <a href="#part3">active engineering checklist</a> aligned. For extensions to Step 2C add a new versioned evidence folder, preserve raw material and update hashes. A change to a source dataset must not silently rewrite a claimed result. All paths in section 4 are proposed until the corresponding files exist.</p></article><article id="part2"><small>CHAPTER 02 / 15</small><h1>Pump Guardian | Development handoff</h1>
+<p><strong>2 January 2027 · All 11 phases of the <a href="../deliverables/Pump_Guardian_Development_Plan.docx">development plan</a> are closed. The project is simulation only, by decision.</strong></p>
 <p>The research question changed after the small test. See section 2.0 of the <a href="../07_simulation_only_scope.md">scope</a>.</p>
 <table>
 <thead>
@@ -461,12 +461,17 @@ pre,blockquote{margin:1em 0;padding:14px 18px;background:#edf5f4;border-left:4px
 </tr>
 <tr>
 <td>11 Benchmark and release</td>
-<td>Benchmark done, not published</td>
-<td><a href="#part12">24</a>, <a href="#part14">checklist</a></td>
+<td>Benchmark done. Code and results are on GitHub. The paper still needs its authors</td>
+<td><a href="#part12">24</a>, <a href="#part15">checklist</a></td>
+</tr>
+<tr>
+<td>Final checks</td>
+<td>Low flow and combined faults passed. Improved rules on the exported model not finished</td>
+<td><a href="#part14">26</a></td>
 </tr>
 </tbody>
 </table>
-<p><strong>What is left needs a person:</strong> author names, a licence, and the decision to commit and publish. See the <a href="#part14">release checklist</a>. To run everything again, use the <a href="../docs/rebuild.md">rebuild guide</a>.</p>
+<p><strong>What is left needs a person:</strong> author names, a licence, and the decision to commit and publish. See the <a href="#part15">release checklist</a>. To run everything again, use the <a href="../docs/rebuild.md">rebuild guide</a>.</p>
 <p>Open the <a href="#part1">project record</a> for the complete technical history, evidence, future work and acceptance tests. Use <a href="#part3">09</a> to track engineering tasks. The <a href="../07_simulation_only_scope.md">scope</a> and <a href="../06_simulation_plan.md">benchmark</a> preserve the hypotheses and test definitions. The four-week Python-only proposal has been superseded for implementation.</p>
 <h2>The original compatibility steps, now done</h2>
 <p><strong>First deliverable</strong> — a reproducible compatibility report demonstrating that Python can advance a Windows x64 OpenModelica FMU and that the same inputs produce comparable native and imported behaviour. Do this before investing in a dashboard, datasets of simulated runs or model training.</p>
@@ -589,7 +594,7 @@ python -X utf8 scripts/audit_step2c.py
 python -X utf8 scripts/build_handbook.py
 </code></pre>
 <h3>Record the next result</h3>
-<p>Append the milestone and date, what was actually run, machine and dataset IDs, commands, dependency versions, expected and observed values, passed and failed assertions, artifact paths, limitations and the next unresolved decision. If there are no measured results, keep the milestone pending. Do not replace raw records or the underlying research snapshots with generated data.</p></article><article id="part3"><small>CHAPTER 03 / 14</small><h1>Pump Guardian | Level 5 simulation plan</h1>
+<p>Append the milestone and date, what was actually run, machine and dataset IDs, commands, dependency versions, expected and observed values, passed and failed assertions, artifact paths, limitations and the next unresolved decision. If there are no measured results, keep the milestone pending. Do not replace raw records or the underlying research snapshots with generated data.</p></article><article id="part3"><small>CHAPTER 03 / 15</small><h1>Pump Guardian | Level 5 simulation plan</h1>
 <p><strong>Goal</strong> — Determine which electrical signal (fixed current, voltage-adjusted current or active power) gives the fewest false trips without missing dry runs on a small agricultural pump. Build a coupled physical model, calibrate it with measured data and test it against independent recordings. A convincing animation or a high synthetic classification score cannot establish physical accuracy.</p>
 <ul>
 <li><strong>Status, 31 December 2026</strong> — Closed without measurements (<a href="#part8">why</a>). <strong>Level 5 was not reached.</strong> A ticked box was done in simulation, with small differences described in the linked results (<a href="#part1">13</a>). An open box was not done, or only in part.</li>
@@ -689,7 +694,7 @@ python -X utf8 scripts/build_handbook.py
 <li>☑ <strong>Week 2, electrical and mechanical</strong> — Model three-phase source impedance, cable losses, contactor, dynamic induction machine, inertia, friction and shaft coupling. Include starting current, slip and torque transients. Verify no-load, rated load, acceleration, coast-down, phase sequence, sag and recovery. Avoid unconditional slip clipping or assuming current always changes monotonically with voltage.</li>
 <li>☑ <strong>Week 3, hydraulics</strong> — Connect the motor shaft to the pump so hydraulic torque feeds back into motor speed. Use measured head and power curves, reservoir level, suction and delivery elevation, pipe friction, local losses, fluid inertia, check valve and delivery valve. Verify the pump/system curve intersection at several speeds and valve settings. Test zero speed, startup against static head and zero delivery flow without division by zero. Preserve shutoff losses.</li>
 <li>☑ <strong>Week 4, thermal and sensors</strong> — Couple copper and mechanical losses to a thermal network with ambient cooling and temperature-dependent winding resistance. Avoid counting losses twice. Add sensor bandwidth, gain, offset, saturation, quantization, jitter and noise only once. Check aliasing with oversampled reference traces before accepting spectral features.</li>
-<li>☐ <strong>Fault causes</strong> — Sweep discharge restriction from 10% to 60% with a defined valve characteristic. Separate suction restriction, high static head, shutoff, mechanical jam, wear, electrical imbalance, phase loss and sensor failure. Compare healthy voltage changes with a fault at the same voltage. Include combined faults and recovery.</li>
+<li>☑ <strong>Fault causes</strong> — Sweep discharge restriction from 10% to 60% with a defined valve characteristic. Separate suction restriction, high static head, shutoff, mechanical jam, wear, electrical imbalance, phase loss and sensor failure. Compare healthy voltage changes with a fault at the same voltage. Include combined faults and recovery.</li>
 <li>☑ <strong>Dry run and cavitation</strong> — A flooded, single-phase liquid pump model alone cannot validate loss of prime. Add a documented transition from wet to partially primed to dry operation with defensible residual drag and thermal losses. Compare available and required suction head for cavitation risk. Treat unknown two-phase behaviour and unmeasured vibration signatures as uncertain. Never inject a class-specific spectral marker directly into measured current.</li>
 <li><strong>Numerical acceptance</strong> — Compare native and exported models under the same prescribed inputs. Repeat at 200, 100 and 50 µs communication steps, retaining identical physical sampling and controller cadence. Tighten internal tolerances separately. Initial targets are under 1% change in settled RMS current, speed, head and flow between the finest two runs, under 2% in startup peak and under one controller decision interval in trip timing with unchanged event order. Use rated-scale absolute tolerances near zero. Investigate missed events even if averages pass.</li>
 <li><strong>Conservation</strong> — Check mass continuity and integrated energy from electrical input through stored energy, hydraulic work and losses. Define the control volume and sign convention first. Target residual below 1% of input energy over powered reference runs. Check zero-input coast-down against initial stored energy. Report residuals and every failed run.</li>
@@ -751,9 +756,9 @@ python -X utf8 scripts/build_handbook.py
 <h2>8. Demonstrate and release | Weeks 9–10</h2>
 <ul>
 <li>☑ Build an offline Three.js replay of the tank, valve, motor, shaft, pump, pipes and contactor. Drive shaft position from recorded angle, flow cues from signed flow, water level from the reservoir and alarms from event timestamps. Preserve event boundaries and transient peaks when downsampling. Mark slow motion and unvalidated effects visibly.</li>
-<li>☐ Provide pause, scrub, side-by-side baseline comparison and synchronized traces. For interactive experiments, collect scenario edits into a new validated input file, run the same coordinator and load the new result. Keep edited demos outside the locked benchmark. A dropped display frame must never alter physics.</li>
+<li>☑ Provide pause, scrub, side-by-side baseline comparison and synchronized traces (runs F and G of the <a href="#part13">replay</a>; no interactive experiments are offered). For interactive experiments, collect scenario edits into a new validated input file, run the same coordinator and load the new result. Keep edited demos outside the locked benchmark. A dropped display frame must never alter physics.</li>
 <li>☑ Package model sources, pinned dependencies, setup and rebuild instructions, test fixtures, data provenance, split manifest, reproducible experiment command, failed-run log, validation matrix, controller report and offline replay. Respect source redistribution licences. Verify one clean rebuild and one complete replay with networking disabled after dependencies are staged.</li>
-<li>☐ Prioritize measured validation, solver checks and protection tests if the schedule slips. Defer graphics and extra fault classes first. The ten-week estimate depends on data access and measured simulation throughput.</li>
+<li>☑ Prioritize measured validation, solver checks and protection tests if the schedule slips. Defer graphics and extra fault classes first. The ten-week estimate depends on data access and measured simulation throughput.</li>
 </ul>
 <h2>First demonstration to build</h2>
 <ul>
@@ -761,7 +766,7 @@ python -X utf8 scripts/build_handbook.py
 <li><strong>Case B</strong> — Repeat the same supply trace and remove suction after recovery. Show hydraulic torque, measured current, confirmation timer, trip request, contact opening, coast-down and alert.</li>
 <li><strong>Case C</strong> — Repeat B with all CAN messages dropped. The local trip sequence must match B. Record the missing remote alert.</li>
 <li><strong>Evidence</strong> — Save synchronized traces, assertions and manifests for all three. Call this an integration demonstration until the corresponding measured-data tests pass.</li>
-</ul></article><article id="part4"><small>CHAPTER 04 / 14</small><h1>Pump Guardian | Reference pump and measured data</h1>
+</ul></article><article id="part4"><small>CHAPTER 04 / 15</small><h1>Pump Guardian | Reference pump and measured data</h1>
 <blockquote>
 <p>The initial coverage table predates the additional motor and restriction datasets. See the <a href="#part1">combined record and roadmap</a> for current decisions and the next milestone.</p>
 </blockquote>
@@ -870,7 +875,7 @@ python -X utf8 scripts/build_handbook.py
 <li><strong>Proceed</strong> to the isolated compatibility checks in <a href="#part3">the Level 5 plan</a>. Use the selected pump for a Level 4 coupled simulation. Use the external rigs as separate experiments and do not pool their absolute current, pressure or fault thresholds.</li>
 <li><strong>Keep Level 5 open</strong> until there are independent sessions on the same pump with voltage and current, shaft speed, hydraulic flow and differential head under nominal, changed-load and changed-voltage conditions. For a dry-run claim also require measured loss-of-prime onset and the electrical response. Reserve a complete session before fitting. No corpus in this folder meets that combined requirement.</li>
 <li><strong>Recheck offline</strong> from the project root with <code>python -X utf8 scripts/audit_level5_sources.py</code> using Python 3.12, PyMuPDF, pandas and NumPy. The script verifies the source snapshots and regenerates curve, group, timing, RMS and CIRA tables. The coverage matrix is a separate evidence assessment. Individual Zenodo downloads were checked against published MD5 values. Extracted archive subsets use member CRCs. Keep these local reference files out of a public release until source-specific redistribution conditions are reviewed.</li>
-</ul></article><article id="part5"><small>CHAPTER 05 / 14</small><h1>Step 2B | Which equipment can we validate?</h1>
+</ul></article><article id="part5"><small>CHAPTER 05 / 15</small><h1>Step 2B | Which equipment can we validate?</h1>
 <blockquote>
 <p>Step 2C added a running-voltage study and Motor 4 waveforms after this investigation. See the <a href="#part1">combined record and roadmap</a> for current decisions and the next milestone.</p>
 </blockquote>
@@ -972,7 +977,7 @@ python -X utf8 scripts/build_handbook.py
 <li><a href="../research/level5/step2b/search.csv">Ten DataCite dataset queries</a> returned 24 distinct DOI strings, including versions. Matching model-name queries returned zero records. The search also used manufacturer, university, thesis and paper pages. IEEE DataPort was inaccessible to web search. These results describe coverage of this search only.</li>
 <li>The <a href="../research/level5/step2b">local evidence folder</a> retains dc0–dc9 metadata in query order, repository records and both downloaded packages. Run <strong>python scripts/audit_step2b.py</strong> from the project root to check published MD5 values, ZIP member integrity, raw file time axes and CSV inventories. No downloaded code is executed. Respect the noncommercial restriction on TU Graz data when sharing.</li>
 <li><strong>Level 5 remains open.</strong> Require machine identity, independent repeat sessions at nominal and changed load and voltage, synchronized supply and current, speed, flow, suction and discharge pressure, sensor accuracy and timestamped loss of prime for a dry-run claim. Keep a complete session untouched before model fitting. If no matching public release appears, publish the simulation results and separately scoped motor tests without claiming field validation.</li>
-</ul></article><article id="part6"><small>CHAPTER 06 / 14</small><h1>Step 2C | What the measurements can establish</h1>
+</ul></article><article id="part6"><small>CHAPTER 06 / 15</small><h1>Step 2C | What the measurements can establish</h1>
 <blockquote>
 <p>The external observations below are separate from the planned simulation experiments. See the <a href="#part1">combined record and roadmap</a> for current decisions and the next milestone.</p>
 </blockquote>
@@ -1037,7 +1042,7 @@ python -X utf8 scripts/build_handbook.py
 </ul>
 <h2>Reuse and next decision</h2>
 <p>The <a href="https://zenodo.org/records/18500146">latest Oviedo record</a> still lists CC BY 4.0 and points to the same README (MD5 4ee09dba21beb4748874d9bcc1d07019) specifying CC BY-NC-SA. The <a href="https://zenodo.org/records/18422778">related manuscript</a> cannot resolve which terms apply to the data. Leave the dataset outside model fitting and public redistribution until the authors clarify. See the <a href="../research/level5/18500146/ReadMe_RawData_HysteresisBasedStudyCavitationPump.txt">local README</a>.</p>
-<p>Proceed with software compatibility testing independently of validation. For a future measured comparison, obtain matching same-machine nominal, changed-load and changed-voltage sessions plus a separately labelled loss-of-prime transition. Reserve at least one independent session before fitting. A <a href="../research/level5/step2c/data_request.md">draft request for existing measurements</a> is available. No messages have been sent.</p></article><article id="part7"><small>CHAPTER 07 / 14</small><h1>External data guide</h1>
+<p>Proceed with software compatibility testing independently of validation. For a future measured comparison, obtain matching same-machine nominal, changed-load and changed-voltage sessions plus a separately labelled loss-of-prime transition. Reserve at least one independent session before fitting. A <a href="../research/level5/step2c/data_request.md">draft request for existing measurements</a> is available. No messages have been sent.</p></article><article id="part7"><small>CHAPTER 07 / 15</small><h1>External data guide</h1>
 <p>Start with <a href="#part1">the project record</a> and <a href="#part2">the audit instructions</a>. This directory contains public research material and derived tables. No files here are Pump Guardian simulation results.</p>
 <table>
 <thead>
@@ -1100,7 +1105,7 @@ python -X utf8 scripts/build_handbook.py
 </ul>
 <h2>Provenance and release</h2>
 <p>Use the original DOI and creator attribution in <a href="#part4">10</a>, <a href="#part5">11</a> and <a href="#part6">12</a>. Record version, downloaded members, licence terms, transformation and independent session count for each new source. Keep archives immutable. The <a href="../research/level5/SHA256SUMS">initial</a> and <a href="../research/level5/step2c/SHA256SUMS">Motor 4</a> manifests are scoped to the files listed in each. Step 2B uses separate archive checks. A successful checksum validates file integrity only.</p>
-<p>Future matched records should enter a separate versioned directory. Record machine and motor IDs, supply/drive topology, phase order, sensor locations, units, clock synchronization, known errors, load, operating history, event times, severity and allowed use. Deduplicate before fixing splits. Flag missing, unobservable or ambiguous labels. Reserve whole independent runs before fitting. Never turn simulated data into measured truth by renaming a folder.</p></article><article id="part8"><small>CHAPTER 08 / 14</small><h1>Phases 6 and 7 | Real measurements</h1>
+<p>Future matched records should enter a separate versioned directory. Record machine and motor IDs, supply/drive topology, phase order, sensor locations, units, clock synchronization, known errors, load, operating history, event times, severity and allowed use. Deduplicate before fixing splits. Flag missing, unobservable or ambiguous labels. Reserve whole independent runs before fitting. Never turn simulated data into measured truth by renaming a folder.</p></article><article id="part8"><small>CHAPTER 08 / 15</small><h1>Phases 6 and 7 | Real measurements</h1>
 <p><strong>Closed on 31 December 2026 without measurements, by decision. The project stays simulation only.</strong></p>
 <table>
 <thead>
@@ -1188,7 +1193,7 @@ python -X utf8 scripts/build_handbook.py
 </tr>
 </tbody>
 </table>
-<p>The household pump in that search, 0.40 of normal power when dry, was <a href="../16_results.md">already in the list</a>.</p></article><article id="part9"><small>CHAPTER 09 / 14</small><h1>Phase 5b | Fixing the weak points of the protection</h1>
+<p>The household pump in that search, 0.40 of normal power when dry, was <a href="../16_results.md">already in the list</a>.</p></article><article id="part9"><small>CHAPTER 09 / 15</small><h1>Phase 5b | Fixing the weak points of the protection</h1>
 <p><strong>Simulation only. No real pump was tested, and none will be in this project.</strong> Code: <a href="../sim/supervisor.py">supervisor.py</a>, <a href="../sim/protect.py">protect.py</a> (<code>improve</code>), values in <a href="../configs/protection.json">protection.json</a>.</p>
 <p><a href="../19_protection.md">Phase 4</a> missed its time limit, missed 2 of 120 dry runs and could not see two sensor errors. Its rules and results stay as they were. This phase adds a second set of rules and compares both on the same new pumps.</p>
 <h2>What changes</h2>
@@ -1515,7 +1520,7 @@ python -X utf8 scripts/build_handbook.py
 </tr>
 </tbody>
 </table>
-<p>Tables: <a href="../results/low_flow.csv">flows</a>, <a href="../results/low_flow_setting.csv">settings</a>. A lower flow setting brings healthy and dry closer together, so a site with even lower flows needs its own check.</p></article><article id="part10"><small>CHAPTER 10 / 14</small><h1>Phase 8 | Naming the fault</h1>
+<p>Tables: <a href="../results/low_flow.csv">flows</a>, <a href="../results/low_flow_setting.csv">settings</a>. A lower flow setting brings healthy and dry closer together, so a site with even lower flows needs its own check. A full test with switching pumps came later: 30 of 240 healthy runs stopped with the limit set at 100 L/min, none at 75 (<a href="#part14">26</a>).</p></article><article id="part10"><small>CHAPTER 10 / 15</small><h1>Phase 8 | Naming the fault</h1>
 <p><strong>Simulation only. No real pump was tested.</strong> Code: <a href="../sim/diagnosis.py">diagnosis.py</a>, <a href="../sim/train.py">train.py</a>. Data split: <a href="../configs/synthetic_split.json">synthetic_split.json</a>.</p>
 <p>The <a href="../19_protection.md">supervisor</a> already stops the pump. This phase asks a smaller question: <strong>can a compact model tell the farmer what is wrong, better than the supervisor's own rules can?</strong> It only advises. It cannot open or close the contactor.</p>
 <ul>
@@ -1663,7 +1668,7 @@ python -X utf8 scripts/build_handbook.py
 <li><strong>The advice never stopped a pump earlier.</strong> The supervisor's own underload rule was always at least as fast.</li>
 <li><strong>Voltage compensation did not help the naming.</strong> Without it the score on the validation pumps was 0.698 instead of 0.701 (<a href="../results/diagnosis_inputs.csv">comparison</a>).</li>
 <li>All pumps, faults and labels are simulated. These scores say nothing about a real pump.</li>
-</ul></article><article id="part11"><small>CHAPTER 11 / 14</small><h1>Phase 9 | Messages to the farmer</h1>
+</ul></article><article id="part11"><small>CHAPTER 11 / 15</small><h1>Phase 9 | Messages to the farmer</h1>
 <p><strong>Simulation only. No real bus, controller or phone was used.</strong> Code: <a href="../sim/can_bus.py">can_bus.py</a>, <a href="../sim/gateway.py">gateway.py</a>. Frames: <a href="../configs/can_frames.json">can_frames.json</a>.</p>
 <p>The <a href="../19_protection.md">supervisor</a> protects the pump on its own. This phase adds messages. <strong>A bad or dead connection must never change what the protection does.</strong></p>
 <ul>
@@ -1780,7 +1785,7 @@ python -X utf8 scripts/build_handbook.py
 <li><strong>Timing on a real bus.</strong> A real controller has bus traffic, shared wiring and its own delays.</li>
 <li><strong>Security.</strong> The checksum finds damaged frames, not forged ones. Anyone on the bus could send a valid reset. A real device needs signed commands.</li>
 <li><strong>A phone or SMS service.</strong> Messages are only written to a table.</li>
-</ul></article><article id="part12"><small>CHAPTER 12 / 14</small><h1>Phase 11 | The wider benchmark</h1>
+</ul></article><article id="part12"><small>CHAPTER 12 / 15</small><h1>Phase 11 | The wider benchmark</h1>
 <p><strong>Simulation only. No real pump was tested.</strong> Code: <a href="../sim/benchmark.py">benchmark.py</a>.</p>
 <p>The <a href="../16_results.md">frozen test</a> compared six signals on recorded runs. Here each method switches its own pump, on the <a href="../17_physical_model.md">fuller model</a>, with the same runs for every method. The two studies are kept apart.</p>
 <table>
@@ -1905,10 +1910,10 @@ python -X utf8 scripts/build_handbook.py
 <li><strong>0 of 800 is not "never".</strong> With 200 pumps, the true share of pumps with a false stop could still be about 1.5%.</li>
 <li><strong>All of this rests on the assumed dry load.</strong> A pump that draws more power when dry than assumed here would be missed.</li>
 </ul>
-<p><strong>Flow range:</strong> all healthy runs had 100 L/min or more. Below about 85 L/min, a limit set at 100 L/min can stop a healthy pump. It must be set at the lowest flow of the site (<a href="#part9">check</a>).</p></article><article id="part13"><small>CHAPTER 13 / 14</small><h1>Phase 10 | The 3D replay</h1>
+<p><strong>Flow range:</strong> all healthy runs had 100 L/min or more. Below about 85 L/min, a limit set at 100 L/min can stop a healthy pump. It must be set at the lowest flow of the site (<a href="#part9">check</a>).</p></article><article id="part13"><small>CHAPTER 13 / 15</small><h1>Phase 10 | The 3D replay</h1>
 <p><strong>Simulation only. No real pump was filmed or measured.</strong></p>
 <p><strong>Open <a href="../viewer/index.html">viewer/index.html</a> in a browser.</strong> It works without a network and without installing anything.</p>
-<p>It plays back five recorded runs. Nothing is calculated in the browser.</p>
+<p>It plays back seven recorded runs. Nothing is calculated in the browser.</p>
 <table>
 <thead>
 <tr>
@@ -1937,9 +1942,18 @@ python -X utf8 scripts/build_handbook.py
 <td>E</td>
 <td>The outlet valve is shut while the pump is full of water</td>
 </tr>
+<tr>
+<td>F</td>
+<td>A healthy pump at 160 L/min, protected by a simple current limit. It is stopped by mistake</td>
+</tr>
+<tr>
+<td>G</td>
+<td>The same healthy pump with its own power limit. It keeps running</td>
+</tr>
 </tbody>
 </table>
-<p>You can pause, jump, slow down to 1/20 and lay a second run over the first. <strong>D and E look almost the same in the electrical curves.</strong> That is why the <a href="#part10">adviser</a> only says "abnormal load, inspect" for both.</p>
+<p>You can pause, jump, slow down to 1/20 and lay a second run over the first. <strong>F against G shows why the project uses power.</strong> <strong>D and E look almost the same in the electrical curves.</strong> That is why the <a href="#part10">adviser</a> only says "abnormal load, inspect" for both.</p>
+<p><img alt="Run F, stopped by a current limit, over run G" src="../docs/images/replay_f.png" /></p>
 <p><img alt="Run B just after the trip, compared with run A" src="../docs/images/replay_b.png" /></p>
 <h2>Checks</h2>
 <table>
@@ -1970,6 +1984,10 @@ python -X utf8 scripts/build_handbook.py
 <td>B and C differ only in the messages</td>
 <td>Pass</td>
 </tr>
+<tr>
+<td>F and G are the same until the current limit stops the pump</td>
+<td>Pass</td>
+</tr>
 </tbody>
 </table>
 <h2>What is real and what is drawn</h2>
@@ -1983,8 +2001,181 @@ python -X utf8 scripts/build_handbook.py
 <pre><code class="language-powershell">&amp; &quot;C:/Program Files/Blender Foundation/Blender 5.2/blender.exe&quot; --background --factory-startup --python scripts/build_pump_model.py
 python sim/export_replay.py      # about 2 minutes
 python -m pytest tests/test_replay.py
-</code></pre></article><article id="part14"><small>CHAPTER 14 / 14</small><h1>Release checklist</h1>
-<p><strong>31 December 2026. Not released.</strong> Everything is on this computer only.</p>
+</code></pre></article><article id="part14"><small>CHAPTER 14 / 15</small><h1>Final checks | Low flow, combined faults, improved rules on the exported model</h1>
+<p><strong>Simulation only. No real pump was tested.</strong> Code: <a href="../sim/final_checks.py">final_checks.py</a> and <a href="../sim/fmu_check.py">fmu_check.py</a>.</p>
+<p>These close three gaps left by the earlier phases. The protection rules are the <a href="#part9">improved ones</a>, unchanged.</p>
+<h2>Limits, written before the runs (1 January 2027)</h2>
+<p><strong>1. Low flow.</strong> 48 new pumps (seed 4001). Each has five healthy runs at 75 to 100 L/min, the flows of the <a href="#part8">farm in Jordan</a>, three runs that lose their water and one dry start at 75 to 380 L/min. Supply changes, dips and sensor errors are drawn as in the benchmark. The same runs are made twice: with each pump's limit set at 100 L/min, as before, and at 75 L/min.</p>
+<table>
+<thead>
+<tr>
+<th>Check, limit set at 75 L/min</th>
+<th>Pass if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Healthy runs stopped, of 240</td>
+<td>At most 1%, and none by a sensor check</td>
+</tr>
+<tr>
+<td>Dry runs missed, of 192</td>
+<td>At most 1%</td>
+</tr>
+<tr>
+<td>Time to stop after the pump is empty</td>
+<td>95% within 1.5 s</td>
+</tr>
+<tr>
+<td>P1, P2, P4 on every tick</td>
+<td>No violation</td>
+</tr>
+</tbody>
+</table>
+<p>The runs with the limit set at 100 L/min are reported without a limit.</p>
+<p><strong>2. Two faults at once.</strong> 16 new pumps (seed 4002), at 80%, 100% and 115% voltage, 13 cases.</p>
+<table>
+<thead>
+<tr>
+<th>Cases</th>
+<th>Pass if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Water lost with another fault, a jam with 3% voltage unbalance, a lost phase with a partly closed outlet</td>
+<td>Stopped in every run</td>
+</tr>
+<tr>
+<td>No dangerous fault: 3% unbalance with a dip, worn pump, high static head</td>
+<td>Never stopped</td>
+</tr>
+<tr>
+<td>Two partial faults</td>
+<td>Reported without a limit. Whether the pump should stop is a matter of judgement</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3. Improved rules on the exported model.</strong> The same 40 cases as in <a href="../20_exported_model.md">the earlier check</a>. Each passes if the same rules act in the same order, at most one 0.2 s step apart. All 40 must pass.</p>
+<p>Nothing is changed after seeing the results.</p>
+<hr />
+<h2>Results</h2>
+<p>P1, P2 and P4 held on every tick of both tests, 130,080 in all.</p>
+<h3>1. Low flow: pass, if the limit is set at the flow of the site</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Limit set at 100 L/min</th>
+<th style="text-align: right;">Limit set at 75 L/min</th>
+<th>Limit for 75</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Healthy runs stopped, of 240</td>
+<td style="text-align: right;"><strong>30 (12.5%)</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td>At most 1%</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>Stopped by a sensor check</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td>None</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>Dry runs missed, of 192</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1 (0.5%)</td>
+<td>At most 1%</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>95% stopped within, after empty</td>
+<td style="text-align: right;">0.83 s</td>
+<td style="text-align: right;">0.98 s</td>
+<td>1.5 s</td>
+<td>Pass</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>The setting matters more than any other choice at a site like this.</strong> With the limit set at the wrong flow, one healthy run in eight was stopped, on 24 of the 48 pumps.</li>
+<li><strong>The price is a small loss of margin.</strong> The one missed pump draws 48% of its normal shaft load when dry, close to the highest value assumed here, and its supply was 13% high.</li>
+</ul>
+<p>Tables: <a href="../results/final_low_flow.csv">summary</a>, <a href="../results/final_low_flow_runs.csv">every run</a>.</p>
+<h3>2. Two faults at once: pass</h3>
+<table>
+<thead>
+<tr>
+<th>Case, 48 runs each</th>
+<th style="text-align: right;">Stopped</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Water lost: with 3% unbalance, a worn pump, an outlet 60% closed, or just after a dip</td>
+<td style="text-align: right;">48 of 48 in each</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>Jam with 3% unbalance</td>
+<td style="text-align: right;">48</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>Phase lost with the outlet 60% closed</td>
+<td style="text-align: right;">48</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>3% unbalance with a dip</td>
+<td style="text-align: right;">0</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>Worn pump</td>
+<td style="text-align: right;">0</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>High static head, 20 m instead of 10 m</td>
+<td style="text-align: right;">0</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>Outlet 40% closed on a worn pump</td>
+<td style="text-align: right;">0</td>
+<td>Reported</td>
+</tr>
+<tr>
+<td>Suction 60% and outlet 40% closed</td>
+<td style="text-align: right;">0</td>
+<td>Reported</td>
+</tr>
+<tr>
+<td>High static head, outlet 40% closed</td>
+<td style="text-align: right;">0</td>
+<td>Reported</td>
+</tr>
+<tr>
+<td><strong>Half the water left, outlet 60% closed</strong></td>
+<td style="text-align: right;"><strong>35</strong></td>
+<td>Reported</td>
+</tr>
+</tbody>
+</table>
+<p>The last case is a grey zone: some water still flows, 45 to 154 L/min. The pump was stopped in 15 of 16 runs at 80% voltage but only in 7 of 16 at 115%. <a href="../results/final_combined.csv">Table</a></p>
+<h3>3. Improved rules on the exported model: not finished</h3>
+<p>The run was stopped before it ended, so there is <strong>no result and no claim</strong>. The <a href="../20_exported_model.md">earlier check</a> of the Phase 4 rules, 40 of 40, still stands. It had run for over 7 minutes, beside other tests. To run it again:</p>
+<pre><code class="language-powershell">.venv-fmu/Scripts/python sim/fmu_check.py protect improved
+</code></pre></article><article id="part15"><small>CHAPTER 15 / 15</small><h1>Release checklist</h1>
+<p><strong>2 January 2027.</strong> The code and results are on <a href="https://github.com/jgoud00/ESIOT">GitHub</a>. The paper is a draft.</p>
 <h2>Done</h2>
 <ul>
 <li>☑ Frozen study kept apart and unchanged (<a href="../archive/frozen_2026-12-31/README.md">archive</a>)</li>
@@ -1994,18 +2185,19 @@ python -m pytest tests/test_replay.py
 <li>☑ <a href="../release_manifest.json">Manifest</a> with a checksum of every file</li>
 <li>☑ Raw datasets, manuals and abstracts of other authors excluded from the public copy</li>
 <li>☑ 3D replay works without a network</li>
-<li>☑ Paper corrected: it no longer promises a bench test, and it says that the results are not uploaded yet</li>
+<li>☑ Paper corrected: it no longer promises a bench test, and it says where the results are</li>
+<li>☑ A fresh download from GitHub matches the manifest, passes 140 tests and builds the paper</li>
+<li>☑ Quoted figures checked at the source: full texts where open, abstracts for the others (<a href="../14_novelty_check.md">list</a>)</li>
 </ul>
 <h2>Needs a person</h2>
 <ul>
 <li>☐ <strong>Authors, department and email</strong> in <a href="../paper/build_paper.py">build_paper.py</a></li>
 <li>☐ <strong>A licence</strong> for the code and data. Without one, nobody may reuse them</li>
-<li>☐ <strong>Commit and push.</strong> The public repository holds only the first small test (2bee120). After that, change the availability sentence in the paper and build it again</li>
-<li>☐ <strong>One thesis to read by hand</strong>, and a search in IEEE Xplore and Scopus (<a href="../14_novelty_check.md">novelty check</a>)</li>
-<li>☐ <strong>Quoted figures</strong> checked against the full papers. The review used abstracts</li>
+<li>☐ <strong>One dissertation to read by hand</strong>, and a search in IEEE Xplore and Scopus, which need access (<a href="../14_novelty_check.md">novelty check</a>)</li>
 </ul>
 <h2>Not done, and not claimed</h2>
 <ul>
-<li>A check on a second computer or from a fresh download</li>
+<li>A check on a second computer</li>
+<li>The improved rules on the exported model (<a href="#part14">not finished</a>)</li>
 <li>Any comparison with a real pump (<a href="#part8">status</a>)</li>
 </ul></article></div></main></body></html>

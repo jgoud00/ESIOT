@@ -33,6 +33,7 @@ python -m pytest tests -q --ignore=tests/test_fmu.py
 | `python sim/gateway.py` | 2 min | `link_*.csv` |
 | `python sim/benchmark.py` | 10 min | `benchmark*.csv` |
 | `python sim/low_flow.py` | 1 min | `low_flow*.csv` |
+| `python sim/final_checks.py low_flow`, then `combined`, `single` | 8 min | `final_*.csv`, `improved_events.csv` |
 | `python sim/export_replay.py` | 2 min | `runs/`, `viewer/data.js` |
 | `python sim/figures.py`, then `python paper/build_paper.py` | 1 min | Figures and the paper. Figure 1 is skipped without the TU Graz data |
 | `python -X utf8 scripts/build_handbook.py` | seconds | The handbook |

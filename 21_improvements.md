@@ -112,4 +112,4 @@ Every healthy run in this project had a flow of 100 L/min or more. A [farm in Jo
 | 100 L/min | 5.9% of 1,200 | 0% of 600 |
 | 75 L/min | 0% | 0.3% |
 
-Tables: [flows](results/low_flow.csv), [settings](results/low_flow_setting.csv). A lower flow setting brings healthy and dry closer together, so a site with even lower flows needs its own check.
+Tables: [flows](results/low_flow.csv), [settings](results/low_flow_setting.csv). A lower flow setting brings healthy and dry closer together, so a site with even lower flows needs its own check. A full test with switching pumps came later: 30 of 240 healthy runs stopped with the limit set at 100 L/min, none at 75 ([26](26_final_checks.md)).

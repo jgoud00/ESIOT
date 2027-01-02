@@ -25,7 +25,10 @@ RUNS = {
     "c_no_connection": ("C. As B, but every message is lost", CASES["dip, then water lost"], "all frames lost"),
     "d_suction_restricted": ("D. Suction pipe 90% closed", {"t_fault": T, "suction_closed": .9}, "good link"),
     "e_outlet_shut": ("E. Outlet valve shut, pump full of water", {"t_fault": T, "valve_closed": 1}, "good link"),
+    "f_current_limit": ("F. Healthy pump at low flow, fixed current limit", {"flow": 160}, "good link"),
+    "g_power_limit": ("G. The same healthy pump, its own power limit", {"flow": 160}, "good link"),
 }
+METHOD_OF = {"f_current_limit": "fixed current"}  # the baseline; every other run uses the improved rules
 KEEP = {"V": 1, "I": 3, "P": 0, "rpm": 1, "Q": 1, "level": 4, "delivery_m": 2, "suction_m": 2, "winding_C": 2, "prime": 3}  # channel -> decimals
 
 
@@ -52,8 +55,9 @@ def main():
     for k, (_, _, link) in enumerate(RUNS.values()):
         down, up = Link(LINKS[link](k), k), Link(LINKS[link](100 + k), k)
         pairs.append((Reporter(down, up), Gateway(down, up)))
-    # A, B and C share one set of sensor noise, so that they differ only where they should
-    loop = Loop([IDEAL | {"noise_seed": max(k - 2, 0)} for k in range(count)], [ref] * count, [SITE] * count, frozen_limits(), links=pairs, adviser=Diagnoser())
+    methods, limits = [METHOD_OF.get(name, SITE) for name in RUNS], frozen_limits()
+    # A, B and C share one set of sensor noise, and F and G another, so that they differ only where they should
+    loop = Loop([IDEAL | {"noise_seed": seed} for seed in (0, 0, 0, 1, 2, 3, 3)], [ref] * count, methods, limits, links=pairs, adviser=Diagnoser())
     fine = Fine(loop)
     o = run(rows, SECONDS, window=FINE, control=fine)
     table, t = prepare(rows), (np.arange(round(SECONDS / FINE)) + 1) * FINE
@@ -71,7 +75,7 @@ def main():
         truth = [{"t": case[c], "what": text} for c, text in (("dip_t", "supply dips"), ("t_fault", "fault begins")) if case.get(c, NEVER) < NEVER]
         data[name] = {"run_id": name, "title": title, "note": "SIMULATION ONLY. Assumed pump values.", "step": FINE, "seconds": SECONDS, "tick": WINDOW, "link": link,
                       "units": {"V": "V per phase", "I": "A RMS", "I_peak": "A, highest in the cycle", "P": "W", "rpm": "1/min", "Q": "L/min", "level": "m", "delivery_m": "m of water", "suction_m": "m of water", "winding_C": "°C", "angle": "rad", "litres": "L"},
-                      "limit": round(limit_of(SITE, ref, {}), 4), "ratio": [round(x[6], 4) for x in ticks], "channels": channels, "events": events, "contacts": moves, "advice": advice, "truth": truth, "messages": pairs[k][1].messages}
+                      "signal": methods[k].split()[-1], "limit": round(limit_of(methods[k], ref, limits), 4), "ratio": [round(x[6], 4) for x in ticks], "channels": channels, "events": events, "contacts": moves, "advice": advice, "truth": truth, "messages": pairs[k][1].messages}
         folder = ROOT / "runs" / name
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "replay.json").write_text(json.dumps(data[name], ensure_ascii=False, separators=(",", ":")), encoding="utf8")

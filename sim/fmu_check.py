@@ -2,7 +2,7 @@
 
     .venv-fmu/Scripts/python sim/fmu_check.py load      switched load: exported unit against stand-alone OpenModelica
     .venv-fmu/Scripts/python sim/fmu_check.py pump      full pump: exported unit, stand-alone OpenModelica and sim/plant.py
-    .venv-fmu/Scripts/python sim/fmu_check.py protect   the Phase 4 supervisor driving the exported unit
+    .venv-fmu/Scripts/python sim/fmu_check.py protect   the supervisor driving the exported unit; add "improved" for the Phase 5b rules
     .venv-fmu/Scripts/python sim/fmu_check.py rebuild   same results from a clean rebuild
     .venv-fmu/Scripts/python sim/fmu_check.py overlay   traces of all three solvers, then: python sim/fmu_check.py plot
 
@@ -207,9 +207,9 @@ def currents(python, k):
 # ---------------------------------------------------------------- protection
 
 def one_protected(job):
-    from protect import METHOD, Loop, frozen_limits
-    k, name, change, spec, ref = job
-    loop = Loop([spec], [ref], [METHOD], frozen_limits())
+    from protect import Loop, frozen_limits
+    k, name, change, spec, ref, method = job
+    loop = Loop([spec], [ref], [method], frozen_limits())
     try:
         drive(nominal() | change, 32, control=loop, names=WAVES[:7])
     except Exception as e:
@@ -218,15 +218,17 @@ def one_protected(job):
 
 
 def protect():
-    from protect import CASES, HISTORY, IDEAL, METHOD, SENSOR_CASES, commission, frozen_limits, violations
-    ref, names = commission([nominal()])[0], [*CASES, *SENSOR_CASES]
+    from protect import CASES, HISTORY, IDEAL, METHOD, SENSOR_CASES, SITE, commission, frozen_limits, learn, violations
+    new = "improved" in sys.argv[2:]  # the improved rules, compared with final_checks.py single
+    method, folder = (SITE, "improved_") if new else (METHOD, "")
+    ref, names = (learn if new else commission)([nominal()])[0], [*CASES, *SENSOR_CASES]
     jobs = []
     for k, c in enumerate(names):
         spec = IDEAL | SENSOR_CASES.get(c, {}) | {"noise_seed": k} | ({"t_reset": 28.05} if c == "water lost for good" else {})
-        jobs.append((k, c, CASES.get(c, {}), spec, ref))
+        jobs.append((k, c, CASES.get(c, {}), spec, ref, method))
     with ProcessPoolExecutor(10) as pool:
         done = list(pool.map(one_protected, jobs))
-    saved = pd.read_csv(OUT / "protection_events.csv").fillna("")
+    saved = pd.read_csv(OUT / f"{folder or 'protection_'}events.csv").fillna("")
     rows, bad, ticks = [], [], 0
     for (k, name, log, history, why), job in zip(done, jobs):
         if why:
@@ -234,7 +236,7 @@ def protect():
             continue
         h = pd.DataFrame(history, columns=HISTORY)
         ticks += len(h)
-        bad += [(name, *v) for v in violations(h, [job[3]], frozen_limits(), [METHOD])]
+        bad += [(name, *v) for v in violations(h, [job[3]], frozen_limits(), [method], [ref])]
         rules = ["R0", "R1", "R2", "R3"]
         a = [(e["rule"], e["reason"], e["t"]) for e in log if e["rule"] in rules]
         s = saved[(saved.run == k) & saved.rule.isin(rules)]
@@ -244,7 +246,7 @@ def protect():
         rows.append({"case": name, "trips": len(a), "trips_plant_py": len(b), "rules": " ".join(x[0] for x in a), "largest_shift_s": round(shift, 3),
                      "same_reason": [x[1] for x in a] == [x[1] for x in b], "final_state": h.state.iloc[-1], "verdict": "pass" if same and shift <= WINDOW + 1e-9 else "fail", "note": ""})
     d = pd.DataFrame(rows)
-    d.to_csv(OUT / "fmu_protection.csv", index=False)
+    d.to_csv(OUT / f"fmu_{folder}protection.csv", index=False)
     pd.set_option("display.width", 220)
     print(d.to_string(index=False))
     print("runs", len(d), "ticks", ticks, "violations", bad, d.verdict.value_counts().to_dict())

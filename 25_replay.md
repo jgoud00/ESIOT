@@ -4,7 +4,7 @@
 
 **Open [viewer/index.html](viewer/index.html) in a browser.** It works without a network and without installing anything.
 
-It plays back five recorded runs. Nothing is calculated in the browser.
+It plays back seven recorded runs. Nothing is calculated in the browser.
 
 | Run | What it shows |
 |---|---|
@@ -13,8 +13,12 @@ It plays back five recorded runs. Nothing is calculated in the browser.
 | C | The same as B with a dead connection. The pump is protected in the same way, but the farmer gets no alert |
 | D | The suction pipe is 90% closed |
 | E | The outlet valve is shut while the pump is full of water |
+| F | A healthy pump at 160 L/min, protected by a simple current limit. It is stopped by mistake |
+| G | The same healthy pump with its own power limit. It keeps running |
 
-You can pause, jump, slow down to 1/20 and lay a second run over the first. **D and E look almost the same in the electrical curves.** That is why the [adviser](22_diagnosis.md) only says "abnormal load, inspect" for both.
+You can pause, jump, slow down to 1/20 and lay a second run over the first. **F against G shows why the project uses power.** **D and E look almost the same in the electrical curves.** That is why the [adviser](22_diagnosis.md) only says "abnormal load, inspect" for both.
+
+![Run F, stopped by a current limit, over run G](docs/images/replay_f.png)
 
 ![Run B just after the trip, compared with run A](docs/images/replay_b.png)
 
@@ -27,6 +31,7 @@ You can pause, jump, slow down to 1/20 and lay a second run over the first. **D 
 | Every state change and switch movement appears at its recorded time | Pass |
 | A and B are the same until the water is lost | Pass |
 | B and C differ only in the messages | Pass |
+| F and G are the same until the current limit stops the pump | Pass |
 
 ## What is real and what is drawn
 

@@ -14,7 +14,7 @@ RUNS = {f.parent.name: json.loads(f.read_text(encoding="utf8")) for f in FILES}
 
 
 def test_every_run_is_complete():
-    assert {n[0] for n in RUNS} == set("abcde")
+    assert {n[0] for n in RUNS} == set("abcdefg")
     for r in RUNS.values():
         assert {len(c) for c in r["channels"].values()} == {round(r["seconds"] / r["step"])}
         assert "SIMULATION ONLY" in r["note"]
@@ -47,6 +47,15 @@ def test_a_trip_follows_the_full_chain():
     assert trip < apart < dead < trip + .05 and trip <= told["received_s"] <= trip + .4 and told["happened_s"] == pytest.approx(trip)
     speed = r["channels"]["rpm"]
     assert speed[round((dead + 1) / r["step"])] < speed[round(trip / r["step"])]
+
+
+def test_f_and_g_are_the_same_healthy_pump_and_only_the_current_limit_stops_it():
+    f, g = RUNS["f_current_limit"], RUNS["g_power_limit"]
+    assert (f["signal"], g["signal"]) == ("current", "power")
+    stop = next(e["t"] for e in f["events"] if e["rule"] == "R3")
+    assert not [e for e in g["events"] if e["rule"]] and g["events"][-1]["state"] == "RUNNING"
+    k = round(stop / f["step"])
+    assert f["channels"]["P"][:k] == g["channels"]["P"][:k] and min(f["channels"]["Q"][k - 20:k]) > 150
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="needs node")

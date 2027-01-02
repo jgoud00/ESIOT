@@ -29,7 +29,7 @@ The project asks whether a small agricultural pump can be protected using its el
 | Messages | Completed, simulation only | [Results](23_messages.md). P5 and P6 held in 30 runs over six links. |
 | 3D replay | Completed | [Page](25_replay.md). Works offline. |
 | Wider benchmark | Completed, simulation only | [Results](24_benchmark.md). Five methods, five seeds. |
-| Release | Prepared, not published | [Checklist](docs/release_checklist.md). No pump protection accuracy, safety certification, hardware timing or field performance claims. |
+| Release | Code and results on GitHub, paper still a draft | [Checklist](docs/release_checklist.md). No pump protection accuracy, safety certification, hardware timing or field performance claims. |
 
 **Level 4** is the intended coupled physical simulation. It needs a working plant with verified electrical, shaft, water and thermal interactions. **Level 5** also requires calibration and independent measured tests on the machine and operating conditions being claimed. Level 4 was reached on 31 December 2026 in simulation: the electrical, shaft, water and [heating](sim/thermal.py) parts are linked and numerically checked ([results](16_results.md)). Loss of prime is simplified and the motor and heat values are assumed. Level 5 is not complete. A motor-only success must be reported under the motor's own identity.
 

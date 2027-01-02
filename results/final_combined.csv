@@ -1,0 +1,14 @@
+case,must,runs,stopped,before_the_fault,flow_min,flow_max,rules,at_80,at_100,at_115,verdict
+"water lost, 3% unbalance",stop,48,48,0,0.0,41.5,R3:45 R0:3,16,16,16,pass
+"water lost, worn pump",stop,48,48,0,0.0,37.0,R3:48,16,16,16,pass
+"water lost, outlet 60% closed",stop,48,48,0,0.0,5.9,R3:48,16,16,16,pass
+water lost just after a dip,stop,48,48,0,0.0,41.4,R3:48,16,16,16,pass
+"jam, 3% unbalance",stop,48,48,0,0.0,0.0,R2:48,16,16,16,pass
+"phase lost, outlet 60% closed",stop,48,48,0,223.0,244.1,R1:48,16,16,16,pass
+3% unbalance and a dip,run,48,0,0,289.2,304.9,,0,0,0,pass
+worn pump,run,48,0,0,261.0,284.1,,0,0,0,pass
+high static head,run,48,0,0,192.9,257.5,,0,0,0,pass
+"outlet 40% closed, worn pump",,48,0,0,243.2,256.9,,0,0,0,reported
+suction 60% and outlet 40% closed,,48,0,0,240.6,254.1,,0,0,0,reported
+"half the water left, outlet 60% closed",,48,35,0,45.4,153.8,R3:35,15,13,7,reported
+"high static head, outlet 40% closed",,48,0,0,172.6,236.3,,0,0,0,reported

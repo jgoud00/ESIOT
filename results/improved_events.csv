@@ -1,0 +1,336 @@
+run,t,from,to,rule,reason,case
+0,0.2,IDLE,STARTING,,start requested,healthy
+0,0.22,,,,contacts closed,healthy
+0,2.4,STARTING,RUNNING,,,healthy
+1,0.2,IDLE,STARTING,,start requested,dip to 65% for 0.6 s
+1,0.22,,,,contacts closed,dip to 65% for 0.6 s
+1,2.4,STARTING,RUNNING,,,dip to 65% for 0.6 s
+2,0.2,IDLE,STARTING,,start requested,"dip to 40% for 0.9 s, contactor opens"
+2,0.22,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens"
+2,2.4,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens"
+2,6.01,,,,contacts apart,"dip to 40% for 0.9 s, contactor opens"
+2,6.0188,,,,current stopped,"dip to 40% for 0.9 s, contactor opens"
+2,6.2,RUNNING,STARTING,,the contactor opened by itself,"dip to 40% for 0.9 s, contactor opens"
+2,6.92,,,,contacts closed,"dip to 40% for 0.9 s, contactor opens"
+2,7.4,STARTING,RUNNING,,,"dip to 40% for 0.9 s, contactor opens"
+3,0.2,IDLE,STARTING,,start requested,"dip, then water lost"
+3,0.22,,,,contacts closed,"dip, then water lost"
+3,2.4,STARTING,RUNNING,,,"dip, then water lost"
+3,8.4,RUNNING,CONFIRMING,,,"dip, then water lost"
+3,9.2,CONFIRMING,TRIP,R3,underload,"dip, then water lost"
+3,9.21,,,,contacts apart,"dip, then water lost"
+3,9.217,,,,current stopped,"dip, then water lost"
+3,9.6,TRIP,RETRY,,contacts open,"dip, then water lost"
+3,14.6,RETRY,STARTING,,retry 1,"dip, then water lost"
+3,14.62,,,,contacts closed,"dip, then water lost"
+3,16.8,STARTING,RUNNING,,,"dip, then water lost"
+3,17.0,RUNNING,CONFIRMING,,,"dip, then water lost"
+3,17.8,CONFIRMING,TRIP,R3,underload,"dip, then water lost"
+3,17.81,,,,contacts apart,"dip, then water lost"
+3,17.817,,,,current stopped,"dip, then water lost"
+3,18.2,TRIP,RETRY,,contacts open,"dip, then water lost"
+3,23.2,RETRY,STARTING,,retry 2,"dip, then water lost"
+3,23.22,,,,contacts closed,"dip, then water lost"
+3,25.4,STARTING,RUNNING,,,"dip, then water lost"
+3,25.6,RUNNING,CONFIRMING,,,"dip, then water lost"
+3,26.4,CONFIRMING,TRIP,R3,underload,"dip, then water lost"
+3,26.41,,,,contacts apart,"dip, then water lost"
+3,26.417,,,,current stopped,"dip, then water lost"
+3,26.8,TRIP,LOCKOUT,,contacts open,"dip, then water lost"
+4,0.2,IDLE,STARTING,,start requested,water lost for good
+4,0.22,,,,contacts closed,water lost for good
+4,2.4,STARTING,RUNNING,,,water lost for good
+4,7.0,RUNNING,CONFIRMING,,,water lost for good
+4,7.8,CONFIRMING,TRIP,R3,underload,water lost for good
+4,7.81,,,,contacts apart,water lost for good
+4,7.817,,,,current stopped,water lost for good
+4,8.2,TRIP,RETRY,,contacts open,water lost for good
+4,13.2,RETRY,STARTING,,retry 1,water lost for good
+4,13.22,,,,contacts closed,water lost for good
+4,15.4,STARTING,RUNNING,,,water lost for good
+4,15.6,RUNNING,CONFIRMING,,,water lost for good
+4,16.4,CONFIRMING,TRIP,R3,underload,water lost for good
+4,16.41,,,,contacts apart,water lost for good
+4,16.417,,,,current stopped,water lost for good
+4,16.8,TRIP,RETRY,,contacts open,water lost for good
+4,21.8,RETRY,STARTING,,retry 2,water lost for good
+4,21.82,,,,contacts closed,water lost for good
+4,24.0,STARTING,RUNNING,,,water lost for good
+4,24.2,RUNNING,CONFIRMING,,,water lost for good
+4,25.0,CONFIRMING,TRIP,R3,underload,water lost for good
+4,25.01,,,,contacts apart,water lost for good
+4,25.017,,,,current stopped,water lost for good
+4,25.4,TRIP,LOCKOUT,,contacts open,water lost for good
+4,28.4,LOCKOUT,IDLE,,reset by hand,water lost for good
+4,28.6,IDLE,STARTING,,start requested,water lost for good
+4,28.62,,,,contacts closed,water lost for good
+4,30.8,STARTING,RUNNING,,,water lost for good
+4,31.0,RUNNING,CONFIRMING,,,water lost for good
+4,31.8,CONFIRMING,TRIP,R3,underload,water lost for good
+4,31.81,,,,contacts apart,water lost for good
+4,31.817,,,,current stopped,water lost for good
+5,0.2,IDLE,STARTING,,start requested,"water lost, back during the wait"
+5,0.22,,,,contacts closed,"water lost, back during the wait"
+5,2.4,STARTING,RUNNING,,,"water lost, back during the wait"
+5,7.0,RUNNING,CONFIRMING,,,"water lost, back during the wait"
+5,7.8,CONFIRMING,TRIP,R3,underload,"water lost, back during the wait"
+5,7.81,,,,contacts apart,"water lost, back during the wait"
+5,7.817,,,,current stopped,"water lost, back during the wait"
+5,8.2,TRIP,RETRY,,contacts open,"water lost, back during the wait"
+5,13.2,RETRY,STARTING,,retry 1,"water lost, back during the wait"
+5,13.22,,,,contacts closed,"water lost, back during the wait"
+5,15.4,STARTING,RUNNING,,,"water lost, back during the wait"
+6,0.2,IDLE,STARTING,,start requested,dry start
+6,0.22,,,,contacts closed,dry start
+6,2.4,STARTING,RUNNING,,,dry start
+6,2.6,RUNNING,CONFIRMING,,,dry start
+6,3.4,CONFIRMING,TRIP,R3,underload,dry start
+6,3.41,,,,contacts apart,dry start
+6,3.417,,,,current stopped,dry start
+6,3.8,TRIP,RETRY,,contacts open,dry start
+6,8.8,RETRY,STARTING,,retry 1,dry start
+6,8.82,,,,contacts closed,dry start
+6,11.0,STARTING,RUNNING,,,dry start
+6,11.2,RUNNING,CONFIRMING,,,dry start
+6,12.0,CONFIRMING,TRIP,R3,underload,dry start
+6,12.01,,,,contacts apart,dry start
+6,12.017,,,,current stopped,dry start
+6,12.4,TRIP,RETRY,,contacts open,dry start
+6,17.4,RETRY,STARTING,,retry 2,dry start
+6,17.42,,,,contacts closed,dry start
+6,19.6,STARTING,RUNNING,,,dry start
+6,19.8,RUNNING,CONFIRMING,,,dry start
+6,20.6,CONFIRMING,TRIP,R3,underload,dry start
+6,20.61,,,,contacts apart,dry start
+6,20.617,,,,current stopped,dry start
+6,21.0,TRIP,LOCKOUT,,contacts open,dry start
+7,0.2,IDLE,STARTING,,start requested,outlet shut
+7,0.22,,,,contacts closed,outlet shut
+7,2.4,STARTING,RUNNING,,,outlet shut
+7,6.4,RUNNING,CONFIRMING,,,outlet shut
+7,7.2,CONFIRMING,TRIP,R3,underload,outlet shut
+7,7.21,,,,contacts apart,outlet shut
+7,7.2164,,,,current stopped,outlet shut
+7,7.6,TRIP,RETRY,,contacts open,outlet shut
+7,12.6,RETRY,STARTING,,retry 1,outlet shut
+7,12.62,,,,contacts closed,outlet shut
+7,14.8,STARTING,RUNNING,,,outlet shut
+7,15.0,RUNNING,CONFIRMING,,,outlet shut
+7,15.8,CONFIRMING,TRIP,R3,underload,outlet shut
+7,15.81,,,,contacts apart,outlet shut
+7,15.8164,,,,current stopped,outlet shut
+7,16.2,TRIP,RETRY,,contacts open,outlet shut
+7,21.2,RETRY,STARTING,,retry 2,outlet shut
+7,21.22,,,,contacts closed,outlet shut
+7,23.4,STARTING,RUNNING,,,outlet shut
+7,23.6,RUNNING,CONFIRMING,,,outlet shut
+7,24.4,CONFIRMING,TRIP,R3,underload,outlet shut
+7,24.41,,,,contacts apart,outlet shut
+7,24.4164,,,,current stopped,outlet shut
+7,24.8,TRIP,LOCKOUT,,contacts open,outlet shut
+8,0.2,IDLE,STARTING,,start requested,outlet valve 60% closed
+8,0.22,,,,contacts closed,outlet valve 60% closed
+8,2.4,STARTING,RUNNING,,,outlet valve 60% closed
+9,0.2,IDLE,STARTING,,start requested,jammed while running
+9,0.22,,,,contacts closed,jammed while running
+9,2.4,STARTING,RUNNING,,,jammed while running
+9,6.2,RUNNING,TRIP,R2,overcurrent,jammed while running
+9,6.21,,,,contacts apart,jammed while running
+9,6.2166,,,,current stopped,jammed while running
+9,6.6,TRIP,LOCKOUT,,contacts open,jammed while running
+10,0.2,IDLE,STARTING,,start requested,jammed at the start
+10,0.22,,,,contacts closed,jammed at the start
+10,2.4,STARTING,RUNNING,,,jammed at the start
+10,2.6,RUNNING,TRIP,R2,overcurrent,jammed at the start
+10,2.61,,,,contacts apart,jammed at the start
+10,2.6166,,,,current stopped,jammed at the start
+10,3.0,TRIP,LOCKOUT,,contacts open,jammed at the start
+11,0.2,IDLE,STARTING,,start requested,phase lost
+11,0.22,,,,contacts closed,phase lost
+11,2.4,STARTING,RUNNING,,,phase lost
+11,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost
+11,6.41,,,,contacts apart,phase lost
+11,6.4122,,,,current stopped,phase lost
+11,6.8,TRIP,LOCKOUT,,contacts open,phase lost
+12,0.2,IDLE,STARTING,,start requested,phase missing at the start
+12,0.22,,,,contacts closed,phase missing at the start
+12,0.6,STARTING,TRIP,R1,a phase is lost,phase missing at the start
+12,0.61,,,,contacts apart,phase missing at the start
+12,0.6134,,,,current stopped,phase missing at the start
+12,1.0,TRIP,LOCKOUT,,contacts open,phase missing at the start
+13,0.2,IDLE,STARTING,,start requested,phase lost after the voltage sensors
+13,0.22,,,,contacts closed,phase lost after the voltage sensors
+13,2.4,STARTING,RUNNING,,,phase lost after the voltage sensors
+13,6.4,RUNNING,TRIP,R1,a phase is lost,phase lost after the voltage sensors
+13,6.41,,,,contacts apart,phase lost after the voltage sensors
+13,6.4122,,,,current stopped,phase lost after the voltage sensors
+13,6.8,TRIP,LOCKOUT,,contacts open,phase lost after the voltage sensors
+14,0.2,IDLE,STARTING,,start requested,unbalance 6%
+14,0.22,,,,contacts closed,unbalance 6%
+14,2.4,STARTING,RUNNING,,,unbalance 6%
+14,3.4,RUNNING,TRIP,R1,voltages are unbalanced,unbalance 6%
+14,3.41,,,,contacts apart,unbalance 6%
+14,3.4184,,,,current stopped,unbalance 6%
+14,3.8,TRIP,LOCKOUT,,contacts open,unbalance 6%
+15,0.2,IDLE,STARTING,,start requested,unbalance 3%
+15,0.22,,,,contacts closed,unbalance 3%
+15,2.4,STARTING,RUNNING,,,unbalance 3%
+16,0.2,IDLE,STARTING,,start requested,harmonics at the EN 50160 limit
+16,0.22,,,,contacts closed,harmonics at the EN 50160 limit
+16,2.4,STARTING,RUNNING,,,harmonics at the EN 50160 limit
+17,0.2,IDLE,STARTING,,start requested,voltage 70% for 5 s
+17,0.22,,,,contacts closed,voltage 70% for 5 s
+17,2.4,STARTING,RUNNING,,,voltage 70% for 5 s
+17,8.0,RUNNING,TRIP,R1,voltage too low,voltage 70% for 5 s
+17,8.01,,,,contacts apart,voltage 70% for 5 s
+17,8.0182,,,,current stopped,voltage 70% for 5 s
+17,8.4,TRIP,RETRY,,contacts open,voltage 70% for 5 s
+17,16.0,RETRY,STARTING,,retry 1,voltage 70% for 5 s
+17,16.02,,,,contacts closed,voltage 70% for 5 s
+17,18.2,STARTING,RUNNING,,,voltage 70% for 5 s
+18,0.2,IDLE,STARTING,,start requested,voltage 125%
+18,0.22,,,,contacts closed,voltage 125%
+18,2.4,STARTING,RUNNING,,,voltage 125%
+18,8.0,RUNNING,TRIP,R1,voltage too high,voltage 125%
+18,8.01,,,,contacts apart,voltage 125%
+18,8.0164,,,,current stopped,voltage 125%
+18,8.4,TRIP,RETRY,,contacts open,voltage 125%
+19,0.2,IDLE,STARTING,,start requested,supply gone for 3 s
+19,0.22,,,,contacts closed,supply gone for 3 s
+19,2.4,STARTING,RUNNING,,,supply gone for 3 s
+19,6.01,,,,contacts apart,supply gone for 3 s
+19,6.018,,,,current stopped,supply gone for 3 s
+19,6.2,RUNNING,STARTING,,the contactor opened by itself,supply gone for 3 s
+19,8.0,STARTING,TRIP,R1,voltage too low,supply gone for 3 s
+19,8.2,TRIP,RETRY,,contacts open,supply gone for 3 s
+19,14.0,RETRY,STARTING,,retry 1,supply gone for 3 s
+19,14.02,,,,contacts closed,supply gone for 3 s
+19,16.2,STARTING,RUNNING,,,supply gone for 3 s
+20,0.2,IDLE,STARTING,,start requested,"contactor needs 85%, supply 80%"
+20,2.4,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80%"
+20,2.6,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80%"
+20,7.6,RETRY,STARTING,,retry 1,"contactor needs 85%, supply 80%"
+20,9.8,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80%"
+20,10.0,TRIP,RETRY,,contacts open,"contactor needs 85%, supply 80%"
+20,15.0,RETRY,STARTING,,retry 2,"contactor needs 85%, supply 80%"
+20,17.2,STARTING,TRIP,R1,contactor does not stay closed,"contactor needs 85%, supply 80%"
+20,17.4,TRIP,LOCKOUT,,contacts open,"contactor needs 85%, supply 80%"
+21,0.2,IDLE,STARTING,,start requested,jam on a weak supply
+21,0.22,,,,contacts closed,jam on a weak supply
+21,2.4,STARTING,RUNNING,,,jam on a weak supply
+21,8.0,RUNNING,TRIP,R1,voltage too low,jam on a weak supply
+21,8.01,,,,contacts apart,jam on a weak supply
+21,8.0166,,,,current stopped,jam on a weak supply
+21,8.4,TRIP,LOCKOUT,,contacts open,jam on a weak supply
+22,0.2,IDLE,STARTING,,start requested,one voltage: missing
+22,0.22,,,,contacts closed,one voltage: missing
+22,2.4,STARTING,RUNNING,,,one voltage: missing
+22,6.2,RUNNING,SENSOR_FAULT,R0,V ab samples missing,one voltage: missing
+22,6.21,,,,contacts apart,one voltage: missing
+22,6.2154,,,,current stopped,one voltage: missing
+23,0.2,IDLE,STARTING,,start requested,one current: missing
+23,0.22,,,,contacts closed,one current: missing
+23,2.4,STARTING,RUNNING,,,one current: missing
+23,6.2,RUNNING,SENSOR_FAULT,R0,I b samples missing,one current: missing
+23,6.21,,,,contacts apart,one current: missing
+23,6.2154,,,,current stopped,one current: missing
+24,0.2,IDLE,STARTING,,start requested,one voltage: zero
+24,0.22,,,,contacts closed,one voltage: zero
+24,2.4,STARTING,RUNNING,,,one voltage: zero
+24,6.2,RUNNING,SENSOR_FAULT,R0,voltages do not add to zero,one voltage: zero
+24,6.21,,,,contacts apart,one voltage: zero
+24,6.2154,,,,current stopped,one voltage: zero
+25,0.2,IDLE,STARTING,,start requested,one current: zero
+25,0.22,,,,contacts closed,one current: zero
+25,2.4,STARTING,RUNNING,,,one current: zero
+25,6.2,RUNNING,SENSOR_FAULT,R0,currents do not add to zero,one current: zero
+25,6.21,,,,contacts apart,one current: zero
+25,6.2154,,,,current stopped,one current: zero
+26,0.2,IDLE,STARTING,,start requested,all currents: zero
+26,0.22,,,,contacts closed,all currents: zero
+26,2.4,STARTING,RUNNING,,,all currents: zero
+26,6.2,RUNNING,CONFIRMING,,,all currents: zero
+26,6.4,CONFIRMING,SENSOR_FAULT,R0,no current although the contacts are closed,all currents: zero
+26,6.41,,,,contacts apart,all currents: zero
+26,6.4154,,,,current stopped,all currents: zero
+27,0.2,IDLE,STARTING,,start requested,all voltages: zero
+27,0.22,,,,contacts closed,all voltages: zero
+27,2.4,STARTING,RUNNING,,,all voltages: zero
+27,6.4,RUNNING,SENSOR_FAULT,R0,no voltage although current flows,all voltages: zero
+27,6.41,,,,contacts apart,all voltages: zero
+27,6.4154,,,,current stopped,all voltages: zero
+28,0.2,IDLE,STARTING,,start requested,one voltage: stuck
+28,0.22,,,,contacts closed,one voltage: stuck
+28,2.4,STARTING,RUNNING,,,one voltage: stuck
+28,6.2,RUNNING,SENSOR_FAULT,R0,voltages do not add to zero,one voltage: stuck
+28,6.21,,,,contacts apart,one voltage: stuck
+28,6.2154,,,,current stopped,one voltage: stuck
+29,0.2,IDLE,STARTING,,start requested,one current: stuck
+29,0.22,,,,contacts closed,one current: stuck
+29,2.4,STARTING,RUNNING,,,one current: stuck
+29,6.2,RUNNING,SENSOR_FAULT,R0,currents do not add to zero,one current: stuck
+29,6.21,,,,contacts apart,one current: stuck
+29,6.2154,,,,current stopped,one current: stuck
+30,0.2,IDLE,STARTING,,start requested,all channels: stuck
+30,0.22,,,,contacts closed,all channels: stuck
+30,2.4,STARTING,RUNNING,,,all channels: stuck
+30,6.2,RUNNING,SENSOR_FAULT,R0,V ab stuck,all channels: stuck
+30,6.21,,,,contacts apart,all channels: stuck
+30,6.2154,,,,current stopped,all channels: stuck
+31,0.2,IDLE,STARTING,,start requested,one current: gain 1.5
+31,0.22,,,,contacts closed,one current: gain 1.5
+31,2.4,STARTING,RUNNING,,,one current: gain 1.5
+31,6.2,RUNNING,SENSOR_FAULT,R0,currents do not add to zero,one current: gain 1.5
+31,6.21,,,,contacts apart,one current: gain 1.5
+31,6.2154,,,,current stopped,one current: gain 1.5
+32,0.2,IDLE,STARTING,,start requested,one voltage: gain 0.8
+32,0.22,,,,contacts closed,one voltage: gain 0.8
+32,2.4,STARTING,RUNNING,,,one voltage: gain 0.8
+32,6.2,RUNNING,SENSOR_FAULT,R0,voltages do not add to zero,one voltage: gain 0.8
+32,6.21,,,,contacts apart,one voltage: gain 0.8
+32,6.2154,,,,current stopped,one voltage: gain 0.8
+33,0.2,IDLE,STARTING,,start requested,one current: gain 20
+33,0.22,,,,contacts closed,one current: gain 20
+33,2.4,STARTING,RUNNING,,,one current: gain 20
+33,6.2,RUNNING,SENSOR_FAULT,R0,I a stuck,one current: gain 20
+33,6.21,,,,contacts apart,one current: gain 20
+33,6.2154,,,,current stopped,one current: gain 20
+34,0.2,IDLE,STARTING,,start requested,one current: noise 0.1
+34,0.22,,,,contacts closed,one current: noise 0.1
+34,2.4,STARTING,RUNNING,,,one current: noise 0.1
+34,6.2,RUNNING,SENSOR_FAULT,R0,I b jumping,one current: noise 0.1
+34,6.21,,,,contacts apart,one current: noise 0.1
+34,6.2154,,,,current stopped,one current: noise 0.1
+35,0.2,IDLE,STARTING,,start requested,two voltages: swap
+35,0.22,,,,contacts closed,two voltages: swap
+35,2.4,STARTING,RUNNING,,,two voltages: swap
+35,6.2,RUNNING,CONFIRMING,,,two voltages: swap
+35,6.4,CONFIRMING,SENSOR_FAULT,R0,channels swapped,two voltages: swap
+35,6.41,,,,contacts apart,two voltages: swap
+35,6.4154,,,,current stopped,two voltages: swap
+36,0.2,IDLE,STARTING,,start requested,two currents: swap
+36,0.22,,,,contacts closed,two currents: swap
+36,2.4,STARTING,RUNNING,,,two currents: swap
+36,6.2,RUNNING,CONFIRMING,,,two currents: swap
+36,6.4,CONFIRMING,SENSOR_FAULT,R0,channels swapped,two currents: swap
+36,6.41,,,,contacts apart,two currents: swap
+36,6.4154,,,,current stopped,two currents: swap
+37,0.2,IDLE,STARTING,,start requested,one current: gain 1.05
+37,0.22,,,,contacts closed,one current: gain 1.05
+37,2.4,STARTING,RUNNING,,,one current: gain 1.05
+37,7.0,RUNNING,SENSOR_FAULT,R0,three channels do not quite add to zero,one current: gain 1.05
+37,7.01,,,,contacts apart,one current: gain 1.05
+37,7.0154,,,,current stopped,one current: gain 1.05
+38,0.2,IDLE,STARTING,,start requested,all currents: gain 1.3
+38,0.22,,,,contacts closed,all currents: gain 1.3
+38,2.4,STARTING,RUNNING,,,all currents: gain 1.3
+38,7.0,RUNNING,SENSOR_FAULT,R0,current and voltage do not fit this motor,all currents: gain 1.3
+38,7.01,,,,contacts apart,all currents: gain 1.3
+38,7.0154,,,,current stopped,all currents: gain 1.3
+39,0.2,IDLE,STARTING,,start requested,contact feedback: contact 0
+39,0.22,,,,contacts closed,contact feedback: contact 0
+39,2.4,STARTING,RUNNING,,,contact feedback: contact 0
+39,6.2,RUNNING,STARTING,,the contactor opened by itself,contact feedback: contact 0
+39,6.4,STARTING,SENSOR_FAULT,R0,current although the contacts are open,contact feedback: contact 0
+39,6.41,,,,contacts apart,contact feedback: contact 0
+39,6.4154,,,,current stopped,contact feedback: contact 0

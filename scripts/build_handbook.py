@@ -20,6 +20,7 @@ CHAPTERS = [
     ("23", "Messages to the farmer"),
     ("24", "Wider benchmark"),
     ("25", "3D replay"),
+    ("26", "Final checks"),
     ("docs/release_checklist", "Release checklist"),
 ]
 STYLE = """

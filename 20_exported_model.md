@@ -69,7 +69,7 @@ The Phase 4 [supervisor](sim/supervisor.py) ran unchanged on the exported unit, 
 
 - With one voltage sensor stuck, both versions stopped at 6.2 s under rule R0, but gave different reasons: "V bc stuck" here and "voltages do not add to zero" on plant.py.
 - The first version left out one case: a phase lost **after** the voltage sensors. The exported model now has a break at that point, and the case agrees.
-- The [improved rules](21_improvements.md) were not run on the unit.
+- The [improved rules](21_improvements.md) have no result on the unit. A run was started and stopped early ([26](26_final_checks.md)).
 - The 2,400-run comparison of methods was not repeated on the unit.
 
 ## Problems found and fixed

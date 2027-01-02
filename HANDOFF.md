@@ -1,6 +1,6 @@
 # Pump Guardian | Development handoff
 
-**31 December 2026 · All 11 phases of the [development plan](deliverables/Pump_Guardian_Development_Plan.docx) are closed. The project is simulation only, by decision.**
+**2 January 2027 · All 11 phases of the [development plan](deliverables/Pump_Guardian_Development_Plan.docx) are closed. The project is simulation only, by decision.**
 
 The research question changed after the small test. See section 2.0 of the [scope](07_simulation_only_scope.md).
 
@@ -16,7 +16,8 @@ The research question changed after the small test. See section 2.0 of the [scop
 | 8 Fault naming | Better than rules, but a restricted outlet cannot be named | [22](22_diagnosis.md) |
 | 9 Messages | Passed | [23](23_messages.md) |
 | 10 3D replay | Passed | [25](25_replay.md) |
-| 11 Benchmark and release | Benchmark done, not published | [24](24_benchmark.md), [checklist](docs/release_checklist.md) |
+| 11 Benchmark and release | Benchmark done. Code and results are on GitHub. The paper still needs its authors | [24](24_benchmark.md), [checklist](docs/release_checklist.md) |
+| Final checks | Low flow and combined faults passed. Improved rules on the exported model not finished | [26](26_final_checks.md) |
 
 **What is left needs a person:** author names, a licence, and the decision to commit and publish. See the [release checklist](docs/release_checklist.md). To run everything again, use the [rebuild guide](docs/rebuild.md).
 

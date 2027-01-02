@@ -33,9 +33,9 @@ def motor_terms(v, power):
     return np.stack([v**2, v**4, v**8, (power / v)**2], -1)
 
 
-def learn(pump_rows, workers=1):
+def learn(pump_rows, workers=1, low_flow=RULES["low_flow"]):
     """Phase 5b commissioning. Beside the healthy signals: power at the lowest normal flow, and the reactive power of the motor."""
-    refs, flows = commission(pump_rows, workers), (RULES["low_flow"], 200, 300)
+    refs, flows = commission(pump_rows, workers), (low_flow, 200, 300)
     rows = [r | {"wear": 0., "flow": f, "v0": v, "v1": v, "tw0": 20., "tf0": 20.} for r in pump_rows for f in flows for v in REF_V]
     o = run(rows, 2, workers=workers)
     v, i, power = (o[k][-1].reshape(len(refs), len(flows), -1) for k in ("V", "I", "P"))
